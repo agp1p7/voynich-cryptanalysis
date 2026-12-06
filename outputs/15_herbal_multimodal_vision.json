@@ -1,0 +1,339 @@
+{
+  "herbal_folios_downloaded": 56,
+  "scribe1_herbal_A_folios_tested": 54,
+  "total_hypotheses_tested": 400,
+  "naive_uncorrected_p005_hits": 26,
+  "expected_false_positives_at_005": 20.0,
+  "fdr_q005_significant_hits": 0,
+  "observed_max_abs_spearman_rho": 0.4511,
+  "permutation_null_max_rho_mean": 0.4203,
+  "family_wise_error_rate_p": 0.23,
+  "top12_candidates": [
+    {
+      "visual_feature": "blue_flower_pct",
+      "super_cluster_id": 4,
+      "cluster_top_words": [
+        "dy",
+        "dar",
+        "dam",
+        "otal",
+        "ch"
+      ],
+      "spearman_rho": 0.4531,
+      "raw_p": 0.00058,
+      "fdr_q_value": 0.2324
+    },
+    {
+      "visual_feature": "heavy_root_mass_pct",
+      "super_cluster_id": 77,
+      "cluster_top_words": [
+        "ytchy",
+        "ytor",
+        "opchy",
+        "shosaiin",
+        "dchaiin"
+      ],
+      "spearman_rho": 0.3964,
+      "raw_p": 0.003,
+      "fdr_q_value": 0.6001
+    },
+    {
+      "visual_feature": "blue_flower_pct",
+      "super_cluster_id": 104,
+      "cluster_top_words": [
+        "r",
+        "cheor",
+        "l",
+        "tchor",
+        "k"
+      ],
+      "spearman_rho": -0.3592,
+      "raw_p": 0.00765,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "blue_flower_pct",
+      "super_cluster_id": 115,
+      "cluster_top_words": [
+        "chokaiin",
+        "qok",
+        "chotchey",
+        "chekar",
+        "ckham"
+      ],
+      "spearman_rho": 0.3373,
+      "raw_p": 0.01264,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "blue_flower_pct",
+      "super_cluster_id": 81,
+      "cluster_top_words": [
+        "sar",
+        "daly",
+        "okas",
+        "oin",
+        "sheam"
+      ],
+      "spearman_rho": 0.3337,
+      "raw_p": 0.01366,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "heavy_root_mass_pct",
+      "super_cluster_id": 69,
+      "cluster_top_words": [
+        "chos",
+        "odain",
+        "chckhey",
+        "oees",
+        "opom"
+      ],
+      "spearman_rho": -0.3281,
+      "raw_p": 0.01544,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "red_flower_stem_pct",
+      "super_cluster_id": 50,
+      "cluster_top_words": [
+        "qokeey",
+        "qokchey",
+        "olkaiin",
+        "shky",
+        "chckhdy"
+      ],
+      "spearman_rho": 0.3238,
+      "raw_p": 0.01693,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "green_foliage_pct",
+      "super_cluster_id": 38,
+      "cluster_top_words": [
+        "shy",
+        "shcthy",
+        "ychy",
+        "qokoiin",
+        "sos"
+      ],
+      "spearman_rho": 0.3233,
+      "raw_p": 0.01709,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "heavy_root_mass_pct",
+      "super_cluster_id": 3,
+      "cluster_top_words": [
+        "okchy",
+        "daldy",
+        "kchedy",
+        "cheeol",
+        "ls"
+      ],
+      "spearman_rho": 0.317,
+      "raw_p": 0.01951,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "heavy_root_mass_pct",
+      "super_cluster_id": 66,
+      "cluster_top_words": [
+        "chodaiin",
+        "choiin",
+        "ycheey",
+        "ycheol",
+        "schor"
+      ],
+      "spearman_rho": 0.312,
+      "raw_p": 0.02162,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "heavy_root_mass_pct",
+      "super_cluster_id": 67,
+      "cluster_top_words": [
+        "da",
+        "olor",
+        "cphor",
+        "ockhy",
+        "sheos"
+      ],
+      "spearman_rho": -0.3074,
+      "raw_p": 0.02375,
+      "fdr_q_value": 0.6931
+    },
+    {
+      "visual_feature": "blue_flower_pct",
+      "super_cluster_id": 113,
+      "cluster_top_words": [
+        "sheody",
+        "dl",
+        "sheod",
+        "cthain",
+        "oy"
+      ],
+      "spearman_rho": -0.2995,
+      "raw_p": 0.02777,
+      "fdr_q_value": 0.6931
+    }
+  ],
+  "sample_folio_cv_profiles": [
+    {
+      "folio": "f1v",
+      "ia_leaf": 3,
+      "currier_lang": "A",
+      "word_count": 92,
+      "cv": {
+        "blue_flower_pct": 13.404,
+        "red_flower_stem_pct": 4.595,
+        "heavy_root_mass_pct": 25.415,
+        "green_foliage_pct": 9.068,
+        "total_dark_density_pct": 29.416
+      }
+    },
+    {
+      "folio": "f2r",
+      "ia_leaf": 4,
+      "currier_lang": "A",
+      "word_count": 101,
+      "cv": {
+        "blue_flower_pct": 0.434,
+        "red_flower_stem_pct": 4.623,
+        "heavy_root_mass_pct": 10.942,
+        "green_foliage_pct": 12.772,
+        "total_dark_density_pct": 24.343
+      }
+    },
+    {
+      "folio": "f2v",
+      "ia_leaf": 5,
+      "currier_lang": "A",
+      "word_count": 61,
+      "cv": {
+        "blue_flower_pct": 0.042,
+        "red_flower_stem_pct": 1.505,
+        "heavy_root_mass_pct": 15.101,
+        "green_foliage_pct": 20.672,
+        "total_dark_density_pct": 33.859
+      }
+    },
+    {
+      "folio": "f3r",
+      "ia_leaf": 6,
+      "currier_lang": "A",
+      "word_count": 114,
+      "cv": {
+        "blue_flower_pct": 0.812,
+        "red_flower_stem_pct": 5.359,
+        "heavy_root_mass_pct": 10.147,
+        "green_foliage_pct": 8.162,
+        "total_dark_density_pct": 22.21
+      }
+    },
+    {
+      "folio": "f3v",
+      "ia_leaf": 7,
+      "currier_lang": "A",
+      "word_count": 85,
+      "cv": {
+        "blue_flower_pct": 7.029,
+        "red_flower_stem_pct": 1.992,
+        "heavy_root_mass_pct": 15.32,
+        "green_foliage_pct": 11.215,
+        "total_dark_density_pct": 27.254
+      }
+    },
+    {
+      "folio": "f4r",
+      "ia_leaf": 8,
+      "currier_lang": "A",
+      "word_count": 64,
+      "cv": {
+        "blue_flower_pct": 1.169,
+        "red_flower_stem_pct": 3.954,
+        "heavy_root_mass_pct": 12.184,
+        "green_foliage_pct": 3.794,
+        "total_dark_density_pct": 19.599
+      }
+    },
+    {
+      "folio": "f4v",
+      "ia_leaf": 9,
+      "currier_lang": "A",
+      "word_count": 84,
+      "cv": {
+        "blue_flower_pct": 2.605,
+        "red_flower_stem_pct": 3.311,
+        "heavy_root_mass_pct": 17.106,
+        "green_foliage_pct": 3.377,
+        "total_dark_density_pct": 17.638
+      }
+    },
+    {
+      "folio": "f5r",
+      "ia_leaf": 10,
+      "currier_lang": "A",
+      "word_count": 54,
+      "cv": {
+        "blue_flower_pct": 0.86,
+        "red_flower_stem_pct": 1.489,
+        "heavy_root_mass_pct": 7.496,
+        "green_foliage_pct": 17.074,
+        "total_dark_density_pct": 24.429
+      }
+    },
+    {
+      "folio": "f5v",
+      "ia_leaf": 11,
+      "currier_lang": "A",
+      "word_count": 48,
+      "cv": {
+        "blue_flower_pct": 0.186,
+        "red_flower_stem_pct": 1.43,
+        "heavy_root_mass_pct": 23.364,
+        "green_foliage_pct": 9.806,
+        "total_dark_density_pct": 21.469
+      }
+    },
+    {
+      "folio": "f6r",
+      "ia_leaf": 12,
+      "currier_lang": "A",
+      "word_count": 86,
+      "cv": {
+        "blue_flower_pct": 2.036,
+        "red_flower_stem_pct": 2.969,
+        "heavy_root_mass_pct": 19.089,
+        "green_foliage_pct": 19.464,
+        "total_dark_density_pct": 30.164
+      }
+    },
+    {
+      "folio": "f6v",
+      "ia_leaf": 13,
+      "currier_lang": "A",
+      "word_count": 116,
+      "cv": {
+        "blue_flower_pct": 2.643,
+        "red_flower_stem_pct": 0.538,
+        "heavy_root_mass_pct": 8.789,
+        "green_foliage_pct": 11.065,
+        "total_dark_density_pct": 20.482
+      }
+    },
+    {
+      "folio": "f7r",
+      "ia_leaf": 14,
+      "currier_lang": "A",
+      "word_count": 66,
+      "cv": {
+        "blue_flower_pct": 0.041,
+        "red_flower_stem_pct": 1.662,
+        "heavy_root_mass_pct": 14.489,
+        "green_foliage_pct": 11.896,
+        "total_dark_density_pct": 22.635
+      }
+    }
+  ]
+}

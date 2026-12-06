@@ -1,0 +1,249 @@
+{
+  "voynich_currier_b_target": {
+    "n_tokens": 10000,
+    "vocab_size": 2322,
+    "mean_word_len": 4.95,
+    "fano_factor": 0.614,
+    "h2_bits": 1.661,
+    "cross_word_mi_bits": 0.2188,
+    "split_compound_pct": 6.43,
+    "short_1_2_char_pct": 9.98
+  },
+  "voynich_currier_a_target": {
+    "n_tokens": 10000,
+    "vocab_size": 2982,
+    "mean_word_len": 4.76,
+    "fano_factor": 0.669,
+    "h2_bits": 1.878,
+    "cross_word_mi_bits": 0.1238,
+    "split_compound_pct": 6.28,
+    "short_1_2_char_pct": 10.03
+  },
+  "vernacular_and_latin_comparison": {
+    "Venetian (北義威尼斯方言)": {
+      "verified_word_slice": "pervegnir la a francolin come sperava e do note in burchiel s ha abu a",
+      "natural_apostrophe_elision_pct": 3.36,
+      "modern_split_metrics": {
+        "n_tokens": 4532,
+        "vocab_size": 1521,
+        "mean_word_len": 4.02,
+        "fano_factor": 1.415,
+        "h2_bits": 2.574,
+        "cross_word_mi_bits": 0.1174,
+        "split_compound_pct": 1.7,
+        "short_1_2_char_pct": 35.79
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 4453,
+        "vocab_size": 1677,
+        "mean_word_len": 4.24,
+        "fano_factor": 1.39,
+        "h2_bits": 2.604,
+        "cross_word_mi_bits": 0.0977,
+        "split_compound_pct": 3.28,
+        "short_1_2_char_pct": 30.99
+      },
+      "clitic_orthography_fit_score": 0.5557
+    },
+    "Friulian (北義弗留利語)": {
+      "verified_word_slice": "di che i vi conti la storia dal di stes che finit a veva di",
+      "natural_apostrophe_elision_pct": 4.58,
+      "modern_split_metrics": {
+        "n_tokens": 5870,
+        "vocab_size": 1324,
+        "mean_word_len": 3.41,
+        "fano_factor": 1.281,
+        "h2_bits": 2.517,
+        "cross_word_mi_bits": 0.1515,
+        "split_compound_pct": 2.44,
+        "short_1_2_char_pct": 43.83
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 5717,
+        "vocab_size": 1501,
+        "mean_word_len": 3.62,
+        "fano_factor": 1.297,
+        "h2_bits": 2.558,
+        "cross_word_mi_bits": 0.1336,
+        "split_compound_pct": 5.37,
+        "short_1_2_char_pct": 38.95
+      },
+      "clitic_orthography_fit_score": 0.6477
+    },
+    "Occitan-Provencal (南法奧克語)": {
+      "verified_word_slice": "franceso per frederi mistral illustration lou pouemo dou rose cant proumie patroun apian i van",
+      "natural_apostrophe_elision_pct": 6.65,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 2854,
+        "mean_word_len": 4.07,
+        "fano_factor": 1.416,
+        "h2_bits": 2.64,
+        "cross_word_mi_bits": 0.1949,
+        "split_compound_pct": 1.1,
+        "short_1_2_char_pct": 32.02
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 3290,
+        "mean_word_len": 4.38,
+        "fano_factor": 1.373,
+        "h2_bits": 2.673,
+        "cross_word_mi_bits": 0.1698,
+        "split_compound_pct": 4.52,
+        "short_1_2_char_pct": 25.8
+      },
+      "clitic_orthography_fit_score": 0.5978
+    },
+    "Catalan (加泰隆尼亞語)": {
+      "verified_word_slice": "venerada institucio dels mossos de la gracias a la iniciativa y patriotisme dels celebres vecianas",
+      "natural_apostrophe_elision_pct": 6.56,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 2952,
+        "mean_word_len": 4.32,
+        "fano_factor": 1.702,
+        "h2_bits": 2.658,
+        "cross_word_mi_bits": 0.1225,
+        "split_compound_pct": 1.32,
+        "short_1_2_char_pct": 32.9
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 3449,
+        "mean_word_len": 4.62,
+        "fano_factor": 1.625,
+        "h2_bits": 2.701,
+        "cross_word_mi_bits": 0.1046,
+        "split_compound_pct": 5.73,
+        "short_1_2_char_pct": 27.27
+      },
+      "clitic_orthography_fit_score": 0.5801
+    },
+    "Tuscan Italian (但丁托斯卡納俗語)": {
+      "verified_word_slice": "morte ma per trattar del ben ch i vi trovai diro de l altre cose",
+      "natural_apostrophe_elision_pct": 4.5,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 2770,
+        "mean_word_len": 3.95,
+        "fano_factor": 1.268,
+        "h2_bits": 2.61,
+        "cross_word_mi_bits": 0.1732,
+        "split_compound_pct": 2.11,
+        "short_1_2_char_pct": 32.88
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 3120,
+        "mean_word_len": 4.17,
+        "fano_factor": 1.248,
+        "h2_bits": 2.637,
+        "cross_word_mi_bits": 0.1392,
+        "split_compound_pct": 4.31,
+        "short_1_2_char_pct": 28.33
+      },
+      "clitic_orthography_fit_score": 0.6208
+    },
+    "Old/Middle French (古法語玫瑰傳奇)": {
+      "verified_word_slice": "chasse d icelui chapitre ii ce que devint candide parmi les bulgares chapitre iii comment",
+      "natural_apostrophe_elision_pct": 5.65,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 2365,
+        "mean_word_len": 4.33,
+        "fano_factor": 1.531,
+        "h2_bits": 2.533,
+        "cross_word_mi_bits": 0.1631,
+        "split_compound_pct": 0.51,
+        "short_1_2_char_pct": 32.31
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 2794,
+        "mean_word_len": 4.64,
+        "fano_factor": 1.458,
+        "h2_bits": 2.572,
+        "cross_word_mi_bits": 0.1325,
+        "split_compound_pct": 5.84,
+        "short_1_2_char_pct": 26.2
+      },
+      "clitic_orthography_fit_score": 0.6231
+    },
+    "Medieval Herbal Latin (Macer 草藥拉丁文)": {
+      "verified_word_slice": "e codice vindobonensi auxit et cum godofredi hermanni suisque emendationibus edidit iulius sillig p o",
+      "natural_apostrophe_elision_pct": 0.08,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 3942,
+        "mean_word_len": 5.25,
+        "fano_factor": 1.561,
+        "h2_bits": 2.878,
+        "cross_word_mi_bits": 0.2101,
+        "split_compound_pct": 2.19,
+        "short_1_2_char_pct": 19.45
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 4045,
+        "mean_word_len": 5.32,
+        "fano_factor": 1.553,
+        "h2_bits": 2.886,
+        "cross_word_mi_bits": 0.2109,
+        "split_compound_pct": 2.96,
+        "short_1_2_char_pct": 18.25
+      },
+      "clitic_orthography_fit_score": 0.5167
+    },
+    "Vulgar Recipe Latin (Apicius 食譜拉丁文)": {
+      "verified_word_slice": "sextarios xviii carbones amaritudo non exigit iii rosatum et violacium rosatum sic facies folias rosarum",
+      "natural_apostrophe_elision_pct": 0.0,
+      "modern_split_metrics": {
+        "n_tokens": 7564,
+        "vocab_size": 1872,
+        "mean_word_len": 5.67,
+        "fano_factor": 1.101,
+        "h2_bits": 2.4,
+        "cross_word_mi_bits": 0.1164,
+        "split_compound_pct": 0.22,
+        "short_1_2_char_pct": 16.33
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 7564,
+        "vocab_size": 1991,
+        "mean_word_len": 5.81,
+        "fano_factor": 1.063,
+        "h2_bits": 2.418,
+        "cross_word_mi_bits": 0.1156,
+        "split_compound_pct": 3.77,
+        "short_1_2_char_pct": 14.08
+      },
+      "clitic_orthography_fit_score": 0.649
+    },
+    "Classical Latin (Virgil 古典拉丁文)": {
+      "verified_word_slice": "tyrii tenuere coloni karthago italiam contra tiberinaque longe ostia dives opum studiisque asperrima belli quam",
+      "natural_apostrophe_elision_pct": 0.0,
+      "modern_split_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 4884,
+        "mean_word_len": 5.72,
+        "fano_factor": 0.871,
+        "h2_bits": 2.795,
+        "cross_word_mi_bits": 0.1137,
+        "split_compound_pct": 0.14,
+        "short_1_2_char_pct": 8.83
+      },
+      "pre1501_scribal_metrics": {
+        "n_tokens": 10000,
+        "vocab_size": 4993,
+        "mean_word_len": 5.79,
+        "fano_factor": 0.85,
+        "h2_bits": 2.803,
+        "cross_word_mi_bits": 0.1168,
+        "split_compound_pct": 0.51,
+        "short_1_2_char_pct": 7.71
+      },
+      "clitic_orthography_fit_score": 0.5861
+    }
+  }
+}

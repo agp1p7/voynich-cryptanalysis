@@ -1,0 +1,140 @@
+{
+  "pharmaceutical": {
+    "section": "Pharmaceutical (藥學容器與根葉標籤篇 f88r-f102v)",
+    "eligible_dual_folios": 15,
+    "total_labels_tested": 244,
+    "level1_exact_surface_match": {
+      "same_page_hit_pct": 6.56,
+      "other_page_null_mean_pct": 6.46,
+      "z_score": 0.08,
+      "perm_p_value": 0.548
+    },
+    "level2_o_to_qo_inflected_match": {
+      "same_page_hit_pct": 8.2,
+      "other_page_null_mean_pct": 8.73,
+      "z_score": -0.42,
+      "perm_p_value": 0.72
+    },
+    "level3_stripped_root_match": {
+      "same_page_hit_pct": 26.23,
+      "other_page_null_mean_pct": 26.32,
+      "z_score": -0.04,
+      "perm_p_value": 0.549
+    },
+    "level4_canonical_lexeme_match": {
+      "same_page_hit_pct": 34.02,
+      "other_page_null_mean_pct": 34.36,
+      "z_score": -0.15,
+      "perm_p_value": 0.59
+    },
+    "sample_same_page_matches": [
+      "[f88r] Exact: okol",
+      "[f89r1] Exact: chol",
+      "[f89r2] Exact: opcheor",
+      "[f89r2] Inflected: okol -> qokol",
+      "[f89r2] Exact: cheody",
+      "[f89v2] Exact: sheol",
+      "[f89v2] Exact: chody",
+      "[f89v1] Inflected: opol -> qopol",
+      "[f99r] Exact: okor",
+      "[f99r] Exact: okeoly",
+      "[f99r] Exact: dar",
+      "[f99v] Exact: oldy",
+      "[f99v] Exact: dar",
+      "[f99v] Exact: chor",
+      "[f99v] Exact: doldam"
+    ]
+  },
+  "balneological": {
+    "section": "Balneological (沐浴水池與女性人物標籤篇 f75r-f84v)",
+    "eligible_dual_folios": 11,
+    "total_labels_tested": 82,
+    "level1_exact_surface_match": {
+      "same_page_hit_pct": 21.95,
+      "other_page_null_mean_pct": 19.63,
+      "z_score": 0.95,
+      "perm_p_value": 0.245
+    },
+    "level2_o_to_qo_inflected_match": {
+      "same_page_hit_pct": 29.27,
+      "other_page_null_mean_pct": 25.31,
+      "z_score": 1.59,
+      "perm_p_value": 0.091
+    },
+    "level3_stripped_root_match": {
+      "same_page_hit_pct": 53.66,
+      "other_page_null_mean_pct": 52.97,
+      "z_score": 0.17,
+      "perm_p_value": 0.489
+    },
+    "level4_canonical_lexeme_match": {
+      "same_page_hit_pct": 57.32,
+      "other_page_null_mean_pct": 53.04,
+      "z_score": 1.17,
+      "perm_p_value": 0.159
+    },
+    "sample_same_page_matches": [
+      "[f75v] Exact: dal",
+      "[f75v] Exact: qokal",
+      "[f75v] Inflected: lchy -> lchedy",
+      "[f75v] Exact: dal",
+      "[f75v] Inflected: otal -> tal",
+      "[f75v] Exact: otedy",
+      "[f75v] Exact: oteey",
+      "[f75v] Exact: qotedy",
+      "[f77v] Inflected: okain -> qokain",
+      "[f78r] Inflected: okchdy -> qokchdy",
+      "[f78r] Exact: dar",
+      "[f80r] Inflected: okan -> qokan",
+      "[f81v] Exact: otain",
+      "[f82r] Exact: okal",
+      "[f82v] Exact: olkeedy"
+    ]
+  },
+  "cosmological": {
+    "section": "Cosmological (宇宙圓環與方位圖譜篇)",
+    "eligible_dual_folios": 6,
+    "total_labels_tested": 489,
+    "level1_exact_surface_match": {
+      "same_page_hit_pct": 11.04,
+      "other_page_null_mean_pct": 9.92,
+      "z_score": 0.57,
+      "perm_p_value": 0.278
+    },
+    "level2_o_to_qo_inflected_match": {
+      "same_page_hit_pct": 13.91,
+      "other_page_null_mean_pct": 11.9,
+      "z_score": 0.98,
+      "perm_p_value": 0.169
+    },
+    "level3_stripped_root_match": {
+      "same_page_hit_pct": 34.36,
+      "other_page_null_mean_pct": 30.72,
+      "z_score": 1.04,
+      "perm_p_value": 0.155
+    },
+    "level4_canonical_lexeme_match": {
+      "same_page_hit_pct": 34.76,
+      "other_page_null_mean_pct": 31.67,
+      "z_score": 1.23,
+      "perm_p_value": 0.131
+    },
+    "sample_same_page_matches": [
+      "[f68v3] Inflected: otol -> tol",
+      "[f68v3] Exact: dar",
+      "[f68v3] Exact: cheky",
+      "[f68v3] Inflected: otol -> tol",
+      "[f68v3] Exact: oty",
+      "[f68v3] Exact: dar",
+      "[f68v3] Exact: chey",
+      "[f68v3] Exact: dar",
+      "[f68v3] Exact: sheody",
+      "[f68v3] Exact: daiin",
+      "[f68v3] Inflected: okol -> qokol",
+      "[f68v3] Exact: tol",
+      "[f68v3] Inflected: ocheky -> cheky",
+      "[f68v3] Inflected: ochey -> chey",
+      "[f68v3] Inflected: okol -> qokol"
+    ]
+  }
+}

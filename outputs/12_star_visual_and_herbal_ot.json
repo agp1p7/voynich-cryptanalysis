@@ -1,0 +1,366 @@
+{
+  "star_visual_forensics": {
+    "total_starred_entries_parsed": 322,
+    "dotted_count": 148,
+    "undotted_count": 174,
+    "dark_filled_count": 16,
+    "tailed_count": 267,
+    "point_counts_6_7_8": {
+      "7": 182,
+      "8": 123,
+      "6": 5
+    },
+    "alternation_test_on_mixed_folios": {
+      "consecutive_pairs_checked": 281,
+      "observed_AB_alternation_rate_pct": 90.75,
+      "random_bernoulli_expected_flip_pct": 49.67
+    },
+    "dyadic_content_tests": {
+      "mean_words_dotted": 33.09,
+      "mean_words_undotted": 30.93,
+      "length_mannwhitney_p": 0.1285,
+      "opener_gallows_vs_dotted_chi2_p": 0.3903,
+      "top30_vocab_dotted_vs_undotted_chi2_p": 0.4201,
+      "mean_words_by_star_points": {
+        "6_points": 42.4,
+        "7_points": 30.8,
+        "8_points": 33.05
+      },
+      "folio_drift_vs_star_points_chi2_p": 0.00375
+    }
+  },
+  "isomorphic_graph_attacks": {
+    "Voynich_Herbal_A_vs_Herbal_B": {
+      "vocab_aligned_M": 60,
+      "bigram_transition_pearson_r": 0.2402,
+      "null_random_r_mean": -0.0019,
+      "isomorphism_z_score": 12.79,
+      "top15_isomorphic_dictionary": [
+        {
+          "A_word": "daiin",
+          "B_mapped": "aiin",
+          "role_sim": 0.889
+        },
+        {
+          "A_word": "chol",
+          "B_mapped": "qokedy",
+          "role_sim": 0.851
+        },
+        {
+          "A_word": "chor",
+          "B_mapped": "ar",
+          "role_sim": 0.853
+        },
+        {
+          "A_word": "s",
+          "B_mapped": "chedy",
+          "role_sim": 0.883
+        },
+        {
+          "A_word": "dy",
+          "B_mapped": "dy",
+          "role_sim": 0.912
+        },
+        {
+          "A_word": "chy",
+          "B_mapped": "okar",
+          "role_sim": 0.908
+        },
+        {
+          "A_word": "shol",
+          "B_mapped": "chdy",
+          "role_sim": 0.847
+        },
+        {
+          "A_word": "sho",
+          "B_mapped": "dar",
+          "role_sim": 0.596
+        },
+        {
+          "A_word": "cthy",
+          "B_mapped": "okal",
+          "role_sim": 0.757
+        },
+        {
+          "A_word": "dain",
+          "B_mapped": "s",
+          "role_sim": 0.808
+        },
+        {
+          "A_word": "y",
+          "B_mapped": "chey",
+          "role_sim": 0.596
+        },
+        {
+          "A_word": "dar",
+          "B_mapped": "y",
+          "role_sim": 0.363
+        },
+        {
+          "A_word": "shor",
+          "B_mapped": "okedy",
+          "role_sim": 0.813
+        },
+        {
+          "A_word": "chey",
+          "B_mapped": "chckhy",
+          "role_sim": 0.694
+        },
+        {
+          "A_word": "ol",
+          "B_mapped": "shedy",
+          "role_sim": 0.842
+        }
+      ]
+    },
+    "Voynich_Full_Currier_A_vs_Currier_B": {
+      "vocab_aligned_M": 70,
+      "bigram_transition_pearson_r": 0.1777,
+      "null_random_r_mean": -0.0006,
+      "isomorphism_z_score": 9.19,
+      "top15_isomorphic_dictionary": [
+        {
+          "A_word": "daiin",
+          "B_mapped": "ol",
+          "role_sim": 0.934
+        },
+        {
+          "A_word": "chol",
+          "B_mapped": "qokedy",
+          "role_sim": 0.976
+        },
+        {
+          "A_word": "s",
+          "B_mapped": "chedy",
+          "role_sim": 0.922
+        },
+        {
+          "A_word": "chor",
+          "B_mapped": "or",
+          "role_sim": 0.974
+        },
+        {
+          "A_word": "dy",
+          "B_mapped": "dy",
+          "role_sim": 0.92
+        },
+        {
+          "A_word": "shol",
+          "B_mapped": "okaiin",
+          "role_sim": 0.871
+        },
+        {
+          "A_word": "chy",
+          "B_mapped": "shedy",
+          "role_sim": 0.849
+        },
+        {
+          "A_word": "ol",
+          "B_mapped": "qokeey",
+          "role_sim": 0.709
+        },
+        {
+          "A_word": "or",
+          "B_mapped": "qokain",
+          "role_sim": 0.804
+        },
+        {
+          "A_word": "sho",
+          "B_mapped": "daiin",
+          "role_sim": 0.886
+        },
+        {
+          "A_word": "dain",
+          "B_mapped": "qokal",
+          "role_sim": 0.382
+        },
+        {
+          "A_word": "dar",
+          "B_mapped": "dal",
+          "role_sim": 0.801
+        },
+        {
+          "A_word": "cthy",
+          "B_mapped": "al",
+          "role_sim": 0.925
+        },
+        {
+          "A_word": "y",
+          "B_mapped": "dar",
+          "role_sim": 0.929
+        },
+        {
+          "A_word": "chey",
+          "B_mapped": "chey",
+          "role_sim": 0.81
+        }
+      ]
+    },
+    "Control_Same_Lang_Two_Ciphers_Italian": {
+      "vocab_aligned_M": 70,
+      "bigram_transition_pearson_r": 0.3552,
+      "null_random_r_mean": 0.003,
+      "isomorphism_z_score": 22.75,
+      "top15_isomorphic_dictionary": [
+        {
+          "A_word": "k1_e",
+          "B_mapped": "k2_non",
+          "role_sim": 0.918
+        },
+        {
+          "A_word": "k1_che",
+          "B_mapped": "k2_l",
+          "role_sim": 0.993
+        },
+        {
+          "A_word": "k1_l",
+          "B_mapped": "k2_d",
+          "role_sim": 0.215
+        },
+        {
+          "A_word": "k1_la",
+          "B_mapped": "k2_che",
+          "role_sim": 0.986
+        },
+        {
+          "A_word": "k1_a",
+          "B_mapped": "k2_si",
+          "role_sim": 0.78
+        },
+        {
+          "A_word": "k1_di",
+          "B_mapped": "k2_mi",
+          "role_sim": 0.703
+        },
+        {
+          "A_word": "k1_per",
+          "B_mapped": "k2_e",
+          "role_sim": 0.804
+        },
+        {
+          "A_word": "k1_non",
+          "B_mapped": "k2_li",
+          "role_sim": 0.87
+        },
+        {
+          "A_word": "k1_ch",
+          "B_mapped": "k2_per",
+          "role_sim": 0.962
+        },
+        {
+          "A_word": "k1_io",
+          "B_mapped": "k2_ch",
+          "role_sim": 0.968
+        },
+        {
+          "A_word": "k1_mi",
+          "B_mapped": "k2_le",
+          "role_sim": 0.898
+        },
+        {
+          "A_word": "k1_li",
+          "B_mapped": "k2_a",
+          "role_sim": 0.907
+        },
+        {
+          "A_word": "k1_in",
+          "B_mapped": "k2_i",
+          "role_sim": 0.877
+        },
+        {
+          "A_word": "k1_è",
+          "B_mapped": "k2_di",
+          "role_sim": 0.725
+        },
+        {
+          "A_word": "k1_le",
+          "B_mapped": "k2_tu",
+          "role_sim": 0.858
+        }
+      ]
+    },
+    "Control_Unrelated_Langs_Latin_vs_Finnish": {
+      "vocab_aligned_M": 70,
+      "bigram_transition_pearson_r": 0.342,
+      "null_random_r_mean": -0.002,
+      "isomorphism_z_score": 27.62,
+      "top15_isomorphic_dictionary": [
+        {
+          "A_word": "et",
+          "B_mapped": "ei",
+          "role_sim": 0.872
+        },
+        {
+          "A_word": "in",
+          "B_mapped": "tuon",
+          "role_sim": 0.626
+        },
+        {
+          "A_word": "ad",
+          "B_mapped": "kun",
+          "role_sim": 0.867
+        },
+        {
+          "A_word": "per",
+          "B_mapped": "itse",
+          "role_sim": 0.865
+        },
+        {
+          "A_word": "nec",
+          "B_mapped": "on",
+          "role_sim": 0.902
+        },
+        {
+          "A_word": "aut",
+          "B_mapped": "sanoi",
+          "role_sim": 0.829
+        },
+        {
+          "A_word": "iam",
+          "B_mapped": "vieri",
+          "role_sim": 0.961
+        },
+        {
+          "A_word": "quae",
+          "B_mapped": "vanha",
+          "role_sim": 0.862
+        },
+        {
+          "A_word": "atque",
+          "B_mapped": "en",
+          "role_sim": 0.869
+        },
+        {
+          "A_word": "non",
+          "B_mapped": "nimesi",
+          "role_sim": 0.726
+        },
+        {
+          "A_word": "cum",
+          "B_mapped": "nuori",
+          "role_sim": 0.986
+        },
+        {
+          "A_word": "si",
+          "B_mapped": "siitä",
+          "role_sim": 0.925
+        },
+        {
+          "A_word": "hic",
+          "B_mapped": "jo",
+          "role_sim": 0.89
+        },
+        {
+          "A_word": "haec",
+          "B_mapped": "lauloi",
+          "role_sim": 0.965
+        },
+        {
+          "A_word": "tum",
+          "B_mapped": "sanan",
+          "role_sim": 0.787
+        }
+      ]
+    }
+  }
+}

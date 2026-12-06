@@ -1,0 +1,462 @@
+{
+  "astronomical_numerology": [
+    {
+      "folio": "f57v",
+      "section": "C",
+      "radial_or_label_sector_count": 9,
+      "concentric_ring_count": 4,
+      "total_words": 183,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f67r1",
+      "section": "A",
+      "radial_or_label_sector_count": 12,
+      "concentric_ring_count": 3,
+      "total_words": 167,
+      "astronomical_system_fit": "十二宮/二十四時辰制 (12 Signs / 24 Hours)"
+    },
+    {
+      "folio": "f67r2",
+      "section": "A",
+      "radial_or_label_sector_count": 32,
+      "concentric_ring_count": 0,
+      "total_words": 190,
+      "astronomical_system_fit": "中世紀羅盤風向玫瑰制 (8/16-Point Wind Rose)"
+    },
+    {
+      "folio": "f67v2",
+      "section": "C",
+      "radial_or_label_sector_count": 13,
+      "concentric_ring_count": 0,
+      "total_words": 62,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f67v1",
+      "section": "A",
+      "radial_or_label_sector_count": 29,
+      "concentric_ring_count": 0,
+      "total_words": 73,
+      "astronomical_system_fit": "二十八宿月站制 (28 Lunar Mansions / Manzil)"
+    },
+    {
+      "folio": "f68r1",
+      "section": "A",
+      "radial_or_label_sector_count": 29,
+      "concentric_ring_count": 1,
+      "total_words": 65,
+      "astronomical_system_fit": "二十八宿月站制 (28 Lunar Mansions / Manzil)"
+    },
+    {
+      "folio": "f68r2",
+      "section": "A",
+      "radial_or_label_sector_count": 24,
+      "concentric_ring_count": 2,
+      "total_words": 81,
+      "astronomical_system_fit": "十二宮/二十四時辰制 (12 Signs / 24 Hours)"
+    },
+    {
+      "folio": "f68r3",
+      "section": "A",
+      "radial_or_label_sector_count": 14,
+      "concentric_ring_count": 2,
+      "total_words": 106,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f68v3",
+      "section": "C",
+      "radial_or_label_sector_count": 9,
+      "concentric_ring_count": 2,
+      "total_words": 169,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f68v2",
+      "section": "A",
+      "radial_or_label_sector_count": 12,
+      "concentric_ring_count": 1,
+      "total_words": 103,
+      "astronomical_system_fit": "十二宮/二十四時辰制 (12 Signs / 24 Hours)"
+    },
+    {
+      "folio": "f68v1",
+      "section": "A",
+      "radial_or_label_sector_count": 8,
+      "concentric_ring_count": 2,
+      "total_words": 97,
+      "astronomical_system_fit": "中世紀羅盤風向玫瑰制 (8/16-Point Wind Rose)"
+    },
+    {
+      "folio": "f69r",
+      "section": "C",
+      "radial_or_label_sector_count": 44,
+      "concentric_ring_count": 1,
+      "total_words": 158,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f69v",
+      "section": "C",
+      "radial_or_label_sector_count": 28,
+      "concentric_ring_count": 3,
+      "total_words": 140,
+      "astronomical_system_fit": "二十八宿月站制 (28 Lunar Mansions / Manzil)"
+    },
+    {
+      "folio": "f70r1",
+      "section": "C",
+      "radial_or_label_sector_count": 15,
+      "concentric_ring_count": 4,
+      "total_words": 112,
+      "astronomical_system_fit": "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)"
+    },
+    {
+      "folio": "f70r2",
+      "section": "C",
+      "radial_or_label_sector_count": 0,
+      "concentric_ring_count": 5,
+      "total_words": 246,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f70v2",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 131,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f70v1",
+      "section": "Z",
+      "radial_or_label_sector_count": 15,
+      "concentric_ring_count": 2,
+      "total_words": 86,
+      "astronomical_system_fit": "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)"
+    },
+    {
+      "folio": "f71r",
+      "section": "Z",
+      "radial_or_label_sector_count": 15,
+      "concentric_ring_count": 3,
+      "total_words": 90,
+      "astronomical_system_fit": "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)"
+    },
+    {
+      "folio": "f71v",
+      "section": "Z",
+      "radial_or_label_sector_count": 15,
+      "concentric_ring_count": 3,
+      "total_words": 100,
+      "astronomical_system_fit": "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)"
+    },
+    {
+      "folio": "f72r1",
+      "section": "Z",
+      "radial_or_label_sector_count": 15,
+      "concentric_ring_count": 3,
+      "total_words": 105,
+      "astronomical_system_fit": "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)"
+    },
+    {
+      "folio": "f72r2",
+      "section": "Z",
+      "radial_or_label_sector_count": 29,
+      "concentric_ring_count": 3,
+      "total_words": 113,
+      "astronomical_system_fit": "二十八宿月站制 (28 Lunar Mansions / Manzil)"
+    },
+    {
+      "folio": "f72r3",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 4,
+      "total_words": 164,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f72v3",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 118,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f72v2",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 108,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f72v1",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 104,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f73r",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 96,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f73v",
+      "section": "Z",
+      "radial_or_label_sector_count": 30,
+      "concentric_ring_count": 3,
+      "total_words": 99,
+      "astronomical_system_fit": "黃道單宮 30 度制 (30 Degrees of Sign)"
+    },
+    {
+      "folio": "f85r2",
+      "section": "C",
+      "radial_or_label_sector_count": 0,
+      "concentric_ring_count": 2,
+      "total_words": 156,
+      "astronomical_system_fit": "非標準/混合分區"
+    },
+    {
+      "folio": "f86v4",
+      "section": "C",
+      "radial_or_label_sector_count": 0,
+      "concentric_ring_count": 4,
+      "total_words": 191,
+      "astronomical_system_fit": "非標準/混合分區"
+    }
+  ],
+  "astronomical_system_counts": {
+    "非標準/混合分區": 8,
+    "十二宮/二十四時辰制 (12 Signs / 24 Hours)": 3,
+    "中世紀羅盤風向玫瑰制 (8/16-Point Wind Rose)": 2,
+    "二十八宿月站制 (28 Lunar Mansions / Manzil)": 4,
+    "半宮 15 度對開制 (Half-Sign 15+15=30 Degrees)": 5,
+    "黃道單宮 30 度制 (30 Degrees of Sign)": 7
+  },
+  "f85r2_four_directions_symmetry": {
+    "directions": {
+      "N": {
+        "line_count": 5,
+        "word_count": 19,
+        "opening_word": "sain",
+        "closing_word": "roseer",
+        "sample_words": [
+          "sain",
+          "or",
+          "or",
+          "aiin",
+          "opchdy",
+          "qotor",
+          "sheedy",
+          "shodaiin"
+        ]
+      },
+      "E": {
+        "line_count": 5,
+        "word_count": 27,
+        "opening_word": "pchedeey",
+        "closing_word": "chokcom",
+        "sample_words": [
+          "pchedeey",
+          "olkey",
+          "qokedy",
+          "sheos",
+          "fcheey",
+          "otchedy",
+          "chotey",
+          "qocthey"
+        ]
+      },
+      "S": {
+        "line_count": 6,
+        "word_count": 26,
+        "opening_word": "otchs",
+        "closing_word": "ain",
+        "sample_words": [
+          "otchs",
+          "shedor",
+          "chey",
+          "sorain",
+          "or",
+          "shedy",
+          "tedy",
+          "sodaiiin"
+        ]
+      },
+      "W": {
+        "line_count": 6,
+        "word_count": 36,
+        "opening_word": "okees",
+        "closing_word": "sheoly",
+        "sample_words": [
+          "okees",
+          "olaiin",
+          "qokal",
+          "chdy",
+          "sary",
+          "qokshedy",
+          "qodain",
+          "chckhy"
+        ]
+      }
+    },
+    "opposite_axis_N_S_lexeme_jaccard": 0.167,
+    "opposite_axis_E_W_lexeme_jaccard": 0.143,
+    "adjacent_axis_mean_lexeme_jaccard": 0.108
+  },
+  "rosettes_foldout_analysis": {
+    "rosette_and_adjacent_foldout_folios": {
+      "fRos": {
+        "section": "C",
+        "currier_lang": "B",
+        "hand": "4",
+        "word_count": 539,
+        "label_count": 168,
+        "ring_word_count": 337,
+        "para_word_count": 34,
+        "qo_pct_overall": 2.04,
+        "qo_pct_labels": 0.6,
+        "qo_pct_paragraphs": 11.76,
+        "o_pct_labels": 61.9,
+        "edy_pct": 8.91
+      },
+      "f85r1": {
+        "section": "T",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 35,
+        "word_count": 347,
+        "label_count": 0,
+        "qo_pct": 12.39,
+        "edy_pct": 15.85
+      },
+      "f85r2": {
+        "section": "C",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 24,
+        "word_count": 156,
+        "label_count": 48,
+        "qo_pct": 14.1,
+        "edy_pct": 15.38
+      },
+      "f86v4": {
+        "section": "C",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 9,
+        "word_count": 191,
+        "label_count": 142,
+        "qo_pct": 7.85,
+        "edy_pct": 13.09
+      },
+      "f86v6": {
+        "section": "T",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 45,
+        "word_count": 490,
+        "label_count": 0,
+        "qo_pct": 17.96,
+        "edy_pct": 6.94
+      },
+      "f86v5": {
+        "section": "T",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 39,
+        "word_count": 390,
+        "label_count": 0,
+        "qo_pct": 9.49,
+        "edy_pct": 3.59
+      },
+      "f86v3": {
+        "section": "C",
+        "currier_lang": "B",
+        "hand": "2",
+        "loci_count": 36,
+        "word_count": 281,
+        "label_count": 0,
+        "qo_pct": 15.3,
+        "edy_pct": 11.74
+      }
+    },
+    "fRos_nine_rosettes_grid": {
+      "1": {
+        "name": "R1_NW (西北角城池)",
+        "word_count": 49,
+        "unique_lexemes": 39,
+        "o_initial_pct": 57.14,
+        "qo_initial_pct": 2.04
+      },
+      "2": {
+        "name": "R2_N  (正北邊環)",
+        "word_count": 14,
+        "unique_lexemes": 13,
+        "o_initial_pct": 64.29,
+        "qo_initial_pct": 0.0
+      },
+      "3": {
+        "name": "R3_NE (東北角星塔)",
+        "word_count": 76,
+        "unique_lexemes": 55,
+        "o_initial_pct": 72.37,
+        "qo_initial_pct": 1.32
+      },
+      "4": {
+        "name": "R4_W  (正西邊環)",
+        "word_count": 56,
+        "unique_lexemes": 40,
+        "o_initial_pct": 55.36,
+        "qo_initial_pct": 0.0
+      },
+      "5": {
+        "name": "R5_C  (中央主玫瑰核心)",
+        "word_count": 60,
+        "unique_lexemes": 49,
+        "o_initial_pct": 56.67,
+        "qo_initial_pct": 3.33
+      },
+      "6": {
+        "name": "R6_E  (正東邊環)",
+        "word_count": 76,
+        "unique_lexemes": 47,
+        "o_initial_pct": 71.05,
+        "qo_initial_pct": 0.0
+      },
+      "7": {
+        "name": "R7_SW (西南角雲山)",
+        "word_count": 104,
+        "unique_lexemes": 74,
+        "o_initial_pct": 56.73,
+        "qo_initial_pct": 2.88
+      },
+      "8": {
+        "name": "R8_S  (正南邊環)",
+        "word_count": 6,
+        "unique_lexemes": 6,
+        "o_initial_pct": 66.67,
+        "qo_initial_pct": 0.0
+      },
+      "9": {
+        "name": "R9_SE (東南角拱橋)",
+        "word_count": 41,
+        "unique_lexemes": 32,
+        "o_initial_pct": 58.54,
+        "qo_initial_pct": 0.0
+      }
+    },
+    "fRos_circular_rings_count": 10,
+    "center_to_peripheral_lexeme_jaccard": 0.0922,
+    "corner_to_corner_lexeme_jaccard": 0.1151,
+    "cardinal_to_cardinal_lexeme_jaccard": 0.0703
+  }
+}

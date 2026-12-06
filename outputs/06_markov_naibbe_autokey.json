@@ -1,0 +1,332 @@
+{
+  "autokey_invertibility": {
+    "italian": {
+      "invertible_token_parse_rate_pct": 100.0
+    },
+    "latin": {
+      "invertible_token_parse_rate_pct": 100.0
+    }
+  },
+  "model_comparison": [
+    {
+      "name": "Real Voynich (ZL3b 15k)",
+      "alphabet_size": 25,
+      "H1_with_space": 3.8614,
+      "H1_no_space": 3.8641,
+      "h2_stream": 2.1743,
+      "h3_stream": 1.9041,
+      "h2_intraword": 2.1478,
+      "token_count": 15000,
+      "vocab_size": 4029,
+      "ttr_10k": 0.2909,
+      "H_word_unigram": 9.9768,
+      "H_word_cond": 3.6227,
+      "zipf_alpha": 0.9316,
+      "zipf_r2": 0.97,
+      "heaps_beta": 0.7397,
+      "mean_word_len": 4.8056,
+      "sd_word_len": 1.7703,
+      "fano_len_dispersion": 0.6521,
+      "exact_adjacent_repeat_pct": 0.9534,
+      "adjacent_lev1_pct": 2.9469,
+      "adjacent_lev1_shuffled_pct": 1.2745,
+      "adjacent_lev1_zscore": 21.37,
+      "cross_word_boundary_char_MI_bits": 0.1433,
+      "topical_keyword_excess_MI_bits": 0.23779
+    },
+    {
+      "name": "Real Voynich Currier B (15k)",
+      "alphabet_size": 24,
+      "H1_with_space": 3.8635,
+      "H1_no_space": 3.8562,
+      "h2_stream": 1.9917,
+      "h3_stream": 1.7163,
+      "h2_intraword": 1.9254,
+      "token_count": 15000,
+      "vocab_size": 3398,
+      "ttr_10k": 0.2322,
+      "H_word_unigram": 9.5006,
+      "H_word_cond": 3.9596,
+      "zipf_alpha": 1.0025,
+      "zipf_r2": 0.9709,
+      "heaps_beta": 0.7255,
+      "mean_word_len": 4.9993,
+      "sd_word_len": 1.759,
+      "fano_len_dispersion": 0.6189,
+      "exact_adjacent_repeat_pct": 0.9134,
+      "adjacent_lev1_pct": 2.3802,
+      "adjacent_lev1_shuffled_pct": 1.6532,
+      "adjacent_lev1_zscore": 8.64,
+      "cross_word_boundary_char_MI_bits": 0.217,
+      "topical_keyword_excess_MI_bits": 0.20756
+    },
+    {
+      "name": "Vanilla Naibbe 2025 (Dante Italian)",
+      "alphabet_size": 19,
+      "H1_with_space": 3.8845,
+      "H1_no_space": 3.8648,
+      "h2_stream": 2.1165,
+      "h3_stream": 1.8339,
+      "h2_intraword": 2.0342,
+      "token_count": 15000,
+      "vocab_size": 3994,
+      "ttr_10k": 0.3077,
+      "H_word_unigram": 10.0141,
+      "H_word_cond": 3.6252,
+      "zipf_alpha": 0.9586,
+      "zipf_r2": 0.9645,
+      "heaps_beta": 0.7577,
+      "mean_word_len": 5.3533,
+      "sd_word_len": 1.9627,
+      "fano_len_dispersion": 0.7196,
+      "exact_adjacent_repeat_pct": 0.1933,
+      "adjacent_lev1_pct": 1.1401,
+      "adjacent_lev1_shuffled_pct": 1.1777,
+      "adjacent_lev1_zscore": -0.41,
+      "cross_word_boundary_char_MI_bits": 0.009,
+      "topical_keyword_excess_MI_bits": 0.00317
+    },
+    {
+      "name": "Autokey-Naibbe+ (Dante Italian)",
+      "alphabet_size": 19,
+      "H1_with_space": 3.9369,
+      "H1_no_space": 3.9141,
+      "h2_stream": 2.2723,
+      "h3_stream": 1.8367,
+      "h2_intraword": 2.1902,
+      "token_count": 15000,
+      "vocab_size": 1998,
+      "ttr_10k": 0.1658,
+      "H_word_unigram": 9.4039,
+      "H_word_cond": 3.5684,
+      "zipf_alpha": 0.7191,
+      "zipf_r2": 0.9681,
+      "heaps_beta": 0.5889,
+      "mean_word_len": 5.6699,
+      "sd_word_len": 1.7775,
+      "fano_len_dispersion": 0.5573,
+      "exact_adjacent_repeat_pct": 0.0867,
+      "adjacent_lev1_pct": 0.2934,
+      "adjacent_lev1_shuffled_pct": 0.5288,
+      "adjacent_lev1_zscore": -5.19,
+      "cross_word_boundary_char_MI_bits": 0.3644,
+      "topical_keyword_excess_MI_bits": 0.03949
+    },
+    {
+      "name": "Autokey-Naibbe+ (Virgil Latin)",
+      "alphabet_size": 20,
+      "H1_with_space": 3.9411,
+      "H1_no_space": 3.9106,
+      "h2_stream": 2.3034,
+      "h3_stream": 1.8596,
+      "h2_intraword": 2.2254,
+      "token_count": 15000,
+      "vocab_size": 2267,
+      "ttr_10k": 0.1851,
+      "H_word_unigram": 9.9004,
+      "H_word_cond": 3.3906,
+      "zipf_alpha": 0.5725,
+      "zipf_r2": 0.9491,
+      "heaps_beta": 0.5842,
+      "mean_word_len": 5.9105,
+      "sd_word_len": 1.7432,
+      "fano_len_dispersion": 0.5141,
+      "exact_adjacent_repeat_pct": 0.0333,
+      "adjacent_lev1_pct": 0.1467,
+      "adjacent_lev1_shuffled_pct": 0.3936,
+      "adjacent_lev1_zscore": -5.14,
+      "cross_word_boundary_char_MI_bits": 0.3354,
+      "topical_keyword_excess_MI_bits": 0.01174
+    },
+    {
+      "name": "Plaintext Early Italian (Dante)",
+      "alphabet_size": 32,
+      "H1_with_space": 4.0137,
+      "H1_no_space": 4.1183,
+      "h2_stream": 3.1514,
+      "h3_stream": 2.6405,
+      "h2_intraword": 3.0667,
+      "token_count": 15000,
+      "vocab_size": 3778,
+      "ttr_10k": 0.283,
+      "H_word_unigram": 9.5659,
+      "H_word_cond": 3.6126,
+      "zipf_alpha": 0.9883,
+      "zipf_r2": 0.9895,
+      "heaps_beta": 0.7575,
+      "mean_word_len": 3.9663,
+      "sd_word_len": 2.2274,
+      "fano_len_dispersion": 1.2509,
+      "exact_adjacent_repeat_pct": 0.0267,
+      "adjacent_lev1_pct": 0.1067,
+      "adjacent_lev1_shuffled_pct": 0.1728,
+      "adjacent_lev1_zscore": -2.3,
+      "cross_word_boundary_char_MI_bits": 0.1746,
+      "topical_keyword_excess_MI_bits": 0.0357
+    }
+  ],
+  "boundary_mechanism_forensics": {
+    "within_vs_across_line_boundary_MI": {
+      "Currier_A_within_line_MI_bits": 0.145,
+      "Currier_A_across_linebreak_MI_bits": 0.0881,
+      "Currier_B_within_line_MI_bits": 0.2484,
+      "Currier_B_across_linebreak_MI_bits": 0.0716,
+      "Currier_B_top_within_line_transitions": [
+        {
+          "end_char": "s",
+          "next_start_char": "a",
+          "count": 210,
+          "pmi_bits": 2.59
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "r",
+          "count": 49,
+          "pmi_bits": 2.434
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "l",
+          "count": 150,
+          "pmi_bits": 2.321
+        },
+        {
+          "end_char": "r",
+          "next_start_char": "a",
+          "count": 744,
+          "pmi_bits": 1.784
+        },
+        {
+          "end_char": "l",
+          "next_start_char": "k",
+          "count": 292,
+          "pmi_bits": 1.567
+        },
+        {
+          "end_char": "d",
+          "next_start_char": "y",
+          "count": 28,
+          "pmi_bits": 1.529
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "k",
+          "count": 40,
+          "pmi_bits": 1.298
+        },
+        {
+          "end_char": "m",
+          "next_start_char": "c",
+          "count": 33,
+          "pmi_bits": 0.894
+        },
+        {
+          "end_char": "y",
+          "next_start_char": "q",
+          "count": 3009,
+          "pmi_bits": 0.781
+        },
+        {
+          "end_char": "n",
+          "next_start_char": "c",
+          "count": 1008,
+          "pmi_bits": 0.726
+        }
+      ],
+      "Currier_A_top_within_line_transitions": [
+        {
+          "end_char": "o",
+          "next_start_char": "r",
+          "count": 59,
+          "pmi_bits": 3.425
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "l",
+          "count": 46,
+          "pmi_bits": 3.259
+        },
+        {
+          "end_char": "s",
+          "next_start_char": "a",
+          "count": 67,
+          "pmi_bits": 2.28
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "k",
+          "count": 78,
+          "pmi_bits": 1.601
+        },
+        {
+          "end_char": "o",
+          "next_start_char": "t",
+          "count": 34,
+          "pmi_bits": 1.355
+        },
+        {
+          "end_char": "r",
+          "next_start_char": "a",
+          "count": 119,
+          "pmi_bits": 1.228
+        },
+        {
+          "end_char": "y",
+          "next_start_char": "t",
+          "count": 133,
+          "pmi_bits": 0.987
+        },
+        {
+          "end_char": "y",
+          "next_start_char": "k",
+          "count": 241,
+          "pmi_bits": 0.893
+        },
+        {
+          "end_char": "s",
+          "next_start_char": "y",
+          "count": 40,
+          "pmi_bits": 0.799
+        },
+        {
+          "end_char": "y",
+          "next_start_char": "q",
+          "count": 450,
+          "pmi_bits": 0.657
+        }
+      ]
+    },
+    "boundary_contingency_svd_spectrum": {
+      "Voynich Currier B": {
+        "top1_singular_energy_pct": 61.12,
+        "top2_singular_energy_pct": 81.72,
+        "frobenius_coupling_norm": 0.5752
+      },
+      "Voynich Full ZL3b": {
+        "top1_singular_energy_pct": 65.05,
+        "top2_singular_energy_pct": 81.79,
+        "frobenius_coupling_norm": 0.4304
+      },
+      "Autokey-Naibbe+ (Italian)": {
+        "top1_singular_energy_pct": 43.02,
+        "top2_singular_energy_pct": 71.44,
+        "frobenius_coupling_norm": 0.6728
+      },
+      "Vanilla Naibbe (Italian)": {
+        "top1_singular_energy_pct": 39.15,
+        "top2_singular_energy_pct": 71.11,
+        "frobenius_coupling_norm": 0.0858
+      },
+      "Early Italian (Dante)": {
+        "top1_singular_energy_pct": 62.05,
+        "top2_singular_energy_pct": 83.38,
+        "frobenius_coupling_norm": 0.4188
+      },
+      "Classical Latin (Aeneid)": {
+        "top1_singular_energy_pct": 84.62,
+        "top2_singular_energy_pct": 91.66,
+        "frobenius_coupling_norm": 0.3048
+      }
+    }
+  }
+}

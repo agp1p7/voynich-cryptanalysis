@@ -1,0 +1,670 @@
+{
+  "zodiac_and_label_register": {
+    "zodiac_sign_summary": {
+      "f70v2": {
+        "sign": "Pisces (雙魚座)",
+        "roman_month_marginalia": "Mars (三月)",
+        "label_count": 30,
+        "sample_labels": [
+          "otalalg",
+          "ykary",
+          "otar",
+          "oty",
+          "oky.ody",
+          "oty.ar",
+          "okala",
+          "otody"
+        ]
+      },
+      "f70v1": {
+        "sign": "Aries I (白羊座暗)",
+        "roman_month_marginalia": "Abril (四月)",
+        "label_count": 15,
+        "sample_labels": [
+          "otalchy.tar.am.dy",
+          "opchey.sal",
+          "otakaizan",
+          "okalal",
+          "otaly",
+          "oalcheg",
+          "otchodals",
+          "okolshy"
+        ]
+      },
+      "f71r": {
+        "sign": "Aries II (白羊座亮)",
+        "roman_month_marginalia": "Abril (四月)",
+        "label_count": 15,
+        "sample_labels": [
+          "oteos.arar",
+          "okldam",
+          "oteoaldy",
+          "oteolar",
+          "okeoaly",
+          "otaleky",
+          "otalsar",
+          "cheary"
+        ]
+      },
+      "f71v": {
+        "sign": "Taurus I (金牛座亮)",
+        "roman_month_marginalia": "May (五月)",
+        "label_count": 15,
+        "sample_labels": [
+          "char.arom",
+          "chfaly",
+          "okolar",
+          "otchody",
+          "alcphy",
+          "otaiin",
+          "okaraiin",
+          "otar.ar.aly"
+        ]
+      },
+      "f72r1": {
+        "sign": "Taurus II (金牛座暗)",
+        "roman_month_marginalia": "May (五月)",
+        "label_count": 15,
+        "sample_labels": [
+          "oshodady",
+          "chdaiirdainy",
+          "oaiin.ar.ary",
+          "okalam",
+          "ytalshdy",
+          "char.alif",
+          "otaraldy",
+          "otaiin.otain"
+        ]
+      },
+      "f72r2": {
+        "sign": "Gemini (雙子座)",
+        "roman_month_marginalia": "Iony (六月)",
+        "label_count": 29,
+        "sample_labels": [
+          "ofchdamy",
+          "oklairdy",
+          "okaram",
+          "okairy",
+          "okealar",
+          "otaraldy",
+          "okalar",
+          "okal"
+        ]
+      },
+      "f72r3": {
+        "sign": "Cancer (巨蟹座)",
+        "roman_month_marginalia": "Iollet (七月)",
+        "label_count": 30,
+        "sample_labels": [
+          "olkalaiin",
+          "olalsy",
+          "oraiinam",
+          "osarsheeeo",
+          "otoaiin",
+          "opoiiinoin.al.ches",
+          "ypaiin.alaly",
+          "oteey.daiin"
+        ]
+      },
+      "f72v3": {
+        "sign": "Leo (獅子座)",
+        "roman_month_marginalia": "Augst (八月)",
+        "label_count": 30,
+        "sample_labels": [
+          "ocham",
+          "orchey",
+          "okam",
+          "okey",
+          "otcheody",
+          "okyeeshy",
+          "cyofaiin",
+          "okaly"
+        ]
+      },
+      "f72v2": {
+        "sign": "Virgo (處女座)",
+        "roman_month_marginalia": "Septembr (九月)",
+        "label_count": 30,
+        "sample_labels": [
+          "oeedey",
+          "oeeodaiin",
+          "okeoram",
+          "air.aim",
+          "oshesy",
+          "okeary",
+          "cheoetey",
+          "cheoldy"
+        ]
+      },
+      "f72v1": {
+        "sign": "Libra (天秤座)",
+        "roman_month_marginalia": "Octobre (十月)",
+        "label_count": 30,
+        "sample_labels": [
+          "oeeoty",
+          "octhy",
+          "oteoly",
+          "okeoly",
+          "oeees",
+          "ocfhhy",
+          "oees",
+          "okeeoly"
+        ]
+      },
+      "f73r": {
+        "sign": "Scorpio (天蠍座)",
+        "roman_month_marginalia": "Novembr (十一月)",
+        "label_count": 30,
+        "sample_labels": [
+          "otaly",
+          "chockhy",
+          "otedy",
+          "yteeody",
+          "otaly",
+          "okeody",
+          "oteedyl",
+          "ykeedy"
+        ]
+      },
+      "f73v": {
+        "sign": "Sagittarius (射手座)",
+        "roman_month_marginalia": "Decembr (十二月)",
+        "label_count": 30,
+        "sample_labels": [
+          "okol",
+          "oteody",
+          "oteedy",
+          "eeeody",
+          "okeody",
+          "sheol",
+          "odees",
+          "eery"
+        ]
+      }
+    },
+    "ordinal_1_to_30_hypothesis_test": {
+      "total_same_degree_pairs_checked": 833,
+      "exact_positional_matches": 0,
+      "positional_match_rate_pct": 0.0,
+      "mean_cross_sign_jaccard_overlap": 0.018,
+      "unique_zodiac_label_tokens": 283,
+      "total_zodiac_label_tokens": 350,
+      "top15_zodiac_label_words": [
+        [
+          "otaly",
+          6
+        ],
+        [
+          "otar",
+          5
+        ],
+        [
+          "ar",
+          5
+        ],
+        [
+          "otal",
+          5
+        ],
+        [
+          "oky",
+          4
+        ],
+        [
+          "okeey",
+          4
+        ],
+        [
+          "okal",
+          4
+        ],
+        [
+          "okaly",
+          4
+        ],
+        [
+          "am",
+          3
+        ],
+        [
+          "ary",
+          3
+        ],
+        [
+          "okeody",
+          3
+        ],
+        [
+          "oty",
+          2
+        ],
+        [
+          "otaldar",
+          2
+        ],
+        [
+          "okody",
+          2
+        ],
+        [
+          "arar",
+          2
+        ]
+      ]
+    },
+    "label_vs_prose_morphology": {
+      "standalone_labels_L": {
+        "total_words": 542,
+        "unique_ratio_ttr": 0.8173,
+        "mean_len": 5.328,
+        "starts_qo_pct": 1.48,
+        "starts_o_ok_ot_pct": 51.11,
+        "starts_ch_sh_pct": 8.67,
+        "ends_y_dy_pct": 38.19,
+        "ends_ar_al_am_pct": 30.07,
+        "ends_aiin_iin_pct": 3.32,
+        "ends_edy_pct": 2.03
+      },
+      "zodiac_labels_Lz": {
+        "total_words": 350,
+        "unique_ratio_ttr": 0.8086,
+        "mean_len": 5.629,
+        "starts_qo_pct": 0.29,
+        "starts_o_ok_ot_pct": 67.71,
+        "starts_ch_sh_pct": 8.29,
+        "ends_y_dy_pct": 46.0,
+        "ends_ar_al_am_pct": 30.0,
+        "ends_aiin_iin_pct": 7.14,
+        "ends_edy_pct": 3.14
+      },
+      "running_prose_P": {
+        "total_words": 35514,
+        "unique_ratio_ttr": 0.2047,
+        "mean_len": 4.988,
+        "starts_qo_pct": 14.65,
+        "starts_o_ok_ot_pct": 20.99,
+        "starts_ch_sh_pct": 24.7,
+        "ends_y_dy_pct": 40.72,
+        "ends_ar_al_am_pct": 29.21,
+        "ends_aiin_iin_pct": 11.3,
+        "ends_edy_pct": 11.37
+      }
+    }
+  },
+  "herbal_pharma_cross_references": {
+    "total_botanical_identifications_in_ZL3b": 82,
+    "sample_botanical_identifications": {
+      "f1v": "uva lupi, aterpa belladonn[a], solatrum d[iv|w]ale, solanum nigrum=morella",
+      "f2r": "Cyanus segelis coeruleus (Kornblume), centaurea (cf. Holm)",
+      "f2v": "Collocasia, Egyptian lotus, Nymphoides Peltata (R. Zandbergen)",
+      "f3r": "crassulatea (Cretan Dittany)",
+      "f4r": "Hypericum; Centaurium Erythaea (O'Neill)",
+      "f4v": "Convulvula Ipomea? (climbing plant)",
+      "f5r": "[Herba] Paris, Indian Cucumber?",
+      "f5v": "Paretaria Urtica (O'Neill)",
+      "f6r": "Asclepiades, but with wrong leaves (of Pediculum)",
+      "f6v": "blackgum tree?, arctium? Bidens(sp?)kyptis (O'Neill),",
+      "f7v": "polygonum persicaria, potentilla silvestris, oculus christi",
+      "f8r": "Praenanthes (O'Neill), Atriplex hastata (spinach?)(Voynich)"
+    },
+    "cross_referenced_plant_pairs_count": 12,
+    "pharma_labels_tested_against_paired_herbal": 132,
+    "exact_label_match_in_paired_herbal_pct": 1.52,
+    "random_unpaired_herbal_null_match_pct": 2.45,
+    "stem4_match_in_paired_herbal_pct": 14.39,
+    "sample_cross_reference_pairs": [
+      {
+        "folio_a": "f1v",
+        "folio_b": "f102r1",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chol",
+          "daiin",
+          "dal",
+          "dol",
+          "okol",
+          "or"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r1[3,2] (Petersen, Stolfi)"
+      },
+      {
+        "folio_a": "f18v",
+        "folio_b": "f102r2",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "daiin",
+          "dor",
+          "or",
+          "qokol",
+          "qotchy",
+          "s"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r2[3,1] ? (FSG, Stolfi)"
+      },
+      {
+        "folio_a": "f19r",
+        "folio_b": "f102v1",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chol",
+          "chor",
+          "daiin",
+          "dar",
+          "dy",
+          "or",
+          "os",
+          "y"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102v1[2,2] ? (Stolfi)"
+      },
+      {
+        "folio_a": "f23r",
+        "folio_b": "f102r2",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chol",
+          "daiin",
+          "dol",
+          "okol",
+          "ol",
+          "qokeey",
+          "qokol",
+          "s",
+          "y"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r2[3,1] (FSG, GL)"
+      },
+      {
+        "folio_a": "f32v",
+        "folio_b": "f102r2",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chckhy",
+          "chey",
+          "chol",
+          "cthol",
+          "d",
+          "da",
+          "daiin",
+          "dor",
+          "l",
+          "o"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r2[1,2] ? (FSG, Stolfi)"
+      },
+      {
+        "folio_a": "f37v",
+        "folio_b": "f102r1",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chol",
+          "daiin",
+          "dain",
+          "dor",
+          "dy",
+          "s",
+          "sol"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r1[3,1] ? (Stolfi)"
+      },
+      {
+        "folio_a": "f39r",
+        "folio_b": "f95r2",
+        "sec_a": "H",
+        "sec_b": "H",
+        "shared_words": [
+          "chckhy",
+          "chdy",
+          "chedy",
+          "cheol",
+          "chol",
+          "chor",
+          "daiin",
+          "eeedy",
+          "kar",
+          "okam"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f95r2 ? (Stolfi)"
+      },
+      {
+        "folio_a": "f47v",
+        "folio_b": "f102r2",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "chody",
+          "chol",
+          "daiin",
+          "dor",
+          "o",
+          "ody",
+          "saiin",
+          "sheey"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f102r2[1,1] (Petersen)"
+      },
+      {
+        "folio_a": "f48r",
+        "folio_b": "f89v2",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "aiin",
+          "chy",
+          "daiin",
+          "dain",
+          "dal",
+          "dam",
+          "dol",
+          "l",
+          "o",
+          "okam"
+        ],
+        "label_matches_in_other": [
+          "okam"
+        ],
+        "note": "# Same plant as f89v2[3,4] ? (Stolfi)"
+      },
+      {
+        "folio_a": "f90v2",
+        "folio_b": "f100r",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "cheol",
+          "chos",
+          "daiin",
+          "oteey",
+          "qokeey",
+          "qokeol",
+          "s",
+          "sheey",
+          "shey"
+        ],
+        "label_matches_in_other": [],
+        "note": "# Same plant as f100r[1,3] ? (Stolfi)"
+      },
+      {
+        "folio_a": "f90v1",
+        "folio_b": "f100r",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "cheol",
+          "chol",
+          "chor",
+          "cthey",
+          "daiin",
+          "keey",
+          "okeeol",
+          "oteol",
+          "s",
+          "sheor"
+        ],
+        "label_matches_in_other": [
+          "oteol"
+        ],
+        "note": "# Same plant as f100r[1,3] ? (Stolfi)"
+      },
+      {
+        "folio_a": "f96v",
+        "folio_b": "f99r",
+        "sec_a": "H",
+        "sec_b": "P",
+        "shared_words": [
+          "checkhey",
+          "cheom",
+          "ckhey",
+          "daiin",
+          "sar",
+          "sheey",
+          "y"
+        ],
+        "label_matches_in_other": [
+          "y"
+        ],
+        "note": "# Same plant as f99r[4,1] ? (GL)"
+      }
+    ]
+  },
+  "bax_2014_monte_carlo_validation": {
+    "unseen_herbal_folios_tested": 76,
+    "bax_2014_mean_consonant_lcs_similarity": 0.2372,
+    "random_500_tables_mean_similarity": 0.1995,
+    "random_500_tables_sd": 0.0408,
+    "bax_z_score": 0.923,
+    "bax_empirical_p_value": 0.188,
+    "f1r_line1_under_bax_phonetics": [
+      "fachys -> /fakis/",
+      "ykal -> /ikal/",
+      "ar -> /ar/",
+      "ataiin -> /atan/",
+      "shol -> /sol/",
+      "shory -> /sori/",
+      "cthres -> /kres/",
+      "y -> /i/",
+      "kor -> /kor/",
+      "sholdy -> /soldi/"
+    ],
+    "sample_unseen_herbal_tests": [
+      {
+        "folio": "f1v",
+        "eva_headword": "kchsy",
+        "bax_phonetic": "kksi",
+        "best_plant_cand": "solanum",
+        "cons_lcs_sim": 0.25
+      },
+      {
+        "folio": "f2v",
+        "eva_headword": "kooiin",
+        "bax_phonetic": "koon",
+        "best_plant_cand": "egyptian",
+        "cons_lcs_sim": 0.25
+      },
+      {
+        "folio": "f3r",
+        "eva_headword": "tsheos",
+        "bax_phonetic": "tseos",
+        "best_plant_cand": "dittany",
+        "cons_lcs_sim": 0.333
+      },
+      {
+        "folio": "f4r",
+        "eva_headword": "kodalchy",
+        "bax_phonetic": "kodalki",
+        "best_plant_cand": "neill",
+        "cons_lcs_sim": 0.25
+      },
+      {
+        "folio": "f4v",
+        "eva_headword": "pchooiin",
+        "bax_phonetic": "pkoon",
+        "best_plant_cand": "ipomea",
+        "cons_lcs_sim": 0.333
+      },
+      {
+        "folio": "f5r",
+        "eva_headword": "kchody",
+        "bax_phonetic": "kkodi",
+        "best_plant_cand": "indian",
+        "cons_lcs_sim": 0.333
+      },
+      {
+        "folio": "f5v",
+        "eva_headword": "k",
+        "bax_phonetic": "k",
+        "best_plant_cand": "",
+        "cons_lcs_sim": 0.0
+      },
+      {
+        "folio": "f6v",
+        "eva_headword": "koary",
+        "bax_phonetic": "koari",
+        "best_plant_cand": "arctium",
+        "cons_lcs_sim": 0.25
+      },
+      {
+        "folio": "f7v",
+        "eva_headword": "polyshy",
+        "bax_phonetic": "polisi",
+        "best_plant_cand": "oculus",
+        "cons_lcs_sim": 0.667
+      },
+      {
+        "folio": "f8r",
+        "eva_headword": "pshol",
+        "bax_phonetic": "psol",
+        "best_plant_cand": "atriplex",
+        "cons_lcs_sim": 0.4
+      },
+      {
+        "folio": "f8v",
+        "eva_headword": "chod",
+        "bax_phonetic": "kod",
+        "best_plant_cand": "",
+        "cons_lcs_sim": 0.0
+      },
+      {
+        "folio": "f9r",
+        "eva_headword": "tydlo",
+        "bax_phonetic": "tidlo",
+        "best_plant_cand": "sallkraut",
+        "cons_lcs_sim": 0.2
+      }
+    ]
+  },
+  "extraneous_marginalia_forensics": [
+    {
+      "folio": "f1r (右邊緣與底邊, Archive.org 第3頁)",
+      "script": "拉丁字母與早期近代署名 (紫外光/多光譜還原)",
+      "transcription": "右緣縱列 a, b, c, d, e, f, g, h, i, k...o, p, q, r 及伏尼契字元對照草稿；底邊擦除簽名 'Jacobi a Tepenecz'",
+      "cryptanalytic_verdict": "Lisa Fagin Davis 等學者多光譜影像證實，右緣字母表為 17 世紀布拉格藏家嘗試建立密碼表的失敗筆記，並非原作者留下的金鑰；底邊簽名證實手稿於 1608 年前後曾歸魯道夫二世御醫 Jacobus Sinapius (de Tepenecz) 所有。"
+    },
+    {
+      "folio": "f70v2–f73v (黃道星象篇中心圓章)",
+      "script": "西方拉丁字母草書 (後人補註)",
+      "transcription": "Mars, Abril, May, Iony, Iollet, Augst, Septembr, Octobre, Novembr, Decembr",
+      "cryptanalytic_verdict": "拼法具明確中世紀晚期奧克語／法蘭克-普羅旺斯語或加泰隆語特徵（如 Abril, Iony, Iollet），顯示手稿在 15 世紀末至 16 世紀曾流傳於阿爾卑斯山南麓、法國東南部或北義大利，但此為後人依星座圖案標註之月份，與內外圈 300 個伏尼契星女標籤無字音對應。"
+    },
+    {
+      "folio": "f116v (全書最末葉背面)",
+      "script": "拉丁哥德草書混雜少數伏尼契字形與中古高地德語",
+      "transcription": "+ anchiton (nuchicon) oladab<yd> + multo<d> + tc + c<h>vc + porta<d> ... + fix + marix + mocix + vix + ahra + maria + / oror.sheey [valsch vbren so nim gaf mich o]",
+      "cryptanalytic_verdict": "典型 15 世紀末中歐／南德醫療驅邪祝禱公式（marix/matrix 子宮止血或退燒護符變體），夾雜兩個伏尼契詞彙 'oror.sheey' 與德語詞素；證實手稿早期即位於阿爾卑斯山北側德語區，但無法據此反推出正文替換規則。"
+    }
+  ]
+}

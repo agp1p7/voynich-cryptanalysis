@@ -1,0 +1,87 @@
+{
+  "voynich_targets": {
+    "starred_recipes_count": 292,
+    "starred_recipes_mean_words": 39.87,
+    "starred_recipes_adj_jaccard_pct": 6.078,
+    "herbal_folios_count": 128,
+    "herbal_folios_mean_words": 90.34,
+    "herbal_folios_adj_jaccard_pct": 9.25
+  },
+  "historical_candidates": [
+    {
+      "candidate_source": "Macer Floridus: De Viribus Herbarum (11th-c. Herbal)",
+      "paragraphs_parsed": 940,
+      "plain_words_analyzed": 15000,
+      "plain_mean_para_words": 31.26,
+      "naibbe_expansion_factor": 3.659,
+      "naibbe_encrypted_mean_para_words": 114.4,
+      "plain_adj_entry_jaccard_pct": 8.797,
+      "encrypted_adj_entry_jaccard_pct": 8.148,
+      "wasserstein_dist_plain_vs_VMS_recipes": 12.59,
+      "wasserstein_dist_encrypted_vs_VMS_recipes": 74.53,
+      "wasserstein_dist_encrypted_vs_VMS_herbal": 48.79,
+      "super_spectrum_L2_dist_vs_VMS_recipes": 0.2539,
+      "super_spectrum_L2_dist_vs_VMS_currierB": 0.149
+    },
+    {
+      "candidate_source": "Apicius: De Re Coquinaria (Latin Short Recipes)",
+      "paragraphs_parsed": 261,
+      "plain_words_analyzed": 7169,
+      "plain_mean_para_words": 27.47,
+      "naibbe_expansion_factor": 3.741,
+      "naibbe_encrypted_mean_para_words": 102.77,
+      "plain_adj_entry_jaccard_pct": 11.992,
+      "encrypted_adj_entry_jaccard_pct": 7.271,
+      "wasserstein_dist_plain_vs_VMS_recipes": 13.77,
+      "wasserstein_dist_encrypted_vs_VMS_recipes": 62.92,
+      "wasserstein_dist_encrypted_vs_VMS_herbal": 51.71,
+      "super_spectrum_L2_dist_vs_VMS_recipes": 0.5902,
+      "super_spectrum_L2_dist_vs_VMS_currierB": 0.4093
+    },
+    {
+      "candidate_source": "Petrarch: Contra Medicum (14th-c. N. Italian Medical)",
+      "paragraphs_parsed": 32,
+      "plain_words_analyzed": 2909,
+      "plain_mean_para_words": 90.91,
+      "naibbe_expansion_factor": 3.682,
+      "naibbe_encrypted_mean_para_words": 334.75,
+      "plain_adj_entry_jaccard_pct": 5.237,
+      "encrypted_adj_entry_jaccard_pct": 10.385,
+      "wasserstein_dist_plain_vs_VMS_recipes": 58.99,
+      "wasserstein_dist_encrypted_vs_VMS_recipes": 294.88,
+      "wasserstein_dist_encrypted_vs_VMS_herbal": 259.41,
+      "super_spectrum_L2_dist_vs_VMS_recipes": 0.5639,
+      "super_spectrum_L2_dist_vs_VMS_currierB": 0.4704
+    },
+    {
+      "candidate_source": "Pliny: Naturalis Historia (Latin Encyclopedia)",
+      "paragraphs_parsed": 507,
+      "plain_words_analyzed": 15000,
+      "plain_mean_para_words": 64.26,
+      "naibbe_expansion_factor": 3.946,
+      "naibbe_encrypted_mean_para_words": 253.59,
+      "plain_adj_entry_jaccard_pct": 5.429,
+      "encrypted_adj_entry_jaccard_pct": 13.178,
+      "wasserstein_dist_plain_vs_VMS_recipes": 30.42,
+      "wasserstein_dist_encrypted_vs_VMS_recipes": 213.72,
+      "wasserstein_dist_encrypted_vs_VMS_herbal": 163.73,
+      "super_spectrum_L2_dist_vs_VMS_recipes": 0.4879,
+      "super_spectrum_L2_dist_vs_VMS_currierB": 0.3512
+    },
+    {
+      "candidate_source": "Virgil: Aeneidos (Classical Epic Control)",
+      "paragraphs_parsed": 9810,
+      "plain_words_analyzed": 15000,
+      "plain_mean_para_words": 6.51,
+      "naibbe_expansion_factor": 3.778,
+      "naibbe_encrypted_mean_para_words": 24.58,
+      "plain_adj_entry_jaccard_pct": 0.644,
+      "encrypted_adj_entry_jaccard_pct": 4.595,
+      "wasserstein_dist_plain_vs_VMS_recipes": 33.36,
+      "wasserstein_dist_encrypted_vs_VMS_recipes": 16.29,
+      "wasserstein_dist_encrypted_vs_VMS_herbal": 65.76,
+      "super_spectrum_L2_dist_vs_VMS_recipes": 0.2139,
+      "super_spectrum_L2_dist_vs_VMS_currierB": 0.3704
+    }
+  ]
+}

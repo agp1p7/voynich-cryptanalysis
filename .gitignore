@@ -1,0 +1,20 @@
+# Virtual environments & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Bulk cached raw scans & external Gutenberg/Wikisource raw text downloads
+# (Automatically fetched on demand by scripts/00_acquire_data.py, 15_herbal_multimodal_vision.py, 21_northern_italian_vernacular.py)
+data/images/herbal_batch/
+data/reference_langs/*.txt
+data/historical_candidates/*.txt
+data/vernacular_romance/*.txt
+data/corpus/ia_abbyy_ocr_djvu.txt
+data/corpus/naibbe/references/voynichesque_sweep_log_nathist_5000n.csv
+
+# OS artifacts
+.DS_Store
+Thumbs.db

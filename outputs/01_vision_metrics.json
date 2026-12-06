@@ -1,0 +1,131 @@
+{
+  "scandata_and_ocr": {
+    "total_ia_leaves": 209,
+    "median_orig_width_px": 1166,
+    "median_orig_height_px": 1537,
+    "foldout_leaf_count": 0,
+    "sample_foldouts": [],
+    "abbyy_ocr_total_bytes": 7557,
+    "abbyy_ocr_nonempty_lines": 434,
+    "abbyy_ocr_alnum_tokens": 865,
+    "bookplate_recognized_tokens": [
+      "YALE",
+      "LIBRARY"
+    ],
+    "voynich_body_false_ocr_tokens_count": 863,
+    "voynich_body_false_ocr_top15": [
+      [
+        "i",
+        63
+      ],
+      [
+        "f",
+        56
+      ],
+      [
+        "r",
+        46
+      ],
+      [
+        "t",
+        36
+      ],
+      [
+        "1",
+        32
+      ],
+      [
+        "J",
+        28
+      ],
+      [
+        "I",
+        22
+      ],
+      [
+        "T",
+        17
+      ],
+      [
+        "l",
+        16
+      ],
+      [
+        "4",
+        16
+      ],
+      [
+        "j",
+        16
+      ],
+      [
+        "V",
+        15
+      ],
+      [
+        "m",
+        14
+      ],
+      [
+        "A",
+        14
+      ],
+      [
+        "s",
+        11
+      ]
+    ],
+    "sample_ocr_gibberish_lines": [
+      "^^^",
+      "Sf*.-*",
+      "!l",
+      "« %o)t «H<",
+      "^4^,",
+      "n",
+      "<./.-.,",
+      "^^^.",
+      "~-x>!f ■-\";'•",
+      "^1^",
+      "1>^",
+      "/r\"- ^^",
+      ".^^"
+    ]
+  },
+  "f1r_vision_segmentation": {
+    "image_dimensions_wh": [
+      1116,
+      1537
+    ],
+    "crop_dimensions_wh": [
+      893,
+      1307
+    ],
+    "detected_text_lines_on_f1r": 29,
+    "ink_coverage_fraction": 0.135,
+    "red_rubric_pixel_count": 3525,
+    "intra_line_gap_total_measured": 1014,
+    "narrow_intraword_gaps_1_5px": 629,
+    "ambiguous_transition_gaps_6_11px": 199,
+    "definite_word_spaces_12_45px": 173,
+    "ambiguous_to_word_space_ratio": 0.5349,
+    "median_glyph_component_width_px": 10.0
+  },
+  "folio_pigments": {
+    "n004_f2r_herbal.jpg": {
+      "green_pigment_fraction": 0.1352,
+      "red_brown_pigment_fraction": 0.3393
+    },
+    "n126_f70v2_pisces.jpg": {
+      "green_pigment_fraction": 0.0015,
+      "red_brown_pigment_fraction": 0.1947
+    },
+    "n142_balneological.jpg": {
+      "green_pigment_fraction": 0.0357,
+      "red_brown_pigment_fraction": 0.2069
+    },
+    "n206_end_leaf206.jpg": {
+      "green_pigment_fraction": 0.0011,
+      "red_brown_pigment_fraction": 0.0155
+    }
+  }
+}

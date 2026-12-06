@@ -1,0 +1,351 @@
+{
+  "isolog_pairs_aligned": 155,
+  "exact_identity_slots": 140,
+  "non_identical_in_situ_substitutions": 423,
+  "mutation_mechanism_breakdown": {
+    "FULL_SUPPLETIVE_HOMOPHONE (跨子表完全異形同音詞: 如 daiin<->chedy, ar<->aiin)": {
+      "count": 197,
+      "pct_of_substitutions": 46.57
+    },
+    "PREFIX_TABLE_SHIFT (同詞尾、前綴表切換: 如 qo-<->o-<->l-<->∅)": {
+      "count": 76,
+      "pct_of_substitutions": 17.97
+    },
+    "MINIM_LOOP_ALLOGRAPH (連鉤/豎筆數自由變體: e<->ee, i<->ii)": {
+      "count": 64,
+      "pct_of_substitutions": 15.13
+    },
+    "BENCH_GALLOWS_SWAP (連拱/絞架對偶替換: ch<->sh, k<->t)": {
+      "count": 50,
+      "pct_of_substitutions": 11.82
+    },
+    "SUFFIX_CODA_SHIFT (同前綴核心、詞尾表切換: 如 -edy<->-eey<->-aiin)": {
+      "count": 36,
+      "pct_of_substitutions": 8.51
+    }
+  },
+  "top25_in_situ_word_equations": [
+    [
+      "chedy === shedy (VL-006)",
+      24
+    ],
+    [
+      "qokedy === qokeedy (VL-004)",
+      14
+    ],
+    [
+      "qokaiin === qokain (VL-009)",
+      14
+    ],
+    [
+      "qokal === qol (VL-013)",
+      13
+    ],
+    [
+      "daiin === dain (VL-001)",
+      7
+    ],
+    [
+      "l === r (VL-016)",
+      6
+    ],
+    [
+      "chckhy === chey (VL-003)",
+      6
+    ],
+    [
+      "chedy === sheedy (VL-006)",
+      5
+    ],
+    [
+      "qokeey === qokey (VL-010)",
+      5
+    ],
+    [
+      "lchedy === qokeey (VL-010)",
+      5
+    ],
+    [
+      "ol === y (VL-008)",
+      5
+    ],
+    [
+      "shedy === sheedy (VL-006)",
+      5
+    ],
+    [
+      "lchey === qokeey (VL-010)",
+      4
+    ],
+    [
+      "qokaiin === qokol (VL-009)",
+      4
+    ],
+    [
+      "chey === shey (VL-003)",
+      4
+    ],
+    [
+      "qokedy === qoteedy (VL-004)",
+      4
+    ],
+    [
+      "chdy === qokeedy (VL-004)",
+      4
+    ],
+    [
+      "chol === daiin (VL-001)",
+      4
+    ],
+    [
+      "cheedy === shedy (VL-006)",
+      3
+    ],
+    [
+      "okaiin === saiin (VL-005)",
+      3
+    ],
+    [
+      "qoky === qotal (VL-015)",
+      3
+    ],
+    [
+      "okaiin === sain (VL-005)",
+      3
+    ],
+    [
+      "cheol === sheey (VL-003)",
+      3
+    ],
+    [
+      "qokeedy === qoteedy (VL-004)",
+      3
+    ],
+    [
+      "qokchy === qoky (VL-015)",
+      3
+    ]
+  ],
+  "top15_prefix_table_swaps": [
+    [
+      "ch- <-> sh-",
+      26
+    ],
+    [
+      "qok- <-> qoke-",
+      15
+    ],
+    [
+      "ch- <-> she-",
+      5
+    ],
+    [
+      "c- <-> s-",
+      5
+    ],
+    [
+      "sh- <-> she-",
+      5
+    ],
+    [
+      "qok- <-> qote-",
+      4
+    ],
+    [
+      "che- <-> sh-",
+      3
+    ],
+    [
+      "oka- <-> sa-",
+      3
+    ],
+    [
+      "qoke- <-> qote-",
+      3
+    ],
+    [
+      "ok- <-> qoke-",
+      3
+    ],
+    [
+      "opch- <-> ot-",
+      3
+    ],
+    [
+      "k- <-> sh-",
+      2
+    ],
+    [
+      "oka- <-> ota-",
+      2
+    ],
+    [
+      "ch- <-> che-",
+      2
+    ],
+    [
+      "qoke- <-> qokee-",
+      2
+    ]
+  ],
+  "top15_hand2_to_hand3_shifts": [
+    [
+      "Hand2:shedy -> Hand3:chedy",
+      6
+    ],
+    [
+      "Hand2:qokain -> Hand3:qokaiin",
+      4
+    ],
+    [
+      "Hand2:sheedy -> Hand3:chedy",
+      3
+    ],
+    [
+      "Hand2:qokedy -> Hand3:qokeedy",
+      3
+    ],
+    [
+      "Hand2:qol -> Hand3:qokal",
+      3
+    ],
+    [
+      "Hand2:cheey -> Hand3:sheey",
+      2
+    ],
+    [
+      "Hand2:cheor -> Hand3:daiin",
+      2
+    ],
+    [
+      "Hand2:okaiin -> Hand3:sain",
+      2
+    ],
+    [
+      "Hand2:qokey -> Hand3:qokeey",
+      2
+    ],
+    [
+      "Hand2:qoky -> Hand3:qokchy",
+      2
+    ],
+    [
+      "Hand2:qokeey -> Hand3:lchedy",
+      2
+    ],
+    [
+      "Hand2:otedy -> Hand3:opchedy",
+      2
+    ],
+    [
+      "Hand2:daiin -> Hand3:dain",
+      2
+    ],
+    [
+      "Hand2:qokeeedy -> Hand3:qokeedy",
+      2
+    ],
+    [
+      "Hand2:qokaiin -> Hand3:qokain",
+      2
+    ]
+  ],
+  "sample_needleman_wunsch_alignments": [
+    {
+      "line_a_ref": "f76v (Sec=B, Hand=2)",
+      "line_b_ref": "f106r (Sec=S, Hand=3)",
+      "lexeme_jaccard": 0.75,
+      "surface_jaccard": 0.071,
+      "aligned_slot_equations": [
+        "sheor === shaiin [VL-056]",
+        "cheey === sheey [VL-003]",
+        "r === lkaiin [VL-016]",
+        "cheedy === shedy [VL-006]"
+      ]
+    },
+    {
+      "line_a_ref": "f77v (Sec=B, Hand=2)",
+      "line_b_ref": "f84r (Sec=B, Hand=2)",
+      "lexeme_jaccard": 0.778,
+      "surface_jaccard": 0.1,
+      "aligned_slot_equations": [
+        "chdy === qokedy [VL-004]",
+        "chedy === shedy [VL-006]",
+        "qokey === shckhy [VL-010]",
+        "dal === dal [VL-007]"
+      ]
+    },
+    {
+      "line_a_ref": "f76v (Sec=B, Hand=2)",
+      "line_b_ref": "f108v (Sec=S, Hand=3)",
+      "lexeme_jaccard": 0.875,
+      "surface_jaccard": 0.2,
+      "aligned_slot_equations": [
+        "cheor === daiin [VL-001]",
+        "sheedy === chedy [VL-006]",
+        "oekeedy === sholkeedy [VL-022]",
+        "qokeey === qokeey [VL-010]",
+        "qokedy === qokeedy [VL-004]",
+        "oteedy === oteedy [VL-014]",
+        "shedam === lchedam [VL-095]"
+      ]
+    },
+    {
+      "line_a_ref": "f78v (Sec=B, Hand=2)",
+      "line_b_ref": "f80v (Sec=B, Hand=2)",
+      "lexeme_jaccard": 0.667,
+      "surface_jaccard": 0.0,
+      "aligned_slot_equations": [
+        "or === oiin [VL-002]",
+        "otain === olkain [VL-005]",
+        "ol === ol [VL-008]",
+        "shedy === chedy [VL-006]"
+      ]
+    },
+    {
+      "line_a_ref": "f77r (Sec=B, Hand=2)",
+      "line_b_ref": "f79v (Sec=B, Hand=2)",
+      "lexeme_jaccard": 0.714,
+      "surface_jaccard": 0.071,
+      "aligned_slot_equations": [
+        "lchey === qokeey [VL-010]",
+        "qokeedy === oteey [VL-004]",
+        "qokeey === qokeey [VL-010]"
+      ]
+    },
+    {
+      "line_a_ref": "f79r (Sec=B, Hand=2)",
+      "line_b_ref": "f108r (Sec=S, Hand=3)",
+      "lexeme_jaccard": 0.636,
+      "surface_jaccard": 0.0,
+      "aligned_slot_equations": [
+        "daiin === cheeor [VL-001]",
+        "shedy === chedy [VL-006]",
+        "qotshedy === alkedy [VL-022]",
+        "qokain === rain [VL-009]"
+      ]
+    },
+    {
+      "line_a_ref": "f77v (Sec=B, Hand=2)",
+      "line_b_ref": "f80v (Sec=B, Hand=2)",
+      "lexeme_jaccard": 0.625,
+      "surface_jaccard": 0.0,
+      "aligned_slot_equations": [
+        "shedy === ychedy [VL-006]",
+        "saiin === okaiin [VL-005]",
+        "qokeedy === olkedy [VL-004]"
+      ]
+    },
+    {
+      "line_a_ref": "f84r (Sec=B, Hand=2)",
+      "line_b_ref": "f116r (Sec=S, Hand=3)",
+      "lexeme_jaccard": 0.625,
+      "surface_jaccard": 0.0,
+      "aligned_slot_equations": [
+        "okaiin === sain [VL-005]",
+        "shedy === chedy [VL-006]",
+        "qotedy === oteey [VL-004]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+﻿lexeme_id,canonical_headword,total_occurrences,corpus_share_pct,variant_count,top_variants,structural_role,dominant_section,dominant_section_share_pct,currier_B_affinity_pct,para_init_enrichment,line_fin_enrichment,label_enrichment
+VL-001,daiin,2342,6.092,21,daiin | chol | dain | chor | shol | chy | sho | cheor,CORE-SHARED (跨語體通用核心詞),H,56.7,33.5,0.11,0.69,0.51
+VL-002,aiin,1871,4.867,18,aiin | ar | or | al | ain | air | aiiin | oiin,CORE-B (Currier B 核心句法詞),S,41.0,80.8,0.03,0.59,1.24
+VL-003,chey,1605,4.175,22,chey | shey | cheey | cheol | sheey | chckhy | sheol | cheody,CORE-SHARED (跨語體通用核心詞),S,34.3,73.5,0.09,0.4,0.5
+VL-004,qokeedy,1459,3.795,25,qokeedy | qokedy | chdy | oteey | okedy | okeedy | qotedy | qoteedy,CORE-B (Currier B 核心句法詞),B,39.4,97.4,0.41,0.4,0.6
+VL-005,chedy,1334,3.47,19,chedy | shedy | sheedy | keedy | cheedy | checkhy | kedy | olchedy,CORE-B (Currier B 核心句法詞),B,42.1,99.1,0.0,0.49,0.25
+VL-006,okaiin,1329,3.457,46,okaiin | otaiin | okain | otal | okar | saiin | otain | char,CORE-B (Currier B 核心句法詞),S,41.6,83.3,0.49,0.6,0.59
+VL-007,s,1108,2.882,28,s | dar | dal | dor | sor | sal | osal | qotas,CORE-SHARED (跨語體通用核心詞),H,40.4,52.5,0.33,1.22,1.22
+VL-008,ol,1002,2.606,44,ol | y | cheos | cheal | otees | shos | cheeos | ychos,CORE-SHARED (跨語體通用核心詞),B,27.2,72.1,0.05,0.8,0.95
+VL-009,qokain,995,2.588,21,qokain | qokaiin | qokar | qokol | raiin | qotol | rain | kchdy,CORE-B (Currier B 核心句法詞),S,38.1,87.7,0.05,0.35,0.11
+VL-010,qokeey,739,1.922,19,qokeey | lchedy | qokey | shckhy | lchey | lol | qokeeey | lcheey,CORE-B (Currier B 核心句法詞),S,46.8,89.7,0.13,0.67,0.13
+VL-011,dy,668,1.738,14,dy | oky | chody | dam | odaiin | om | odain | odaiiin,CORE-SHARED (跨語體通用核心詞),H,50.0,50.3,0.0,2.61,0.98
+VL-012,opaiin,664,1.727,527,opaiin | otodaiin | qoted | cholaiin | qotedaiin | opchedaiin | kodaiin | otoaiin,PARA-INIT (段落開頭引導詞),S,38.3,63.0,3.61,1.22,0.59
+VL-013,qokal,510,1.327,16,qokal | qol | sol | qokeol | rol | ral | qokeeol | daiisol,CORE-B (Currier B 核心句法詞),B,52.4,82.9,0.1,0.61,0.27
+VL-014,otedy,502,1.306,29,otedy | oteedy | opchedy | chedaiin | shcthy | opchey | otchdy | chedain,CORE-B (Currier B 核心句法詞),S,45.4,95.3,0.52,0.56,1.05
+VL-015,qoky,495,1.288,33,qoky | qoty | qokchy | qotchy | qotal | choty | qotchd | tolchd,CORE-SHARED (跨語體通用核心詞),H,39.4,61.3,0.29,1.08,0.22
+VL-016,l,456,1.186,14,l | r | lkaiin | lkain | ro | dalaiin | okyd | saino,CORE-B (Currier B 核心句法詞),S,48.0,78.2,0.0,0.53,1.29
+VL-017,okeey,456,1.186,26,okeey | okey | okeol | lkeey | okeeey | qokeeo | okeeol | qokeo,CORE-SHARED (跨語體通用核心詞),S,46.3,69.4,0.12,0.57,1.23
+VL-018,okal,432,1.124,12,okal | otar | qotar | otair | chdar | otody | otaiir | opolde,CORE-B (Currier B 核心句法詞),S,43.1,86.0,0.0,0.7,1.27
+VL-019,v,385,1.001,257,v | octhy | ockhedy | doly | cheoly | octhody | okoly | ytchody,CORE-SHARED (跨語體通用核心詞),H,39.5,48.3,2.91,1.65,1.44
+VL-020,qokody,348,0.905,261,qokody | polchedy | tcheol | ofchey | alshey | octhey | sheckhey | yfchey,CORE-SHARED (跨語體通用核心詞),S,29.9,68.5,2.91,0.48,0.74
+VL-021,o,325,0.845,12,o | ykeey | qo | ykey | ykeeey | yko | qar | daiiirihy,CORE-SHARED (跨語體通用核心詞),H,35.1,56.4,0.0,0.4,2.2
+VL-022,chetain,310,0.806,243,chetain | chetedy | lkshedy | chetaiin | qocthedy | ckhedy | dalshedy | qodeedy,CORE-B (Currier B 核心句法詞),S,43.2,97.7,2.71,0.6,0.45
+VL-023,kaiin,302,0.786,18,kaiin | keey | kain | kor | keol | ydaiin | key | keeol,CORE-SHARED (跨語體通用核心詞),S,35.8,62.5,0.82,0.49,0.5
+VL-024,chekchy,278,0.723,202,chekchy | ypchy | dchokchy | chodchy | chepchy | chtchy | solshedy | chpchy,PARA-INIT (段落開頭引導詞),H,42.1,55.3,3.65,0.63,0.79
+VL-025,shdy,263,0.684,19,shdy | lshedy | lkeedy | lkedy | qotchdy | olshedy | lchdy | lshey,CORE-B (Currier B 核心句法詞),S,45.6,97.3,0.0,0.67,0.19
+VL-026,cthy,261,0.679,17,cthy | cthol | kchor | chokchy | ytol | chotchy | cthaiin | shokchy,CORE-A (Currier A 核心句法詞),H,84.3,7.6,0.57,1.27,0.38
+VL-027,kar,249,0.648,16,kar | taiin | tar | ches | chees | tain | paiin | okeolyd,CORE-B (Currier B 核心句法詞),S,36.1,79.1,1.43,0.54,0.83
+VL-028,cho,242,0.629,16,cho | cthey | sheo | ctheey | sheeo | shek | ksho | sheek,CORE-SHARED (跨語體通用核心詞),H,52.1,35.6,1.28,0.42,0.97
+VL-029,okor,241,0.627,118,okor | cheodaiin | chdam | dals | qofchedy | cheodain | ykeeo | pchody,CORE-SHARED (跨語體通用核心詞),H,39.8,55.0,2.33,1.22,0.86
+VL-030,shy,235,0.611,37,shy | chaiin | dchor | chain | cheoar | shoar | foar | toar,CORE-SHARED (跨語體通用核心詞),H,63.8,34.4,2.3,0.86,0.37
+VL-031,shd,232,0.603,161,shd | qopaiin | oltedy | qolkeey | psheody | otechdy | dshdy | schdy,PARA-INIT (段落開頭引導詞),S,35.8,97.7,3.85,1.02,0.49
+VL-032,oty,226,0.588,8,oty | shody | otam | chd | dyeees | chytos | teedu | qoinal,CORE-SHARED (跨語體通用核心詞),H,44.2,63.2,0.0,2.56,0.8
+VL-033,kal,224,0.583,124,kal | kair | okaldy | oteodar | okodar | sodar | pcheodar | okeodar,PARA-INIT (段落開頭引導詞),S,37.5,78.4,5.48,0.98,1.45
+VL-034,qotaiin,220,0.572,11,qotaiin | qotain | oteody | yteody | oteeody | yteeody | okalys | oran,CORE-B (Currier B 核心句法詞),S,45.0,85.3,0.0,0.79,1.99
+VL-035,dol,201,0.523,5,dol | okol | tchdy | poleedaran | chofol,CORE-SHARED (跨語體通用核心詞),H,37.8,42.8,0.26,0.51,1.05
+VL-036,sar,186,0.484,25,sar | lor | qor | tair | soraiin | py | ota | sorain,LINE-INIT (列首起句助詞),S,38.2,74.1,1.38,1.27,0.91
+VL-037,qokchdy,180,0.468,89,qokchdy | lky | ytoiin | chokeol | choteol | qotcheol | olsheol | otdy,CORE-SHARED (跨語體通用核心詞),S,28.9,67.6,1.94,0.41,0.56
+VL-038,chcthy,165,0.429,11,chcthy | ykaiin | olkar | ykain | choteeeb | qokeog | atolg | dkals,CORE-SHARED (跨語體通用核心詞),H,30.3,77.2,0.0,0.7,0.54
+VL-039,chodar,165,0.429,106,chodar | chr | oteodal | ydal | otchdal | shodal | todal | qotedal,PARA-INIT (段落開頭引導詞),H,34.5,56.8,4.9,1.29,1.58
+VL-040,qoteey,164,0.427,13,qoteey | tedy | qotey | ched | teedy | qolchey | teeedy | qoteeey,CORE-B (Currier B 核心句法詞),S,43.3,90.1,0.3,0.15,0.3
+VL-041,dair,163,0.424,4,dair | tal | daiir | llod,CORE-SHARED (跨語體通用核心詞),H,28.2,53.1,0.0,0.57,2.3
+VL-042,cheo,154,0.401,12,cheo | okeeo | cheeo | okeo | lcho | lkeo | lkeeo | chpar,CORE-SHARED (跨語體通用核心詞),S,50.6,70.9,0.37,0.0,2.46
+VL-043,chear,154,0.401,18,chear | chal | ytar | lcheol | oiir | pair | paiir | oir,CORE-SHARED (跨語體通用核心詞),S,44.2,64.1,1.33,0.71,0.93
+VL-044,shor,152,0.395,13,shor | ckhol | ry | qockhol | cthom | yteol | yteeol | otl,CORE-A (Currier A 核心句法詞),H,63.2,27.7,0.0,0.75,0.41
+VL-045,qotor,152,0.395,92,qotor | cheom | shok | dshol | chokchol | ypchol | schol | lchol,PARA-INIT (段落開頭引導詞),H,57.9,26.8,3.64,0.82,0.67
+VL-046,olar,147,0.382,82,olar | sheos | alkar | oteotey | alchedy | cholkar | cheotey | shokar,CORE-SHARED (跨語體通用核心詞),S,37.4,76.7,1.54,0.82,2.25
+VL-047,ckhy,146,0.38,15,ckhy | tchey | kchey | ty | cthody | kshy | tcheey | lchal,CORE-SHARED (跨語體通用核心詞),H,65.8,34.5,0.34,0.79,0.61
+VL-048,shocthy,142,0.369,86,shocthy | cheockhy | chckhhy | doiir | ckhody | cpheor | ctheor | tcheor,CORE-SHARED (跨語體通用核心詞),H,38.0,40.5,2.67,0.38,1.65
+VL-049,sheor,140,0.364,17,sheor | choky | shaiin | shain | sheeor | otoy | sheodal | chods,CORE-SHARED (跨語體通用核心詞),H,41.4,37.9,0.0,0.63,1.45
+VL-050,okair,140,0.364,81,okair | okaiir | ytaly | lkal | saly | chodaly | chdaly | taly,CORE-SHARED (跨語體通用核心詞),S,40.7,58.4,0.38,2.5,1.35
+VL-051,am,137,0.356,10,am | ary | aldy | alom | qy | shld | omy | sheota,LINE-CODA (列尾收束標記),S,33.6,74.3,0.0,6.06,1.95
+VL-052,olaiin,137,0.356,15,olaiin | ykar | okees | olain | polaiin | olaiir | okes | okeees,PARA-INIT (段落開頭引導詞),S,26.3,80.5,3.64,0.47,1.95
+VL-053,cheky,134,0.349,16,cheky | cheeky | chety | alol | cheety | arodl | dairo | kshardy,CORE-SHARED (跨語體通用核心詞),H,38.8,77.7,0.0,0.52,1.19
+VL-054,ls,134,0.349,102,ls | qotair | qodair | ydair | ypair | orair | chodair | chair,PARA-INIT (段落開頭引導詞),S,51.5,79.2,4.47,0.49,0.57
+VL-055,otol,132,0.343,18,otol | chkaiin | chkain | cholor | yteor | yteeor | cheesg | chetan,CORE-SHARED (跨語體通用核心詞),H,38.6,47.8,0.0,0.77,2.16
+VL-056,teey,129,0.336,50,teey | qokeor | tey | qokeeor | otear | par | keear | ykeear,CORE-SHARED (跨語體通用核心詞),S,35.7,60.9,2.49,0.62,1.48
+VL-057,okary,129,0.336,73,okary | odor | qokchod | sheodaiin | oeear | chocthey | kchod | cthod,PARA-INIT (段落開頭引導詞),H,46.5,47.5,4.04,1.67,1.13
+VL-058,chekaiin,129,0.336,90,chekaiin | chekain | olal | qoekeey | sheokey | shkeey | solkeey | sheokeey,CORE-SHARED (跨語體通用核心詞),S,34.9,73.0,2.93,0.48,1.59
+VL-059,chedar,128,0.333,11,chedar | ykeedy | okchdy | ykedy | cheedar | ykeeedy | otedal | okas,CORE-B (Currier B 核心句法詞),S,40.6,99.2,0.81,0.33,1.03
+VL-060,oaiin,127,0.33,47,oaiin | qoaiin | oain | ydy | qoain | otydy | tydy | dydy,CORE-SHARED (跨語體通用核心詞),H,42.5,57.3,1.53,2.2,0.19
+VL-061,otchy,126,0.328,12,otchy | cthor | ychor | ycheor | schey | otas | shopcho | scheey,CORE-A (Currier A 核心句法詞),H,76.2,17.6,0.4,0.4,0.71
+VL-062,pchey,126,0.328,86,pchey | kshey | pcheey | saldy | sheoldy | kaldy | aildy | cpholdy,CORE-SHARED (跨語體通用核心詞),H,41.3,49.6,3.18,2.03,0.61
+VL-063,odar,125,0.325,46,odar | ols | x | ald | choraiin | chols | qotees | sols,CORE-SHARED (跨語體通用核心詞),H,35.2,50.0,0.92,2.65,2.45
+VL-064,checthy,124,0.323,15,checthy | olor | sheal | chokeey | okeos | okeeos | chokey | sheeal,CORE-SHARED (跨語體通用核心詞),B,29.8,77.0,0.0,1.26,2.06
+VL-065,shedal,122,0.317,50,shedal | chckhedy | qokshedy | otshedy | shety | sheety | chedol | olshdy,CORE-B (Currier B 核心句法詞),B,38.5,79.8,2.9,0.75,0.74
+VL-066,oteo,120,0.312,15,oteo | cthar | oar | as | checkhey | ychol | oteeo | okear,NOM-LABEL (圖表獨立名詞簇),S,31.7,59.6,0.0,1.3,2.87
+VL-067,tchedy,118,0.307,12,tchedy | dshedy | dchedy | sshedy | dsheedy | dcheedy | olseeg | okag,PARA-INIT (段落開頭引導詞),B,39.0,98.2,4.22,0.28,0.54
+VL-068,otchey,117,0.304,36,otchey | qopchedy | oeey | oeeey | qoeedaiin | otcheey | qoedaiin | qotoeey,CORE-B (Currier B 核心句法詞),S,47.9,79.4,0.44,0.29,0.89
+VL-069,ytaiin,116,0.302,11,ytaiin | otchedy | ytain | ytam | okchody | olkchdy | qokay | cheda,CORE-B (Currier B 核心句法詞),S,31.9,79.6,0.0,1.54,0.43
+VL-070,yteey,115,0.299,12,yteey | yteedy | ytedy | ytey | yteeey | olkchedy | to | salo,CORE-B (Currier B 核心句法詞),H,36.5,87.4,0.0,0.59,1.03
+VL-071,chockhy,110,0.286,43,chockhy | oram | chekey | cheekey | chekeey | okeod | ctheod | keeod,CORE-SHARED (跨語體通用核心詞),H,30.0,56.8,0.51,1.59,2.06
+VL-072,arody,109,0.284,66,arody | okshey | otalor | alkam | chokam | qokalor | dolor | cheolor,CORE-B (Currier B 核心句法詞),S,40.4,80.6,2.8,2.93,0.83
+VL-073,sheckhy,108,0.281,16,sheckhy | olchey | shedaiin | shedain | olcheey | sheeckhy | olcheeey | okeem,CORE-B (Currier B 核心句法詞),B,38.9,90.7,0.0,0.53,0.59
+VL-074,cthal,106,0.276,54,cthal | cthdy | ochor | qoto | qoteo | otarar | qoteeo | orchey,CORE-SHARED (跨語體通用核心詞),S,31.1,62.4,2.43,2.17,0.99
+VL-075,oraiin,105,0.273,10,oraiin | qokor | orain | pchor | oaiir | oair | chtod | otalef,PARA-INIT (段落開頭引導詞),S,36.2,66.0,3.7,1.22,0.24
+VL-076,oral,103,0.268,59,oral | otoly | opy | okchar | ckhar | dchar | qotchar | teor,CORE-SHARED (跨語體通用核心詞),H,40.8,49.0,1.51,1.82,1.02
+VL-077,qokam,101,0.263,20,qokam | opchdy | lar | chokal | deey | cheoldy | lched | cpheo,LINE-CODA (列尾收束標記),S,39.6,77.9,0.0,3.53,0.37
+VL-078,g,100,0.26,39,g | oees | ytchor | oeees | chokor | chkor | okeam | lcheam,CORE-SHARED (跨語體通用核心詞),H,46.0,41.8,2.05,3.04,0.91
+VL-079,otcham,100,0.26,74,otcham | cphar | aithy | chekol | ckham | pchocthy | odl | sheocthy,CORE-SHARED (跨語體通用核心詞),H,45.0,46.3,1.43,3.07,0.0
+VL-080,otchol,98,0.255,14,otchol | soiin | dshey | cheoky | dsheey | soiiin | soin | shokaiin,LINE-INIT (列首起句助詞),H,44.9,40.7,0.0,0.25,0.65
+VL-081,dary,98,0.255,18,dary | ytor | chekal | shdar | tshey | dcheo | pcho | shdaiin,PARA-INIT (段落開頭引導詞),H,37.8,64.4,5.61,1.76,1.85
+VL-082,lchor,98,0.255,76,lchor | ypchor | octhor | yshor | schor | fchor | qopchor | kshor,PARA-INIT (段落開頭引導詞),H,61.2,29.5,6.46,0.33,0.25
+VL-083,sy,97,0.252,39,sy | daram | otaram | dairam | sharam | okaram | raram | airam,LINE-CODA (列尾收束標記),S,36.1,59.0,0.52,5.53,0.8
+VL-084,okeoly,97,0.252,73,okeoly | shoikhy | dchckhy | aikhy | lcheckhy | oikhy | tockhy | shaikhy,CORE-SHARED (跨語體通用核心詞),H,33.0,52.3,0.52,1.37,0.66
+VL-085,okeor,95,0.247,41,okeor | okeeor | chtol | chokol | lkol | chkol | shotol | olkol,CORE-SHARED (跨語體通用核心詞),H,37.9,37.9,1.64,1.08,1.11
+VL-086,chl,94,0.245,21,chl | ot | olkal | ch | chtal | yol | alchl | lchl,CORE-B (Currier B 核心句法詞),S,45.7,82.4,0.0,0.99,0.98
+VL-087,daim,94,0.245,47,daim | qokeos | ydar | dairal | saral | okaral | daiim | dalo,CORE-SHARED (跨語體通用核心詞),S,35.1,64.6,2.94,2.33,1.95
+VL-088,ky,93,0.242,38,ky | t | shokal | cholkal | chokchey | dls | dokal | cheokal,CORE-SHARED (跨語體通用核心詞),H,36.6,51.2,0.6,1.29,2.15
+VL-089,okoldy,93,0.242,68,okoldy | qodam | otedaiin | otedam | tedam | aldam | qokedam | shedam,LINE-CODA (列尾收束標記),S,37.6,64.0,0.55,4.3,0.99
+VL-090,shedar,93,0.242,57,shedar | chcthedy | dalam | alal | otalal | cholal | odeey | salal,PARA-INIT (段落開頭引導詞),S,46.2,79.2,4.02,1.33,1.46
+VL-091,chedal,92,0.239,39,chedal | kchedy | dalol | chlol | kalol | tolol | daldalol | sholol,CORE-B (Currier B 核心句法詞),S,47.8,83.5,0.0,0.94,1.15
+VL-092,yty,91,0.237,45,yty | qotchor | chok | dory | cheory | otory | sory | cthory,CORE-SHARED (跨語體通用核心詞),H,56.0,32.1,0.57,2.75,1.17
+VL-093,qockhey,91,0.237,47,qockhey | loly | lkeol | kcheo | pcheo | qockheey | olcheo | lcheo,CORE-SHARED (跨語體通用核心詞),S,51.6,73.9,2.17,0.63,0.41
+VL-094,otedar,90,0.234,29,otedar | fchedy | qokedar | sheoky | qokeedar | lkeeody | tedain | lkeody,TOPIC-S (篇章專屬主題詞),S,64.4,94.0,0.59,0.39,1.35
+VL-095,oly,88,0.229,5,oly | dl | chkchy | chekeys | cheshees,LINE-CODA (列尾收束標記),B,36.4,76.2,0.59,4.66,1.05
+VL-096,qokeody,88,0.229,26,qokeody | qokeeody | qoeol | das | sheoy | keoy | qokeoy | cheoy,CORE-SHARED (跨語體通用核心詞),P,35.2,54.3,1.7,0.19,0.58
+VL-097,okeal,88,0.229,37,okeal | orar | okedar | dalar | alar | tchar | otalar | okolar,PARA-INIT (段落開頭引導詞),S,53.4,69.2,3.81,1.99,2.1
+VL-098,otchor,87,0.226,33,otchor | ytal | cphol | qotshy | ykcho | scho | chokcho | ocho,CORE-A (Currier A 核心句法詞),H,66.7,20.7,1.12,0.56,0.29
+VL-099,oteos,86,0.224,22,oteos | oteeos | opal | por | ckheody | qopal | dais | okeea,NOM-LABEL (圖表獨立名詞簇),Z,24.4,50.0,2.75,1.21,7.93
+VL-100,aral,86,0.224,38,aral | chan | chcthhy | chcphhy | chcfhhy | qcthhy | ocfhhy | chocthhy,CORE-SHARED (跨語體通用核心詞),H,36.0,54.3,0.61,2.22,1.24
+VL-101,okchy,85,0.221,9,okchy | sh | okchol | qokshy | e | oteeeb | eee | otokeeey,CORE-SHARED (跨語體通用核心詞),H,51.8,36.6,0.0,1.0,2.39
+VL-102,chkeey,85,0.221,35,chkeey | qodar | chkey | shoky | olkeol | ycheoky | tchoky | oloky,CORE-SHARED (跨語體通用核心詞),H,45.9,50.6,2.38,0.98,0.76
+VL-103,okchey,84,0.218,13,okchey | dchol | dsho | okcheey | shkaiin | shkain | darais | tachso,CORE-SHARED (跨語體通用核心詞),H,48.8,46.8,0.0,0.5,0.77
+VL-104,qokchey,84,0.218,13,qokchey | qokeed | cthedy | tshedy | qoked | qokcheey | qopam | oranol,PARA-INIT (段落開頭引導詞),S,45.2,90.1,4.22,0.4,0.77
+VL-105,ldy,84,0.218,23,ldy | okchedy | qochey | qolky | qocheey | alky | dalky | shalky,CORE-B (Currier B 核心句法詞),S,48.8,95.1,1.74,2.78,0.3
+VL-106,qokod,83,0.216,58,qokod | qotched | kod | lshed | olched | tshed | okod | olshed,CORE-B (Currier B 核心句法詞),S,39.8,80.2,0.6,0.4,0.61
+VL-107,ycheey,82,0.213,13,ycheey | dchey | ychey | dcheey | chedam | opchordy | ypchedpy | shck,LINE-INIT (列首起句助詞),H,40.2,56.6,1.24,0.92,0.79
+VL-108,kol,81,0.211,8,kol | kchy | oteeosy | kchorl | sold | chekl | chedyor | chekaiphy,CORE-A (Currier A 核心句法詞),H,75.3,21.1,1.22,0.91,0.47
+VL-109,qokaly,81,0.211,21,qokaly | qopchdy | chckhdy | qopol | qotaly | qoteor | opol | oam,CORE-B (Currier B 核心句法詞),S,43.2,81.6,0.0,0.75,1.33
+VL-110,chodaiin,80,0.208,13,chodaiin | chodain | ykchedy | lpchedy | dalchy | eo | coy | ylg,CORE-SHARED (跨語體通用核心詞),H,42.5,46.2,0.61,1.11,0.31
+VL-111,oteol,80,0.208,12,oteol | qody | oteeol | so | pshol | chockahy | cos | qoiol,CORE-SHARED (跨語體通用核心詞),H,32.5,54.4,2.93,0.73,2.8
+VL-112,olkeeody,80,0.208,44,olkeeody | okchd | an | ckhal | cholky | chckhal | otchal | dchal,CORE-SHARED (跨語體通用核心詞),H,43.8,60.5,3.18,0.84,0.81
+VL-113,qokan,76,0.198,53,qokan | qoly | qop | yches | opches | ychees | dshees | rches,CORE-B (Currier B 核心句法詞),B,31.6,86.5,1.29,1.06,0.33
+VL-114,oldy,75,0.195,34,oldy | dom | ail | dail | sail | pcheoldom | doldom | ods,CORE-SHARED (跨語體通用核心詞),H,32.0,65.8,1.34,3.1,0.68
+VL-115,okam,74,0.192,25,okam | oror | kedar | sha | daror | choror | toror | chtl,PARA-INIT (段落開頭引導詞),S,36.5,73.5,4.21,3.7,1.07
+VL-116,she,74,0.192,25,she | shee | ycheol | olsy | dshe | chokoishe | qokshe | okalcheg,CORE-SHARED (跨語體通用核心詞),H,51.4,51.5,0.72,0.36,1.47
+VL-117,chs,74,0.192,37,chs | da | oldar | oeeor | lchs | otchs | okokchodg | qotyd,CORE-SHARED (跨語體通用核心詞),H,36.5,55.2,2.13,1.76,1.27
+VL-118,chokaiin,74,0.192,10,chokaiin | ykeol | chokain | ykeeol | okedal | qokeod | okeedal | qokeeod,CORE-SHARED (跨語體通用核心詞),S,40.5,59.1,0.0,0.46,1.07
+VL-119,shar,73,0.19,8,shar | os | aiinal | lshl | aiijy | otalod | pam | ocko,CORE-SHARED (跨語體通用核心詞),S,30.1,60.0,0.76,0.87,1.92
+VL-120,choly,73,0.19,34,choly | ykeor | ykeeor | chckhol | okchal | ckhhy | chesy | cheog,CORE-SHARED (跨語體通用核心詞),H,38.4,32.8,1.49,1.11,1.7
+VL-121,ykal,73,0.19,45,ykal | chetar | ofar | far | chtar | shekaiin | shekain | oltar,CORE-B (Currier B 核心句法詞),S,37.0,85.1,0.0,0.81,0.89
+VL-122,f,71,0.185,47,f | tshor | ckheos | yteos | pcheos | dcheos | ysheos | tcheos,PARA-INIT (段落開頭引導詞),H,35.2,50.9,5.96,0.0,3.25
+VL-123,d,70,0.182,6,d | okeedchsy | giin | llm | okoaly | oraram,NOM-LABEL (圖表獨立名詞簇),H,54.3,28.6,0.0,2.27,4.2
+VL-124,ody,68,0.177,8,ody | yky | cfhol | chorly | oteedyl | otedyl | lainal | ctharal,CORE-SHARED (跨語體通用核心詞),H,52.9,57.6,0.77,2.54,1.17
+VL-125,qotchedy,68,0.177,14,qotchedy | qoeedy | ldar | qoedy | qoeeedy | qotcheedy | ytoryd | tad,CORE-B (Currier B 核心句法詞),S,52.9,93.8,0.74,0.61,0.76
+VL-126,chckhey,67,0.174,12,chckhey | olol | dsheol | qoek | daictoy | ypchocfy | chokoran | chckheey,CORE-SHARED (跨語體通用核心詞),S,31.3,73.0,0.0,1.69,0.37
+VL-127,sair,67,0.174,16,sair | laiin | lain | roiin | saiir | okairy | okiin | laiiin,CORE-B (Currier B 核心句法詞),S,37.3,89.5,0.0,0.53,1.64
+VL-128,ytchy,67,0.174,25,ytchy | qotchol | cfhy | sodaiin | ychy | chocfhy | chcfhy | shocfhy,CORE-SHARED (跨語體通用核心詞),H,61.2,29.5,1.51,1.12,0.77
+VL-129,arol,67,0.174,39,arol | cholkaiin | sarol | chorol | darol | rorol | airol | ykolairol,NOM-LABEL (圖表獨立名詞簇),S,32.8,82.5,1.8,2.52,3.2
+VL-130,oloiin,67,0.174,50,oloiin | ykoiin | keodaiin | poiin | kooiin | qotchoiin | toiin | qotoiin,PARA-INIT (段落開頭引導詞),H,55.2,38.5,5.78,0.83,0.18
+VL-131,shear,66,0.172,14,shear | orol | araiin | arain | cthyd | sheear | okeed | oked,CORE-B (Currier B 核心句法詞),S,40.9,79.0,0.79,0.79,1.21
+VL-132,tol,65,0.169,10,tol | m | okaos | chodo | shorodo | soeeb | chodaal | ytcheos,PARA-INIT (段落開頭引導詞),H,38.5,49.1,6.81,0.84,1.95
+VL-133,dan,65,0.169,23,dan | sam | okshy | kchody | odan | shodan | fodan | teeodan,LINE-CODA (列尾收束標記),H,58.5,34.5,1.64,4.07,1.46
+VL-134,alam,64,0.166,29,alam | chcphy | otshey | ocphy | chocphy | shecphy | qocphy | sheocphy,CORE-SHARED (跨語體通用核心詞),S,34.4,54.7,0.87,2.43,1.98
+VL-135,qokchedy,63,0.164,14,qokchedy | podaiin | kcheody | shese | qokcheedy | chpdy | siin | cthosg,CORE-B (Currier B 核心句法詞),S,58.7,89.5,3.29,0.68,1.04
+VL-136,otor,63,0.164,10,otor | ykchdy | tsho | qotcheo | dg | kcy | orky | qokeel,CORE-SHARED (跨語體通用核心詞),H,44.4,55.4,0.92,0.6,2.56
+VL-137,ykeody,63,0.164,22,ykeody | ykeeody | dalchedy | olam | otalam | aig | okalam | otolam,CORE-SHARED (跨語體通用核心詞),S,23.8,63.6,0.0,3.12,2.29
+VL-138,shodaiin,61,0.159,9,shodaiin | odal | choiin | shodain | cther | okeder | lag | ofcheody,CORE-SHARED (跨語體通用核心詞),H,59.0,33.9,0.0,1.2,0.41
+VL-139,tchor,61,0.159,10,tchor | tchol | chkal | dag | sky | daiino | dardardy | lkch,PARA-INIT (段落開頭引導詞),H,57.4,38.9,7.8,0.57,1.32
+VL-140,olchy,61,0.159,20,olchy | sshey | yshedy | qoko | oko | ysheedy | solkaiin | choko,LINE-INIT (列首起句助詞),H,31.1,70.9,0.0,0.83,0.85
+VL-141,okeody,60,0.156,7,okeody | okeeody | ykady | okeeeody | tchdys | sosaiir | opchytcy,NOM-LABEL (圖表獨立名詞簇),S,23.3,65.8,1.11,0.91,4.79
+VL-142,chdal,60,0.156,16,chdal | shal | oteed | sheckhedy | cheg | oted | oraisy | qokeshs,CORE-B (Currier B 核心句法詞),S,40.0,90.7,0.93,0.31,2.14
+VL-143,lkar,59,0.153,20,lkar | los | lkair | olos | lkaiir | oleeeb | dlos | ralos,CORE-B (Currier B 核心句法詞),S,61.0,87.7,1.67,0.97,0.43
+VL-144,qokair,59,0.153,14,qokair | qokaldy | qokshey | shdal | tchodaiin | qokaiir | podair | podaiir,CORE-SHARED (跨語體通用核心詞),S,44.1,70.7,2.51,0.69,0.43
+VL-145,qockhy,59,0.153,18,qockhy | qopchey | koldy | qopcheey | qoeeo | teo | qoeeeo | shoteo,CORE-SHARED (跨語體通用核心詞),S,30.5,56.9,0.0,1.04,1.37
+VL-146,okody,59,0.153,20,okody | ockhy | chotal | oldam | ltal | shtal | oltal | lotal,NOM-LABEL (圖表獨立名詞簇),S,20.3,63.4,1.06,2.27,3.77
+VL-147,daiidy,59,0.153,42,daiidy | oteal | skaiin | oteeal | oeeal | lcheal | qoteal | coaiidy,CORE-SHARED (跨語體通用核心詞),S,49.2,66.7,0.88,1.17,1.12
+VL-148,kchol,58,0.151,14,kchol | tcho | oksho | koiin | toy | ddy | qof | odaiiily,PARA-INIT (段落開頭引導詞),H,81.0,14.3,5.11,0.42,0.43
+VL-149,olshey,58,0.151,13,olshey | teody | ochedy | olsheey | teeody | olshy | cths | lsh,CORE-B (Currier B 核心句法詞),S,32.8,82.7,2.75,1.06,1.4
+VL-150,qoor,57,0.148,23,qoor | ochey | opchol | yaiin | qopar | ocheey | choor | oor,CORE-SHARED (跨語體通用核心詞),H,31.6,53.8,2.65,0.0,0.67
+VL-151,sheody,56,0.146,5,sheody | sheeody | cfarsa | qokokil | oaram,CORE-SHARED (跨語體通用核心詞),H,32.1,65.3,0.0,0.31,1.45
+VL-152,otaly,56,0.146,12,otaly | qoteody | qoteeody | yto | ldaiin | ldain | alod | shckh,NOM-LABEL (圖表獨立名詞簇),S,26.8,65.0,0.0,1.83,3.66
+VL-153,choaiin,56,0.146,22,choaiin | sheaiin | okan | tshol | opchor | sheain | qocky | kan,CORE-SHARED (跨語體通用核心詞),H,42.9,49.1,3.67,1.81,0.93
+VL-154,ockhey,55,0.143,26,ockhey | oeedy | ld | lom | olom | dalom | dasy | oedy,LINE-CODA (列尾收束標記),S,27.3,74.4,0.0,3.59,2.37
+VL-155,okchor,54,0.14,14,okchor | ykol | chory | damo | pysaiinor | tyol | opalke | kcharg,CORE-A (Currier A 核心句法詞),H,66.7,19.1,0.97,2.09,1.24
+VL-156,do,54,0.14,14,do | keeo | keo | kcho | otod | oteodl | kararo | keeeo,CORE-SHARED (跨語體通用核心詞),H,50.0,34.7,0.0,0.84,1.81
+VL-157,opcheol,54,0.14,36,opcheol | aim | ydam | saim | ypaim | otaim | kaiim | etyd,LINE-CODA (列尾收束標記),S,42.6,55.6,0.0,4.65,1.24
+VL-158,ckhey,53,0.138,8,ckhey | ckheey | qotcho | ckheeey | oddy | pchosos | yog | daiisaly,CORE-A (Currier A 核心句法詞),H,49.1,15.4,1.83,1.06,0.23
+VL-159,dchy,53,0.138,8,dchy | dcho | otcho | chochy | qoka | okcheeg | dama | qopchsd,CORE-A (Currier A 核心句法詞),H,79.2,10.4,0.0,0.63,0.73
+VL-160,rary,53,0.138,38,rary | kary | keeos | opary | arary | cheary | orary | dalary,PARA-INIT (段落開頭引導詞),S,28.3,69.0,4.97,4.26,1.26
+VL-161,chos,50,0.13,9,chos | soaiin | chpady | eeoseeo | soain | rky | soeos | okeys,CORE-SHARED (跨語體通用核心詞),S,34.0,40.9,0.0,0.71,1.65
+VL-162,daly,50,0.13,12,daly | cheocthy | dyky | oreeey | chtairy | qotainol | orey | sheoe,CORE-SHARED (跨語體通用核心詞),H,26.0,65.9,0.0,3.18,2.31
+VL-163,okaly,50,0.13,8,okaly | daldy | chaies | kccs | qokeg | qokchsdy | asiin | okasd,LINE-CODA (列尾收束標記),S,28.0,63.4,0.0,3.75,1.65
+VL-164,olcheol,50,0.13,23,olcheol | qopy | ckheol | pcheor | qorain | chopy | teeodaiin | teodaiin,PARA-INIT (段落開頭引導詞),H,30.0,53.5,7.42,0.87,1.35
+VL-165,oy,50,0.13,30,oy | shokey | qoal | shokeey | cphoal | oal | dady | cheoal,CORE-SHARED (跨語體通用核心詞),S,40.0,60.5,2.12,1.75,1.35
+VL-166,ycheo,49,0.127,14,ycheo | lkchey | ycheeo | lal | sa | ycheody | cthes | yokalod,LINE-INIT (列首起句助詞),S,51.0,78.6,1.06,0.35,1.08
+VL-167,qolchedy,49,0.127,20,qolchedy | tcheody | shosaiin | dalshdy | okeshy | qoeear | chotom | qoear,CORE-SHARED (跨語體通用核心詞),B,28.6,70.2,2.07,0.68,0.79
+VL-168,cto,49,0.127,32,cto | ysho | chot | shot | oeeo | ytsho | lsho | otsho,LINE-INIT (列首起句助詞),H,55.1,23.3,2.12,0.35,1.08
+VL-169,choy,48,0.125,22,choy | pchdair | lkchdy | chokeo | oll | cphoy | shoy | kchoy,PARA-INIT (段落開頭引導詞),H,47.9,40.0,5.3,0.52,0.81
+VL-170,qotchey,47,0.122,12,qotchey | sholdy | shekeey | shekey | sheekeey | chkcheeu | qotcheey | chap,CORE-SHARED (跨語體通用核心詞),H,34.0,61.4,0.0,0.52,0.54
+VL-171,doiin,47,0.122,9,doiin | cphy | qoy | chockhey | doiiin | otoky | ka | qckhsy,CORE-A (Currier A 核心句法詞),H,57.4,21.4,1.13,0.56,1.44
+VL-172,olchdy,47,0.122,16,olchdy | oteodaiin | chokar | ytchol | san | oteaiin | oteodain | oteain,CORE-SHARED (跨語體通用核心詞),S,36.2,74.4,0.0,1.21,2.49
+VL-173,olky,46,0.12,12,olky | ytchdy | daiindy | chean | chk | ctos | dydyd | alif,CORE-SHARED (跨語體通用核心詞),H,34.8,73.3,0.0,1.87,1.15
+VL-174,keody,46,0.12,11,keody | keeody | pchar | cheedls | ytady | olardy | otaryly | ykl,CORE-SHARED (跨語體通用核心詞),H,37.0,70.0,2.44,0.81,2.18
+VL-175,ctho,46,0.12,10,ctho | qokcho | chcthdy | chctho | oesearies | oshctho | doctho | octho,CORE-SHARED (跨語體通用核心詞),H,71.7,30.2,0.0,0.36,0.55
+VL-176,ror,45,0.117,8,ror | oteor | lr | oteeor | otag | deeety | oteeeor | okchoteees,CORE-B (Currier B 核心句法詞),S,46.7,81.1,0.0,1.86,2.23
+VL-177,shky,45,0.117,16,shky | chdor | cheam | chckhd | chchky | kchky | ychky | kochky,CORE-B (Currier B 核心句法詞),S,42.2,81.0,0.0,1.87,0.87
+VL-178,okoiin,45,0.117,15,okoiin | dshy | chcthey | ykchor | ctheody | n | otchg | chedyr,CORE-A (Currier A 核心句法詞),H,55.6,21.4,0.0,1.57,1.52
+VL-179,ykees,45,0.117,19,ykees | qokear | pchdar | qolaiin | qolain | olkees | lkeees | kees,CORE-B (Currier B 核心句法詞),S,40.0,84.2,2.58,0.43,2.62
+VL-180,lo,44,0.114,16,lo | okcho | lkeed | arg | okechoked | ykeed | shdalo | cheked,CORE-B (Currier B 核心句法詞),S,40.9,85.4,0.0,2.49,0.89
+VL-181,ycho,44,0.114,33,ycho | olo | olkeeo | cholo | okolo | ckeo | dolo | ksholo,CORE-SHARED (跨語體通用核心詞),H,38.6,44.7,2.58,1.7,2.29
+VL-182,shecthy,43,0.112,12,shecthy | cheokeey | shekchy | cheokey | sheekchy | oriin | dodyd | cheeokeey,CORE-B (Currier B 核心句法詞),B,27.9,85.7,0.0,1.09,2.36
+VL-183,qot,43,0.112,13,qot | alaiin | kchaiin | chtain | alain | chtaiin | kchain | dairl,CORE-SHARED (跨語體通用核心詞),H,51.2,38.2,0.0,1.35,2.77
+VL-184,tam,43,0.112,26,tam | kshedy | chotam | qekeey | otytam | qolsheedy | qolshedy | ytdg,LINE-CODA (列尾收束標記),H,27.9,82.5,1.16,4.03,0.59
+VL-185,tchy,42,0.109,9,tchy | kcheor | dairy | kcheeor | daiiry | qotch | teeas | arally,CORE-A (Currier A 核心句法詞),H,71.4,27.5,3.58,0.79,0.61
+VL-186,shom,42,0.109,27,shom | ko | qopor | oka | okchom | dchom | chpor | opchsd,CORE-A (Currier A 核心句法詞),H,52.4,27.0,1.25,1.86,1.28
+VL-187,tor,41,0.107,10,tor | shan | odair | cthan | odaiir | chckhan | dtchan | okchan,CORE-SHARED (跨語體通用核心詞),H,61.0,39.5,1.22,1.41,0.62
+VL-188,qokechy,41,0.107,14,qokechy | rchedy | qokeechy | arl | jajy | chcky | cheyl | qokeeechy,CORE-B (Currier B 核心句法詞),S,51.2,84.2,2.65,0.66,1.68
+VL-189,ety,41,0.107,24,ety | cheaiin | cky | yt | choety | cheain | qety | lshety,CORE-SHARED (跨語體通用核心詞),H,48.8,48.6,0.0,0.83,0.96
+VL-190,chky,40,0.104,9,chky | chotar | qokchd | shedefam | darolg | dlls | ykos | oteeoal,CORE-SHARED (跨語體通用核心詞),H,37.5,75.8,0.0,0.69,2.14
+VL-191,qokchol,40,0.104,13,qokchol | shoty | cphor | chetchy | sooch | chepos | ytchodly | daraiing,CORE-A (Currier A 核心句法詞),H,67.5,17.1,1.32,0.66,1.35
+VL-192,shes,40,0.104,14,shes | shees | tod | sheees | sheodaly | shesed | ofcheay | rkedam,NOM-LABEL (圖表獨立名詞簇),H,20.0,50.0,0.0,0.83,13.4
+VL-193,ykor,40,0.104,22,ykor | chyty | cth | orom | dyty | chcth | ay | dayty,CORE-SHARED (跨語體通用核心詞),H,65.0,37.1,0.0,2.76,0.98
+VL-194,qoeees,40,0.104,29,qoeees | ykeos | ykeeos | choees | loeees | toees | aloees | okeedaly,NOM-LABEL (圖表獨立名詞簇),H,42.5,55.2,1.64,0.54,4.6
+VL-195,teol,39,0.101,9,teol | ypchedy | teeol | cheot | oalcheg | teeeol | ypcheedy | chocthar,CORE-SHARED (跨語體通用核心詞),H,33.3,74.3,2.58,0.43,0.66
+VL-196,chty,38,0.099,13,chty | a | okai | okaii | ydsh | cheokaii | ore | olkai,CORE-SHARED (跨語體通用核心詞),S,34.2,69.7,0.0,1.47,2.27
+VL-197,olkam,38,0.099,11,olkam | qod | qoar | olr | kcholqod | folr | kardy | olkiir,CORE-SHARED (跨語體通用核心詞),S,42.1,69.4,3.97,2.84,0.67
+VL-198,oldaiin,38,0.099,11,oldaiin | chokeody | pchodaiin | pcheody | dairin | pchodain | oldain | pcheeody,PARA-INIT (段落開頭引導詞),H,36.8,37.1,11.92,1.75,0.67
+VL-199,keed,38,0.099,27,keed | loty | cheeb | chop | sheoty | sheefy | roloty | chshoty,CORE-SHARED (跨語體通用核心詞),H,39.5,54.5,1.44,1.67,1.84
+VL-200,aly,37,0.096,8,aly | ochy | deeeese | odyd | oteedyy | aman | okolmom | oteeyar,NOM-LABEL (圖表獨立名詞簇),S,24.3,69.2,0.0,3.37,3.9
+VL-201,ram,37,0.096,11,ram | qotody | dalor | dky | tolg | sas | choeea | chsi,CORE-SHARED (跨語體通用核心詞),S,37.8,64.7,0.0,3.24,1.07
+VL-202,sham,37,0.096,18,sham | oshey | okeom | okeeom | sheom | qokeom | osheey | soeom,CORE-SHARED (跨語體通用核心詞),H,35.1,43.8,0.0,2.86,1.47
+VL-203,qolkeedy,36,0.094,14,qolkeedy | chekedy | chkedy | chekeedy | salchedy | chkeedy | tco | daisog,CORE-B (Currier B 核心句法詞),B,50.0,93.9,0.0,0.98,1.52
+VL-204,qoeey,35,0.091,6,qoeey | ytchedy | qoeeey | dasady | i | schdes,CORE-SHARED (跨語體通用核心詞),S,48.6,77.4,1.49,0.25,1.14
+VL-205,yshey,35,0.091,11,yshey | ysheey | chotchey | cpho | qoos | choross | chotcheey | ykeedcr,LINE-INIT (列首起句助詞),H,34.3,59.4,3.08,0.25,1.56
+VL-206,qoteol,35,0.091,10,qoteol | ykaly | qoteeol | ofchy | daig | co | daiig | ainam,CORE-SHARED (跨語體通用核心詞),H,37.1,48.4,0.0,1.47,1.14
+VL-207,ykchy,34,0.088,8,ykchy | shekal | oleees | sheekal | shxam | oteokeey | okechs | olcheom,CORE-A (Currier A 核心句法詞),H,64.7,24.1,0.0,1.05,1.62
+VL-208,chocthy,34,0.088,9,chocthy | cphaiin | som | oraro | chokag | cphaiiin | oraiinam | chkag,CORE-SHARED (跨語體通用核心詞),H,64.7,30.3,0.0,1.47,0.76
+VL-209,rar,34,0.088,6,rar | qok | folorarom | lchea | otem | ykaipy,CORE-B (Currier B 核心句法詞),S,52.9,81.2,1.49,0.49,0.76
+VL-210,todaiin,34,0.088,16,todaiin | ctheo | cty | ctholy | pchocty | octy | todain | racty,CORE-SHARED (跨語體通用核心詞),H,58.8,30.0,6.36,1.31,1.62
+VL-211,rshedy,34,0.088,14,rshedy | lteedy | ltedy | rsheedy | solkeedy | solkedy | chda | yksh,CORE-B (Currier B 核心句法詞),B,50.0,93.1,1.64,1.36,2.09
+VL-212,tshdy,34,0.088,22,tshdy | qolkain | chsey | qolkaiin | kesey | chesey | qef | oleesey,CORE-SHARED (跨語體通用核心詞),H,29.4,73.3,3.08,0.51,1.17
+VL-213,qopchy,33,0.086,11,qopchy | okos | shockhy | aiy | shea | dairn | otalr | qotady,NOM-LABEL (圖表獨立名詞簇),S,30.3,48.1,0.0,0.91,3.26
+VL-214,qokl,33,0.086,15,qokl | qoiiin | loiin | qoiin | qoin | loiiin | qotcholg | dchetay,CORE-B (Currier B 核心句法詞),S,54.5,86.2,0.0,1.83,1.21
+VL-215,ykchol,33,0.086,14,ykchol | chep | shcthhy | qoteedar | qotedar | tos | shep | sheep,CORE-SHARED (跨語體通用核心詞),H,36.4,62.1,0.0,0.28,2.16
+VL-216,cham,32,0.083,6,cham | cphey | cpheey | lxor | okairady | osary,CORE-SHARED (跨語體通用核心詞),H,40.6,39.3,0.0,3.41,0.81
+VL-217,chkar,32,0.083,9,chkar | otaldy | lkl | otchyd | olkl | talkl | ocheky | oteedo,CORE-SHARED (跨語體通用核心詞),S,37.5,69.0,0.0,1.21,2.8
+VL-218,dshor,31,0.081,5,dshor | sary | ypchdy | rokyd | daid,CORE-SHARED (跨語體通用核心詞),H,61.3,35.7,0.0,1.17,1.8
+VL-219,shod,31,0.081,16,shod | che | otch | chee | okche | okcholksh | ese | taol,CORE-SHARED (跨語體通用核心詞),H,32.3,64.0,3.4,0.84,1.3
+VL-220,choldy,31,0.081,10,choldy | kam | fol | ys | odas | saraisl | gm | okeyteey,CORE-SHARED (跨語體通用核心詞),H,38.7,41.7,0.0,2.42,2.33
+VL-221,pchedar,31,0.081,10,pchedar | pchdy | qotod | kag | shctysh | fary | okealy | yaly,PARA-INIT (段落開頭引導詞),H,32.3,79.3,13.35,0.94,2.91
+VL-222,qokees,31,0.081,9,qokees | dody | qodal | qokeees | shsdy | qokes | qotdcy | taiky,CORE-SHARED (跨語體通用核心詞),H,54.8,66.7,0.0,0.0,0.4
+VL-223,dalal,31,0.081,18,dalal | chotor | yd | chtor | chof | ckho | oqotor | qotchytor,CORE-A (Currier A 核心句法詞),H,48.4,25.0,1.83,2.42,2.33
+VL-224,als,31,0.081,26,als | chals | kcheals | ldals | ydals | qokals | otals | okedals,CORE-SHARED (跨語體通用核心詞),H,29.0,47.8,0.0,3.37,1.3
+VL-225,opchy,30,0.078,5,opchy | chom | shon | oeesordy | yeeg,CORE-A (Currier A 核心句法詞),H,66.7,20.7,0.0,2.53,0.87
+VL-226,chekar,30,0.078,9,chekar | eeedy | eedy | cha | cheekar | oklairdy | tais | ytoail,NOM-LABEL (圖表獨立名詞簇),H,46.7,79.2,0.0,0.33,3.03
+VL-227,alor,30,0.078,17,alor | oro | okeodaly | oloro | tom | choro | qokaloro | tchdoltdy,NOM-LABEL (圖表獨立名詞簇),S,33.3,64.0,1.99,2.29,3.03
+VL-228,keor,30,0.078,13,keor | keeor | qokeal | chedl | qokeeal | qokcy | qoas | torolshsdy,CORE-SHARED (跨語體通用核心詞),S,43.3,57.1,1.7,0.0,0.87
+VL-229,k,29,0.075,13,k | chso | tsh | oteorom | arodly | cheecky | dcheodl | cheokeo,NOM-LABEL (圖表獨立名詞簇),H,31.0,53.3,6.36,2.62,11.31
+VL-230,chotaiin,29,0.075,9,chotaiin | ytody | chotain | og | olkee | otydg | ykoees | cheytey,NOM-LABEL (圖表獨立名詞簇),H,34.5,54.5,2.17,3.22,3.86
+VL-231,ctheol,29,0.075,9,ctheol | kcheol | sos | sl | chady | tchokyd | choddy | oschaiin,CORE-A (Currier A 核心句法詞),H,41.4,24.0,1.91,0.94,1.94
+VL-232,ok,29,0.075,16,ok | olkeechy | oleey | oleeey | kedaleey | yroleeey | otoldos | olkechy,CORE-SHARED (跨語體通用核心詞),S,34.5,64.0,1.91,0.94,1.94
+VL-233,eees,29,0.075,10,eees | ees | es | darom | oeeeos | oeeos | cthog | otakas,CORE-SHARED (跨語體通用核心詞),H,31.0,57.1,0.0,2.95,2.53
+VL-234,alody,29,0.075,16,alody | shty | qos | kom | tchty | daiiol | choksy | chhty,LINE-CODA (列尾收束標記),H,31.0,56.0,0.0,3.93,2.53
+VL-235,ksheody,29,0.075,20,ksheody | sheet | shet | koshet | chschsy | ykeeb | cphorods | keeeyd,CORE-SHARED (跨語體通用核心詞),H,51.7,52.2,0.0,1.31,2.53
+VL-236,qokdy,29,0.075,19,qokdy | raraiin | yor | cher | lod | ypch | alg | kchrrr,CORE-SHARED (跨語體通用核心詞),H,37.9,64.0,0.0,1.64,2.53
+VL-237,pcheol,28,0.073,10,pcheol | dcheol | dold | octhys | tl | dcheeol | chtaii | ofaiino,PARA-INIT (段落開頭引導詞),B,28.6,68.0,11.0,1.51,0.93
+VL-238,chyky,28,0.073,18,chyky | chopchy | sheyky | cheyky | tchoep | ykeeyky | tchyky | ytcharg,NOM-LABEL (圖表獨立名詞簇),H,46.4,42.9,2.17,2.14,3.31
+VL-239,cheoty,27,0.07,19,cheoty | aky | daky | dolds | ykaky | otaky | chly | olalsy,CORE-SHARED (跨語體通用核心詞),S,29.6,65.2,1.99,1.97,1.52
+VL-240,shckhey,26,0.068,10,shckhey | shs | cholkeedy | chctahy | daiiraii | aiiiky | otychal | chotalal,CORE-B (Currier B 核心句法詞),S,34.6,81.8,0.0,0.37,2.89
+VL-241,tchody,26,0.068,13,tchody | lkam | chordy | oraiino | okchecf | chedyo | daro | oparairdly,NOM-LABEL (圖表獨立名詞簇),H,46.2,42.9,5.02,3.31,4.47
+VL-242,lchy,26,0.068,11,lchy | qokoiin | qokoiiin | chko | qokeeeb | qolp | qokoin | otech,CORE-SHARED (跨語體通用核心詞),B,30.8,60.0,2.07,2.05,1.58
+VL-243,chcphedy,26,0.068,15,chcphedy | ytair | qool | chool | qopcher | cthiar | dodl | ool,CORE-B (Currier B 核心句法詞),S,30.8,82.6,0.0,0.0,1.58
+VL-244,ly,25,0.065,11,ly | cy | ds | tosh | dd | dalkeeeyry | qokesdy | ajam,LINE-CODA (列尾收束標記),B,40.0,58.3,0.0,4.44,1.05
+VL-245,aror,25,0.065,12,aror | opor | ysheor | deees | tydlo | psheot | ckheda | sheas,CORE-SHARED (跨語體通用核心詞),B,28.0,69.6,4.33,1.79,1.65
+VL-246,ofchdy,25,0.065,14,ofchdy | pchedal | olkair | ariin | okeodof | oqo | azg | qoteiir,PARA-INIT (段落開頭引導詞),S,40.0,91.3,10.83,0.36,1.65
+VL-247,choteey,24,0.062,9,choteey | chotey | dairodg | choteeey | otchsdy | qokos | otardy | okeoky,NOM-LABEL (圖表獨立名詞簇),H,29.2,38.5,0.0,1.81,10.26
+VL-248,qocthy,24,0.062,14,qocthy | okoy | qokady | qko | opch | solchiyd | otaiinam | kaiisr,CORE-SHARED (跨語體通用核心詞),H,45.8,43.5,0.0,3.0,1.73
+VL-249,alkain,24,0.062,12,alkain | alkaiin | qoeeor | qoeor | cheop | osh | cheosy | osos,CORE-SHARED (跨語體通用核心詞),S,45.8,70.0,0.0,1.18,2.42
+VL-250,qotam,23,0.06,3,qotam | tody | oraeep,CORE-SHARED (跨語體通用核心詞),S,39.1,68.2,0.0,3.37,1.15
+VL-251,ckhor,23,0.06,11,ckhor | ckhdy | cheas | cthoj | checkho | lko | eeis | apeeety,CORE-SHARED (跨語體通用核心詞),H,47.8,38.9,0.0,0.44,3.37
+VL-252,ochol,23,0.06,10,ochol | chary | daiiny | chog | ih | octhole | dainy | anl,LINE-CODA (列尾收束標記),H,43.5,45.0,0.0,4.1,0.0
+VL-253,chetey,23,0.06,11,chetey | cheeteey | ckhaiin | cheteey | chodl | ckhain | ox | eeedeeg,NOM-LABEL (圖表獨立名詞簇),H,26.1,75.0,0.0,0.46,4.28
+VL-254,ory,22,0.057,7,ory | axor | ytcheoqo | cholxy | pchsed | qokiin | chokeod,LINE-CODA (列尾收束標記),B,36.4,80.0,2.38,4.33,1.21
+VL-255,lkchedy,22,0.057,8,lkchedy | dait | cthold | say | shckhefy | darall | oteosdal | cheyet,CORE-B (Currier B 核心句法詞),S,50.0,85.0,0.0,1.18,1.21
+VL-256,dchdy,22,0.057,9,dchdy | otalaiin | qokas | dariin | darin | qotchsdy | otalain | odariin,CORE-B (Currier B 核心句法詞),H,40.9,89.5,2.38,1.57,1.21
+VL-257,odam,22,0.057,10,odam | alchey | qofol | qoforom | ykeesan | odees | chckhodu | alcheey,CORE-SHARED (跨語體通用核心詞),H,40.9,58.8,0.0,2.75,1.21
+VL-258,p,22,0.057,10,p | ksheo | tedo | ytory | choctoy | qokg | loiii | qokeys,NOM-LABEL (圖表獨立名詞簇),H,54.5,41.2,9.53,2.62,5.66
+VL-259,otchar,22,0.057,11,otchar | otchody | rair | daiinol | dainol | otyd | raiir | cheyor,CORE-SHARED (跨語體通用核心詞),S,36.4,57.9,0.0,1.75,2.69
+VL-260,ykchey,22,0.057,12,ykchey | fcheey | dly | fchey | okedyd | shofol | sheopam | chetyry,CORE-SHARED (跨語體通用核心詞),H,31.8,68.4,2.38,2.75,1.21
+VL-261,shckhedy,22,0.057,10,shckhedy | okechy | qokshdy | chkchean | olk | oreed | okeechy | tcheodl,CORE-B (Currier B 核心句法詞),B,31.8,83.3,2.51,0.83,1.91
+VL-262,deedy,22,0.057,9,deedy | olfchedy | otan | dedy | deeedy | otalsy | okeolaiin | dlr,CORE-B (Currier B 核心句法詞),B,31.8,88.9,0.0,2.31,3.56
+VL-263,qocthey,22,0.057,13,qocthey | okshedy | qopshedy | darodcf | arod | opa | cholfor | polkiin,CORE-B (Currier B 核心句法詞),B,31.8,85.0,2.65,0.87,2.69
+VL-264,cphedy,21,0.055,12,cphedy | tch | saii | chkoy | epho | tas | sai | daiinar,CORE-SHARED (跨語體通用核心詞),S,33.3,63.2,0.0,2.18,2.02
+VL-265,cheodal,21,0.055,11,cheodal | cholody | op | chots | cphhofy | ocki | qotee | polairy,CORE-SHARED (跨語體通用核心詞),H,38.1,55.0,2.51,0.41,1.28
+VL-266,sheod,20,0.052,7,sheod | chsdy | sheeod | cpharom | shcfho | okaio | darcheor,CORE-SHARED (跨語體通用核心詞),H,35.0,63.2,0.0,0.44,1.35
+VL-267,otoldy,20,0.052,7,otoldy | ytoldy | ofal | qokch | qotordy | otalalg | sardy,CORE-A (Currier A 核心句法詞),H,55.0,16.7,0.0,3.67,4.04
+VL-268,arar,20,0.052,8,arar | okalal | shokyd | tchddy | otaldiin | ofol | olkeeoly | otycheedy,NOM-LABEL (圖表獨立名詞簇),Z,30.0,75.0,0.0,2.42,6.53
+VL-269,eey,20,0.052,11,eey | eeey | ey | kchsy | chyt | okchop | qopdy | polsairy,CORE-A (Currier A 核心句法詞),H,30.0,26.7,9.53,0.52,4.04
+VL-270,ypar,20,0.052,12,ypar | opair | opaiir | shokog | sarg | tarairy | ainai | araiinol,CORE-B (Currier B 核心句法詞),S,45.0,80.0,0.0,2.62,4.04
+VL-271,ytchey,19,0.049,8,ytchey | ytcheey | yfor | tedyol | qoteode | keeredal | octheolarl | olrodar,CORE-SHARED (跨語體通用核心詞),H,52.6,56.2,0.0,0.49,2.27
+VL-272,aram,19,0.049,8,aram | dykaiin | dcar | arood | dykain | llsan | lkchol | darary,CORE-SHARED (跨語體通用核心詞),H,31.6,68.8,0.0,3.67,3.23
+VL-273,oto,19,0.049,10,oto | choto | shoto | qooto | qocheoto | ycheoto | tay | dycheckhy,NOM-LABEL (圖表獨立名詞簇),H,21.1,54.5,3.97,0.0,7.07
+VL-274,od,19,0.049,10,od | sody | ytch | ykoda | kcheat | deeeo | shocky | ocfhor,CORE-A (Currier A 核心句法詞),H,57.9,17.6,2.98,1.47,2.27
+VL-275,schedy,19,0.049,8,schedy | chaly | qotan | dairod | ordy | qokaiinos | dchschdy | sachy,CORE-SHARED (跨語體通用核心詞),B,31.6,55.6,0.0,1.39,1.43
+VL-276,okechedy,19,0.049,14,okechedy | ofy | xol | okaldg | oteesed | qeteiiin | sororl | rod,CORE-B (Currier B 核心句法詞),S,42.1,100.0,0.0,2.62,3.23
+VL-277,ykair,18,0.047,7,ykair | dchaiin | fachys | qotoy | dchain | ykaiir | aroyser,CORE-SHARED (跨語體通用核心詞),H,55.6,33.3,2.98,0.98,1.52
+VL-278,osaiin,18,0.047,9,osaiin | osain | chckom | dchyd | daiioam | chetas | dolchsody | chetal,CORE-SHARED (跨語體通用核心詞),H,33.3,64.3,0.0,0.0,4.66
+VL-279,shcthey,18,0.047,10,shcthey | cthhy | lchg | iiin | oloy | qops | odairan | iin,CORE-B (Currier B 核心句法詞),H,38.9,78.6,2.8,1.39,0.71
+VL-280,dalchdy,18,0.047,12,dalchdy | qeedy | kas | pochof | okala | qedy | qfol | qeeedy,CORE-SHARED (跨語體通用核心詞),B,38.9,76.9,3.67,1.21,4.66
+VL-281,cheod,17,0.044,8,cheod | shory | ag | olshalsy | cheeod | ckhddl | arkaly | chpaly,CORE-SHARED (跨語體通用核心詞),H,41.2,53.3,0.0,3.15,1.62
+VL-282,qopchol,17,0.044,9,qopchol | kshdy | tshodpy | dchsy | daor | cheeorfor | okardy | oygy,CORE-SHARED (跨語體通用核心詞),H,29.4,71.4,3.4,0.0,2.6
+VL-283,ypchey,17,0.044,11,ypchey | oleeedy | oleedy | taor | ytoy | ypcheey | ypcheeey | sheoeed,CORE-SHARED (跨語體通用核心詞),H,29.4,60.0,0.0,1.12,2.6
+VL-284,chotol,16,0.042,8,chotol | dchg | chct | cey | ios | olcheesey | daiiamdy | opairaly,NOM-LABEL (圖表獨立名詞簇),H,56.2,10.0,0.0,1.57,7.27
+VL-285,qokchor,16,0.042,9,qokchor | tchtod | fchodees | orara | qokchdyl | yry | dchsed | ctharad,CORE-A (Currier A 核心句法詞),H,62.5,26.7,3.18,1.57,0.81
+VL-286,solchedy,16,0.042,6,solchedy | ofchedy | chad | ykchys | sasa | chkeeal,CORE-B (Currier B 核心句法詞),B,43.8,92.3,0.0,1.12,1.73
+VL-287,dcheor,15,0.039,9,dcheor | arom | du | shockho | pdsairy | teyteg | dcheeor | okolair,CORE-A (Currier A 核心句法詞),P,33.3,27.3,4.77,2.36,6.06
+VL-288,yk,14,0.036,4,yk | yaiir | yair | schekol,CORE-SHARED (跨語體通用核心詞),H,50.0,58.3,0.0,0.0,2.02
+VL-289,kody,14,0.036,6,kody | old | shordy | ykeea | yhy | dalches,CORE-SHARED (跨語體通用核心詞),H,50.0,58.3,0.0,1.31,2.02
+VL-290,kechy,14,0.036,7,kechy | keechy | oallchdm | shr | okeeddl | iokeeor | alcheky,CORE-SHARED (跨語體通用核心詞),S,42.9,70.0,0.0,1.43,3.31
+VL-291,shoaiin,14,0.036,8,shoaiin | otos | aiinod | kockhas | aiiiro | shoain | aroly | chlyiintee,CORE-SHARED (跨語體通用核心詞),Z,35.7,50.0,0.0,0.79,4.85
+VL-292,ysaiin,14,0.036,9,ysaiin | fcheody | chxar | kaipy | shockhsy | fcheeody | otolal | olkalaiin,CORE-SHARED (跨語體通用核心詞),H,35.7,41.7,4.33,0.71,3.31
+VL-293,tcheo,13,0.034,7,tcheo | dys | otardaly | okegal | otokol | koleearol | okockhy,NOM-LABEL (圖表獨立名詞簇),H,23.1,50.0,6.81,2.25,10.39
+VL-294,shoiin,12,0.031,7,shoiin | ctholdg | soiry | vs | cphocthy | dyl | otcheodal,CORE-A (Currier A 核心句法詞),H,50.0,25.0,0.0,0.0,6.06
+VL-295,pchol,12,0.031,4,pchol | olpchedy | okedl | okodeey,CORE-SHARED (跨語體通用核心詞),S,33.3,70.0,14.3,0.0,2.42
+VL-296,opar,11,0.029,3,opar | car | oiinol,CORE-SHARED (跨語體通用核心詞),S,27.3,75.0,0.0,0.0,2.69
+VL-297,qockhedy,11,0.029,8,qockhedy | korare | qockheedy | oksheeody | docheeo | odarchdy | opchoroiin | dykchal,CORE-SHARED (跨語體通用核心詞),P,27.3,55.6,7.94,0.0,10.1
+VL-298,choar,10,0.026,6,choar | opydg | aihe | dld | yetey | otedchor,CORE-SHARED (跨語體通用核心詞),H,50.0,71.4,0.0,0.0,5.19
+VL-299,yteeo,8,0.021,6,yteeo | dainl | ochoiky | yteo | ytod | cheotchy,CORE-SHARED (跨語體通用核心詞),H,50.0,42.9,0.0,1.12,1.73
+VL-300,qokeeaiin,8,0.021,6,qokeeaiin | qokeain | ctsees | qokeaiin | ckhs | oaro,CORE-SHARED (跨語體通用核心詞),H,50.0,37.5,0.0,1.12,1.73

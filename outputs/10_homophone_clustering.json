@@ -1,0 +1,410 @@
+{
+  "homophone_folding_tests": [
+    {
+      "corpus": "Positive Control: Naibbe Cipher (Italian 15k)",
+      "token_count": 15000,
+      "raw_surface_rep4_ge2": 0,
+      "folded_rep3_ge3": 295,
+      "null_freq_matched_rep3_mean": 153.76,
+      "folded_rep3_zscore": 8.3,
+      "folded_rep4_ge2": 133,
+      "null_freq_matched_rep4_mean": 51.52,
+      "folded_rep4_zscore": 6.47,
+      "sample_homophone_clusters": {
+        "Cluster_5": [
+          "chedy",
+          "shedy",
+          "dar",
+          "ar",
+          "shey",
+          "qokedy"
+        ],
+        "Cluster_134": [
+          "ol",
+          "aiin",
+          "ain",
+          "chdy",
+          "qol",
+          "y"
+        ],
+        "Cluster_189": [
+          "daiin",
+          "dain",
+          "dal",
+          "dair",
+          "okdaly"
+        ],
+        "Cluster_147": [
+          "qokeedy",
+          "sheol",
+          "oteedy",
+          "sheody",
+          "ockhais"
+        ],
+        "Cluster_96": [
+          "chey",
+          "lkaiin",
+          "okedy",
+          "shckhy",
+          "qokchy",
+          "sar"
+        ],
+        "Cluster_51": [
+          "qokaiin",
+          "okaiin",
+          "otaiin",
+          "qotaiin",
+          "olkaiin",
+          "olkedy"
+        ],
+        "Cluster_46": [
+          "qokal",
+          "cheey",
+          "qokar",
+          "sheey",
+          "okeedy",
+          "cheedy"
+        ],
+        "Cluster_113": [
+          "qokeey",
+          "shol",
+          "oteey",
+          "qoteey",
+          "olky"
+        ]
+      },
+      "top_recovered_super_4grams": [
+        {
+          "super_4gram": "ol/aiin -> chey/lkaiin -> qokchedy/otchedy -> chedy/shedy",
+          "count": 12
+        },
+        {
+          "super_4gram": "qokaiin/okaiin -> ol/aiin -> chor/qokchey -> chedy/shedy",
+          "count": 4
+        },
+        {
+          "super_4gram": "qokeedy/sheol -> chedy/shedy -> qokal/cheey -> ol/aiin",
+          "count": 4
+        },
+        {
+          "super_4gram": "chey/lkaiin -> qokchedy/otchedy -> chedy/shedy -> chey/lkaiin",
+          "count": 4
+        },
+        {
+          "super_4gram": "chedy/shedy -> lkain/shor -> chedy/shedy -> chey/lkaiin",
+          "count": 4
+        },
+        {
+          "super_4gram": "chedy/shedy -> okal/okchy -> qokain/okain -> chedy/shedy",
+          "count": 4
+        },
+        {
+          "super_4gram": "ol/aiin -> saiin/olkal -> qokaiin/okaiin -> ol/aiin",
+          "count": 4
+        },
+        {
+          "super_4gram": "chey/lkaiin -> qokchedy/otchedy -> chedy/shedy -> ol/aiin",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "corpus": "Negative Control: Timm-Schinner Self-Citation (15k)",
+      "token_count": 15000,
+      "raw_surface_rep4_ge2": 0,
+      "folded_rep3_ge3": 9,
+      "null_freq_matched_rep3_mean": 0.32,
+      "folded_rep3_zscore": 12.83,
+      "folded_rep4_ge2": 2,
+      "null_freq_matched_rep4_mean": 0.56,
+      "folded_rep4_zscore": 1.91,
+      "sample_homophone_clusters": {
+        "Cluster_78": [
+          "oes",
+          "yes",
+          "chor",
+          "shyr",
+          "ysihs",
+          "otyin"
+        ],
+        "Cluster_114": [
+          "chol",
+          "sol",
+          "ckyr",
+          "shiil",
+          "cholso",
+          "oiiin"
+        ],
+        "Cluster_176": [
+          "shol",
+          "chso",
+          "ytoiin",
+          "yiol",
+          "odsy",
+          "chise"
+        ],
+        "Cluster_102": [
+          "shor",
+          "yils",
+          "ykyiin",
+          "shhes",
+          "cfhces",
+          "choyl"
+        ],
+        "Cluster_120": [
+          "shyl",
+          "shiiiiiin",
+          "otyio",
+          "ctho",
+          "chys",
+          "shhys"
+        ],
+        "Cluster_98": [
+          "chyl",
+          "ykoiin",
+          "shosolo",
+          "ctls",
+          "yoor",
+          "okchoy"
+        ],
+        "Cluster_129": [
+          "chyr",
+          "soiiin",
+          "ykyin",
+          "chs",
+          "okeeo",
+          "shsiin"
+        ],
+        "Cluster_172": [
+          "cksy",
+          "ykheo",
+          "ytheo",
+          "okheo",
+          "cklso"
+        ]
+      },
+      "top_recovered_super_4grams": [
+        {
+          "super_4gram": "cths/ckhs -> fysyin/syso -> oes/yes -> oes/yes",
+          "count": 2
+        },
+        {
+          "super_4gram": "fyciil/fysol -> shyl/shiiiiiin -> ctsy/okchoo -> ythey/fyror",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "corpus": "Voynich Currier B Prose (15k)",
+      "token_count": 15000,
+      "raw_surface_rep4_ge2": 1,
+      "folded_rep3_ge3": 164,
+      "null_freq_matched_rep3_mean": 82.84,
+      "folded_rep3_zscore": 8.32,
+      "folded_rep4_ge2": 77,
+      "null_freq_matched_rep4_mean": 31.56,
+      "folded_rep4_zscore": 5.54,
+      "sample_homophone_clusters": {
+        "Cluster_120": [
+          "ol",
+          "y",
+          "otchy",
+          "amg",
+          "chepchx"
+        ],
+        "Cluster_18": [
+          "shedy",
+          "sheedy",
+          "sheey",
+          "dshedy",
+          "lch",
+          "shoifhy"
+        ],
+        "Cluster_62": [
+          "chedy",
+          "chey",
+          "shey",
+          "chckhy",
+          "cheey",
+          "sheol"
+        ],
+        "Cluster_192": [
+          "qokedy",
+          "qokeedy",
+          "otedy",
+          "qoteedy",
+          "dchos",
+          "ycheeoy"
+        ],
+        "Cluster_45": [
+          "daiin",
+          "qokain",
+          "qokaiin",
+          "dar",
+          "qokal",
+          "qol"
+        ],
+        "Cluster_46": [
+          "or",
+          "ar",
+          "al",
+          "air",
+          "odar",
+          "as"
+        ],
+        "Cluster_76": [
+          "aiin",
+          "ain",
+          "aiiin",
+          "aiir",
+          "dshey",
+          "als"
+        ],
+        "Cluster_132": [
+          "qokeey",
+          "qokey",
+          "lol",
+          "ldy",
+          "lcheey",
+          "qoedy"
+        ]
+      },
+      "top_recovered_super_4grams": [
+        {
+          "super_4gram": "chedy/chey -> daiin/qokain -> shedy/sheedy -> daiin/qokain",
+          "count": 7
+        },
+        {
+          "super_4gram": "daiin/qokain -> chedy/chey -> daiin/qokain -> shedy/sheedy",
+          "count": 5
+        },
+        {
+          "super_4gram": "ol/y -> chedy/chey -> daiin/qokain -> chedy/chey",
+          "count": 4
+        },
+        {
+          "super_4gram": "daiin/qokain -> okaiin/otar -> shedy/sheedy -> qokedy/qokeedy",
+          "count": 4
+        },
+        {
+          "super_4gram": "okaiin/otar -> chedy/chey -> daiin/qokain -> shedy/sheedy",
+          "count": 4
+        },
+        {
+          "super_4gram": "daiin/qokain -> shedy/sheedy -> daiin/qokain -> chedy/chey",
+          "count": 4
+        },
+        {
+          "super_4gram": "chedy/chey -> daiin/qokain -> shedy/sheedy -> chedy/chey",
+          "count": 3
+        },
+        {
+          "super_4gram": "daiin/qokain -> chedy/chey -> qokedy/qokeedy -> qokedy/qokeedy",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "corpus": "Voynich Starred Recipes (f103r-f116r, ~10.8k)",
+      "token_count": 11642,
+      "raw_surface_rep4_ge2": 0,
+      "folded_rep3_ge3": 28,
+      "null_freq_matched_rep3_mean": 15.32,
+      "folded_rep3_zscore": 3.42,
+      "folded_rep4_ge2": 14,
+      "null_freq_matched_rep4_mean": 4.92,
+      "folded_rep4_zscore": 5.21,
+      "sample_homophone_clusters": {
+        "Cluster_127": [
+          "aiin",
+          "al",
+          "ain",
+          "air",
+          "aiiin",
+          "aiir"
+        ],
+        "Cluster_2": [
+          "chedy",
+          "cheol",
+          "chckhey",
+          "otaras",
+          "otes",
+          "cheda"
+        ],
+        "Cluster_11": [
+          "ar",
+          "or",
+          "otar",
+          "alold"
+        ],
+        "Cluster_115": [
+          "qokeey",
+          "qokeedy",
+          "qokedy",
+          "otedy",
+          "oteedy",
+          "okeedy"
+        ],
+        "Cluster_47": [
+          "daiin",
+          "qokl",
+          "cheedaiin",
+          "qotcheo",
+          "qoden",
+          "okas"
+        ],
+        "Cluster_15": [
+          "chey",
+          "shedy",
+          "sheey",
+          "cheody",
+          "cheedy",
+          "sam"
+        ],
+        "Cluster_8": [
+          "qokaiin",
+          "otain",
+          "okar"
+        ],
+        "Cluster_122": [
+          "ol",
+          "o",
+          "cheeey",
+          "ykedy",
+          "oetalchg",
+          "tsheodl"
+        ]
+      },
+      "top_recovered_super_4grams": [
+        {
+          "super_4gram": "shey/sheckhy -> oteey/qokey -> qokain/okaiin -> chey/shedy",
+          "count": 2
+        },
+        {
+          "super_4gram": "oteey/qokey -> qokain/okaiin -> chey/shedy -> qol/qodaiin",
+          "count": 2
+        },
+        {
+          "super_4gram": "chedy/cheol -> qokeey/qokeedy -> qokeey/qokeedy -> okeey/lchedy",
+          "count": 2
+        },
+        {
+          "super_4gram": "daiin/qokl -> shey/sheckhy -> y/chol -> chey/shedy",
+          "count": 2
+        },
+        {
+          "super_4gram": "qoky/lkar -> chey/shedy -> qokaiin/otain -> chedy/cheol",
+          "count": 2
+        },
+        {
+          "super_4gram": "okeal/lteedy -> chedy/cheol -> okeey/lchedy -> qokeey/qokeedy",
+          "count": 2
+        },
+        {
+          "super_4gram": "chckhy/shckhy -> qokain/okaiin -> otal/okal -> ches/shear",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}

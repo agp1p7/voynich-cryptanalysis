@@ -1,0 +1,1045 @@
+{
+  "split_compound_tests": [
+    {
+      "corpus": "Voynich ZL3b",
+      "adjacent_pairs_forming_attested_compound_pct": 5.834,
+      "top10_split_compounds": [
+        [
+          "chol + daiin == choldaiin (f=3)",
+          27
+        ],
+        [
+          "s + aiin == saiin (f=122)",
+          27
+        ],
+        [
+          "or + aiin == oraiin (f=31)",
+          16
+        ],
+        [
+          "s + ar == sar (f=69)",
+          9
+        ],
+        [
+          "o + l == ol (f=532)",
+          8
+        ],
+        [
+          "shol + daiin == sholdaiin (f=2)",
+          8
+        ],
+        [
+          "dy + dy == dydy (f=3)",
+          8
+        ],
+        [
+          "d + aiin == daiin (f=820)",
+          8
+        ],
+        [
+          "s + y == sy (f=35)",
+          7
+        ],
+        [
+          "or + y == ory (f=15)",
+          6
+        ]
+      ]
+    },
+    {
+      "corpus": "Voynich Currier B",
+      "adjacent_pairs_forming_attested_compound_pct": 5.234,
+      "top10_split_compounds": [
+        [
+          "or + aiin == oraiin (f=23)",
+          35
+        ],
+        [
+          "s + aiin == saiin (f=85)",
+          31
+        ],
+        [
+          "ol + shedy == olshedy (f=22)",
+          21
+        ],
+        [
+          "ol + chedy == olchedy (f=35)",
+          18
+        ],
+        [
+          "ar + aiin == araiin (f=9)",
+          15
+        ],
+        [
+          "qol + chedy == qolchedy (f=11)",
+          12
+        ],
+        [
+          "or + ain == orain (f=14)",
+          10
+        ],
+        [
+          "qol + shedy == qolshedy (f=2)",
+          10
+        ],
+        [
+          "r + aiin == raiin (f=59)",
+          9
+        ],
+        [
+          "ol + sheey == olsheey (f=6)",
+          9
+        ]
+      ]
+    },
+    {
+      "corpus": "Classical Latin (Aeneid)",
+      "adjacent_pairs_forming_attested_compound_pct": 0.067,
+      "top10_split_compounds": [
+        [
+          "et + iam == etiam (f=15)",
+          6
+        ],
+        [
+          "si + non == sinon (f=2)",
+          2
+        ],
+        [
+          "est + o == esto (f=2)",
+          1
+        ],
+        [
+          "an + te == ante (f=38)",
+          1
+        ]
+      ]
+    },
+    {
+      "corpus": "Early Italian (Dante)",
+      "adjacent_pairs_forming_attested_compound_pct": 1.52,
+      "top10_split_compounds": [
+        [
+          "e + l == el (f=22)",
+          54
+        ],
+        [
+          "ch + i == chi (f=46)",
+          26
+        ],
+        [
+          "de + l == del (f=83)",
+          26
+        ],
+        [
+          "ne + l == nel (f=56)",
+          14
+        ],
+        [
+          "per + ch == perch (f=9)",
+          12
+        ],
+        [
+          "da + l == dal (f=39)",
+          10
+        ],
+        [
+          "a + l == al (f=129)",
+          9
+        ],
+        [
+          "a + li == ali (f=12)",
+          7
+        ],
+        [
+          "d + i == di (f=378)",
+          7
+        ],
+        [
+          "e + d == ed (f=46)",
+          6
+        ]
+      ]
+    },
+    {
+      "corpus": "Middle English (Chaucer)",
+      "adjacent_pairs_forming_attested_compound_pct": 0.213,
+      "top10_split_compounds": [
+        [
+          "may + st == mayst (f=4)",
+          5
+        ],
+        [
+          "godde + s == goddes (f=2)",
+          4
+        ],
+        [
+          "a + venture == aventure (f=9)",
+          3
+        ],
+        [
+          "i + n == in (f=451)",
+          3
+        ],
+        [
+          "n + ot == not (f=111)",
+          3
+        ],
+        [
+          "where + as == whereas (f=2)",
+          3
+        ],
+        [
+          "be + at == beat (f=2)",
+          2
+        ],
+        [
+          "beg + in == begin (f=4)",
+          1
+        ],
+        [
+          "home + coming == homecoming (f=2)",
+          1
+        ],
+        [
+          "knight + s == knights (f=7)",
+          1
+        ]
+      ]
+    }
+  ],
+  "morphological_paradigms": {
+    "suffixes_tested": [
+      "y",
+      "dy",
+      "edy",
+      "eedy",
+      "ey",
+      "eey",
+      "aiin",
+      "ain",
+      "iin",
+      "ar",
+      "al",
+      "or",
+      "ol",
+      "am"
+    ],
+    "mean_paradigm_fill_pct": 77.46,
+    "top_stems_by_productivity": {
+      "qok": {
+        "fill_pct_ge2": 92.9,
+        "forms": {
+          "y": 146,
+          "dy": 4,
+          "edy": 275,
+          "eedy": 307,
+          "ey": 108,
+          "eey": 303,
+          "aiin": 265,
+          "ain": 279,
+          "iin": 1,
+          "ar": 157,
+          "al": 191,
+          "or": 32,
+          "ol": 96,
+          "am": 25
+        }
+      },
+      "ch": {
+        "fill_pct_ge2": 92.9,
+        "forms": {
+          "y": 153,
+          "dy": 142,
+          "edy": 495,
+          "eedy": 57,
+          "ey": 339,
+          "eey": 177,
+          "aiin": 48,
+          "ain": 19,
+          "iin": 1,
+          "ar": 80,
+          "al": 47,
+          "or": 209,
+          "ol": 381,
+          "am": 17
+        }
+      },
+      "sh": {
+        "fill_pct_ge2": 92.9,
+        "forms": {
+          "y": 98,
+          "dy": 43,
+          "edy": 426,
+          "eedy": 82,
+          "ey": 269,
+          "eey": 144,
+          "aiin": 20,
+          "ain": 9,
+          "iin": 0,
+          "ar": 32,
+          "al": 15,
+          "or": 95,
+          "ol": 179,
+          "am": 6
+        }
+      },
+      "ok": {
+        "fill_pct_ge2": 92.9,
+        "forms": {
+          "y": 95,
+          "dy": 1,
+          "edy": 110,
+          "eedy": 106,
+          "ey": 56,
+          "eey": 165,
+          "aiin": 205,
+          "ain": 136,
+          "iin": 2,
+          "ar": 125,
+          "al": 139,
+          "or": 29,
+          "ol": 65,
+          "am": 31
+        }
+      },
+      "ot": {
+        "fill_pct_ge2": 92.9,
+        "forms": {
+          "y": 104,
+          "dy": 2,
+          "edy": 142,
+          "eedy": 90,
+          "ey": 44,
+          "eey": 109,
+          "aiin": 143,
+          "ain": 95,
+          "iin": 0,
+          "ar": 131,
+          "al": 129,
+          "or": 32,
+          "ol": 67,
+          "am": 45
+        }
+      },
+      "qot": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 87,
+          "dy": 0,
+          "edy": 87,
+          "eedy": 76,
+          "ey": 23,
+          "eey": 41,
+          "aiin": 79,
+          "ain": 60,
+          "iin": 0,
+          "ar": 63,
+          "al": 59,
+          "or": 26,
+          "ol": 44,
+          "am": 11
+        }
+      },
+      "k": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 30,
+          "dy": 0,
+          "edy": 47,
+          "eedy": 62,
+          "ey": 15,
+          "eey": 50,
+          "aiin": 77,
+          "ain": 43,
+          "iin": 1,
+          "ar": 58,
+          "al": 25,
+          "or": 26,
+          "ol": 37,
+          "am": 7
+        }
+      },
+      "cth": {
+        "fill_pct_ge2": 78.6,
+        "forms": {
+          "y": 103,
+          "dy": 7,
+          "edy": 13,
+          "eedy": 0,
+          "ey": 49,
+          "eey": 14,
+          "aiin": 12,
+          "ain": 4,
+          "iin": 0,
+          "ar": 17,
+          "al": 8,
+          "or": 43,
+          "ol": 56,
+          "am": 1
+        }
+      },
+      "t": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 19,
+          "dy": 0,
+          "edy": 40,
+          "eedy": 14,
+          "ey": 11,
+          "eey": 17,
+          "aiin": 45,
+          "ain": 9,
+          "iin": 0,
+          "ar": 41,
+          "al": 24,
+          "or": 22,
+          "ol": 44,
+          "am": 6
+        }
+      },
+      "lk": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 19,
+          "dy": 0,
+          "edy": 27,
+          "eedy": 37,
+          "ey": 7,
+          "eey": 39,
+          "aiin": 48,
+          "ain": 34,
+          "iin": 0,
+          "ar": 31,
+          "al": 5,
+          "or": 3,
+          "ol": 4,
+          "am": 5
+        }
+      },
+      "yk": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 13,
+          "dy": 1,
+          "edy": 19,
+          "eedy": 31,
+          "ey": 7,
+          "eey": 52,
+          "aiin": 46,
+          "ain": 12,
+          "iin": 0,
+          "ar": 34,
+          "al": 10,
+          "or": 7,
+          "ol": 14,
+          "am": 5
+        }
+      },
+      "yt": {
+        "fill_pct_ge2": 85.7,
+        "forms": {
+          "y": 21,
+          "dy": 0,
+          "edy": 24,
+          "eedy": 28,
+          "ey": 12,
+          "eey": 27,
+          "aiin": 39,
+          "ain": 13,
+          "iin": 0,
+          "ar": 22,
+          "al": 14,
+          "or": 14,
+          "ol": 15,
+          "am": 12
+        }
+      }
+    }
+  },
+  "starred_recipes_and_phrases": {
+    "starred_recipes_total_paragraphs": 292,
+    "unique_recipe_opening_words": 245,
+    "top1_recipe_opener_pct": 2.05,
+    "top5_recipe_openers_cumulative_pct": 8.22,
+    "top12_recipe_opening_words": [
+      [
+        "tchedy",
+        6
+      ],
+      [
+        "pol",
+        5
+      ],
+      [
+        "polaiin",
+        5
+      ],
+      [
+        "tol",
+        4
+      ],
+      [
+        "pchedal",
+        4
+      ],
+      [
+        "pcheor",
+        4
+      ],
+      [
+        "polchedy",
+        3
+      ],
+      [
+        "psheody",
+        3
+      ],
+      [
+        "pair",
+        3
+      ],
+      [
+        "tshedy",
+        3
+      ],
+      [
+        "pchodain",
+        3
+      ],
+      [
+        "polal",
+        2
+      ]
+    ],
+    "top12_recipe_closing_words": [
+      [
+        "chedy",
+        7
+      ],
+      [
+        "cheody",
+        5
+      ],
+      [
+        "shedy",
+        4
+      ],
+      [
+        "chey",
+        4
+      ],
+      [
+        "aiin",
+        4
+      ],
+      [
+        "qokeey",
+        4
+      ],
+      [
+        "daiin",
+        4
+      ],
+      [
+        "dam",
+        3
+      ],
+      [
+        "otaiin",
+        3
+      ],
+      [
+        "alkam",
+        3
+      ],
+      [
+        "cheey",
+        3
+      ],
+      [
+        "lchedy",
+        3
+      ]
+    ],
+    "multiword_phrase_repetition_15k": {
+      "Voynich Full (15k)": {
+        "repeated_3gram_types_ge2": 44,
+        "repeated_4gram_types_ge2": 0,
+        "top_nontrivial_3grams": [
+          [
+            "s aiin daiin",
+            3
+          ],
+          [
+            "chol chol kor",
+            2
+          ],
+          [
+            "dar shey cthar",
+            2
+          ],
+          [
+            "chol daiin cthy",
+            2
+          ],
+          [
+            "daiin cthy schey",
+            2
+          ],
+          [
+            "chol chy chaiin",
+            2
+          ],
+          [
+            "cthor chol chor",
+            2
+          ],
+          [
+            "chaiin chcthy ctho",
+            2
+          ],
+          [
+            "daiin qotchy qotor",
+            2
+          ],
+          [
+            "qotor chol daiin",
+            2
+          ]
+        ],
+        "top_nontrivial_4grams": []
+      },
+      "Voynich Currier B (15k)": {
+        "repeated_3gram_types_ge2": 77,
+        "repeated_4gram_types_ge2": 1,
+        "top_nontrivial_3grams": [
+          [
+            "ol s aiin",
+            5
+          ],
+          [
+            "ol shedy qokedy",
+            5
+          ],
+          [
+            "or or aiin",
+            4
+          ],
+          [
+            "s aiin chey",
+            4
+          ],
+          [
+            "ol chedy qol",
+            3
+          ],
+          [
+            "shedy qokedy qokeedy",
+            3
+          ],
+          [
+            "sheedy qokedy chedy",
+            3
+          ],
+          [
+            "or aiin ol",
+            3
+          ],
+          [
+            "chey qol chedy",
+            3
+          ],
+          [
+            "okedy okedy qokedy",
+            2
+          ]
+        ],
+        "top_nontrivial_4grams": [
+          [
+            "ol shedy qokedy qokeedy",
+            2
+          ]
+        ]
+      },
+      "Classical Latin (15k)": {
+        "repeated_3gram_types_ge2": 105,
+        "repeated_4gram_types_ge2": 56,
+        "top_nontrivial_3grams": [
+          [
+            "vix ea fatus",
+            5
+          ],
+          [
+            "nec non et",
+            4
+          ],
+          [
+            "et pater anchises",
+            4
+          ],
+          [
+            "ea fatus erat",
+            3
+          ],
+          [
+            "publi vergili maronis",
+            3
+          ],
+          [
+            "vergili maronis aeneidos",
+            3
+          ],
+          [
+            "maronis aeneidos liber",
+            3
+          ],
+          [
+            "si qua est",
+            3
+          ],
+          [
+            "per tela per",
+            3
+          ],
+          [
+            "comae et vox",
+            3
+          ]
+        ],
+        "top_nontrivial_4grams": [
+          [
+            "vix ea fatus erat",
+            3
+          ],
+          [
+            "publi vergili maronis aeneidos",
+            3
+          ],
+          [
+            "vergili maronis aeneidos liber",
+            3
+          ],
+          [
+            "comae et vox faucibus",
+            3
+          ],
+          [
+            "et vox faucibus haesit",
+            3
+          ],
+          [
+            "est locus hesperiam grai",
+            2
+          ],
+          [
+            "locus hesperiam grai cognomine",
+            2
+          ],
+          [
+            "hesperiam grai cognomine dicunt",
+            2
+          ]
+        ]
+      },
+      "Early Italian (15k)": {
+        "repeated_3gram_types_ge2": 309,
+        "repeated_4gram_types_ge2": 49,
+        "top_nontrivial_3grams": [
+          [
+            "ed elli a",
+            15
+          ],
+          [
+            "elli a me",
+            14
+          ],
+          [
+            "io a lui",
+            8
+          ],
+          [
+            "per l aere",
+            7
+          ],
+          [
+            "e io a",
+            7
+          ],
+          [
+            "per ch io",
+            6
+          ],
+          [
+            "e più non",
+            6
+          ],
+          [
+            "ch i non",
+            6
+          ],
+          [
+            "con li occhi",
+            5
+          ],
+          [
+            "e quelli a",
+            5
+          ]
+        ],
+        "top_nontrivial_4grams": [
+          [
+            "ed elli a me",
+            14
+          ],
+          [
+            "e io a lui",
+            7
+          ],
+          [
+            "e quelli a me",
+            5
+          ],
+          [
+            "di qua di là",
+            3
+          ],
+          [
+            "e poi ch a",
+            2
+          ],
+          [
+            "per ch io dissi",
+            2
+          ],
+          [
+            "ch io dissi maestro",
+            2
+          ],
+          [
+            "a l altra riva",
+            2
+          ]
+        ]
+      },
+      "Middle English (15k)": {
+        "repeated_3gram_types_ge2": 493,
+        "repeated_4gram_types_ge2": 118,
+        "top_nontrivial_3grams": [
+          [
+            "and for to",
+            8
+          ],
+          [
+            "and with that",
+            8
+          ],
+          [
+            "and to the",
+            7
+          ],
+          [
+            "for to see",
+            7
+          ],
+          [
+            "with that word",
+            6
+          ],
+          [
+            "and in his",
+            6
+          ],
+          [
+            "up and down",
+            6
+          ],
+          [
+            "here in this",
+            5
+          ],
+          [
+            "as he was",
+            5
+          ],
+          [
+            "there is no",
+            5
+          ]
+        ],
+        "top_nontrivial_4grams": [
+          [
+            "and with that word",
+            6
+          ],
+          [
+            "to have been a",
+            3
+          ],
+          [
+            "what needeth wordes mo",
+            3
+          ],
+          [
+            "and if so be",
+            3
+          ],
+          [
+            "shortly in a clause",
+            2
+          ],
+          [
+            "and eke the cause",
+            2
+          ],
+          [
+            "all the remnant of",
+            2
+          ],
+          [
+            "that each of you",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "currier_AB_functional_alignment": {
+    "top15_currier_A_to_B_functional_twins": [
+      {
+        "Currier_A_word": "daiin",
+        "A_freq_pct": 4.4,
+        "Currier_B_twin": "chedy",
+        "B_freq_pct": 2.13,
+        "role_cosine_sim": 0.869,
+        "runner_up_B": "shedy",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "chol",
+        "A_freq_pct": 2.45,
+        "Currier_B_twin": "qokedy",
+        "B_freq_pct": 1.18,
+        "role_cosine_sim": 0.796,
+        "runner_up_B": "ol",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "s",
+        "A_freq_pct": 1.8,
+        "Currier_B_twin": "or",
+        "B_freq_pct": 1.13,
+        "role_cosine_sim": 0.756,
+        "runner_up_B": "ol",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "chor",
+        "A_freq_pct": 1.58,
+        "Currier_B_twin": "shedy",
+        "B_freq_pct": 1.82,
+        "role_cosine_sim": 0.617,
+        "runner_up_B": "qokedy",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "dy",
+        "A_freq_pct": 1.1,
+        "Currier_B_twin": "dal",
+        "B_freq_pct": 0.55,
+        "role_cosine_sim": 0.725,
+        "runner_up_B": "al",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "shol",
+        "A_freq_pct": 1.04,
+        "Currier_B_twin": "qokedy",
+        "B_freq_pct": 1.18,
+        "role_cosine_sim": 0.702,
+        "runner_up_B": "qokeedy",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "chy",
+        "A_freq_pct": 1.0,
+        "Currier_B_twin": "l",
+        "B_freq_pct": 0.59,
+        "role_cosine_sim": 0.69,
+        "runner_up_B": "qokain",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "ol",
+        "A_freq_pct": 0.94,
+        "Currier_B_twin": "daiin",
+        "B_freq_pct": 1.32,
+        "role_cosine_sim": 0.442,
+        "runner_up_B": "okaiin",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "or",
+        "A_freq_pct": 0.93,
+        "Currier_B_twin": "daiin",
+        "B_freq_pct": 1.32,
+        "role_cosine_sim": 0.594,
+        "runner_up_B": "or",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "sho",
+        "A_freq_pct": 0.92,
+        "Currier_B_twin": "daiin",
+        "B_freq_pct": 1.32,
+        "role_cosine_sim": 0.723,
+        "runner_up_B": "y",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "dain",
+        "A_freq_pct": 0.87,
+        "Currier_B_twin": "dal",
+        "B_freq_pct": 0.55,
+        "role_cosine_sim": 0.461,
+        "runner_up_B": "qol",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "dar",
+        "A_freq_pct": 0.87,
+        "Currier_B_twin": "dal",
+        "B_freq_pct": 0.55,
+        "role_cosine_sim": 0.835,
+        "runner_up_B": "al",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "cthy",
+        "A_freq_pct": 0.84,
+        "Currier_B_twin": "qol",
+        "B_freq_pct": 0.59,
+        "role_cosine_sim": 0.567,
+        "runner_up_B": "qokain",
+        "same_word_string": false
+      },
+      {
+        "Currier_A_word": "y",
+        "A_freq_pct": 0.79,
+        "Currier_B_twin": "y",
+        "B_freq_pct": 0.71,
+        "role_cosine_sim": 0.844,
+        "runner_up_B": "daiin",
+        "same_word_string": true
+      },
+      {
+        "Currier_A_word": "chey",
+        "A_freq_pct": 0.79,
+        "Currier_B_twin": "cheey",
+        "B_freq_pct": 0.58,
+        "role_cosine_sim": 0.741,
+        "runner_up_B": "chey",
+        "same_word_string": false
+      }
+    ]
+  }
+}

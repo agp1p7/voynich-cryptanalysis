@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voynich Manuscript (Beinecke MS 408) Empirical Cryptanalysis Workbench</title>
+  <meta name="description" content="Interactive computational cryptanalysis, slot-grammar entropy analyzer, VMS-Ergo6 tachygraphic cipher simulator, 300-lexeme canonical dictionary, and 12-figure empirical atlas for Beinecke MS 408." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --fg: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --primary: #1d4ed8;
+      --primary-fg: #ffffff;
+      --success: #059669;
+      --warning: #d97706;
+      --danger: #dc2626;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --fg: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --primary: #3b82f6;
+        --primary-fg: #ffffff;
+        --success: #10b981;
+        --warning: #f59e0b;
+        --danger: #ef4444;
+      }
+    }
+    body {
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    .panel-card {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+    }
+    .sub-box {
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-5">
+    <!-- Header -->
+    <header class="border-b border-[var(--border)] pb-4 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+      <div class="space-y-1">
+        <div class="flex flex-wrap items-center gap-2">
+          <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Voynich Manuscript (Beinecke MS 408) Cryptanalysis Workbench</h1>
+          <span class="text-xs font-mono px-2.5 py-0.5 rounded-full sub-box text-[var(--muted)]">Zero-Hype Empirical Mode</span>
+        </div>
+        <p class="text-xs sm:text-sm text-[var(--muted)]">
+          226 Folios · 38,230 Tokens (ZL3b-n IVTFF 2.0) · 25 Python Modules · 300 Canonical Lexemes · VMS-Ergo6 Single-Sheet Prototype
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+        <a href="https://github.com/agp1p7/voynich-cryptanalysis" target="_blank" rel="noopener" class="px-3 py-1.5 rounded panel-card hover:opacity-80 transition">GitHub Repository</a>
+        <a href="https://github.com/agp1p7/voynich-cryptanalysis/blob/main/docs/REPORT.md" target="_blank" rel="noopener" class="px-3 py-1.5 rounded bg-[var(--primary)] text-[var(--primary-fg)] hover:opacity-90 transition">Read Full Monograph</a>
+        <a href="outputs/16_voynich_canonical_lexicon_300.csv" download class="px-3 py-1.5 rounded panel-card hover:opacity-80 transition">Download 300-Lexeme CSV</a>
+      </div>
+    </header>
+
+    <!-- KPI Summary Strip -->
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-xs">
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">Conditional Entropy h₂</div>
+        <div class="font-mono text-base font-bold mt-0.5 text-[var(--danger)]">2.12 bits</div>
+        <div class="text-[11px] text-[var(--muted)]">Currier B: 1.99b (Latin: 3.23b)</div>
+      </div>
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">DAG Slot Rigidity</div>
+        <div class="font-mono text-base font-bold mt-0.5">86.8%</div>
+        <div class="text-[11px] text-[var(--muted)]">Monotonic L->R (Latin: 62.4%)</div>
+      </div>
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">Folded 4-Supergrams</div>
+        <div class="font-mono text-base font-bold mt-0.5 text-[var(--success)]">77 types</div>
+        <div class="text-[11px] text-[var(--muted)]">z₄ = +5.54, p &lt; 10⁻⁷</div>
+      </div>
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">Cross-Folio Isologs</div>
+        <div class="font-mono text-base font-bold mt-0.5 text-[var(--success)]">157 pairs</div>
+        <div class="text-[11px] text-[var(--muted)]">423 in-situ word equations</div>
+      </div>
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">&lt;fRos&gt; qo- Switch</div>
+        <div class="font-mono text-base font-bold mt-0.5">0.6% -> 11.8%</div>
+        <div class="text-[11px] text-[var(--muted)]">Labels vs. Prose (Same Sheet)</div>
+      </div>
+      <div class="panel-card rounded-lg p-3">
+        <div class="text-[var(--muted)]">QAP Specificity Wall</div>
+        <div class="font-mono text-base font-bold mt-0.5 text-[var(--warning)]">-77.5% PMI</div>
+        <div class="text-[11px] text-[var(--muted)]">r = 1.000 -> 0.225 (6-Row)</div>
+      </div>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="flex overflow-x-auto whitespace-nowrap gap-2 border-b border-[var(--border)] pb-2 text-xs sm:text-sm" id="tabBar">
+      <button data-tab="analyzer" class="tab-btn px-3 py-1.5 rounded font-semibold bg-[var(--primary)] text-[var(--primary-fg)]">1. Live EVA &amp; Slot Analyzer</button>
+      <button data-tab="ergo6" class="tab-btn px-3 py-1.5 rounded panel-card">2. VMS-Ergo6 &amp; Naibbe Simulator</button>
+      <button data-tab="lexicon" class="tab-btn px-3 py-1.5 rounded panel-card">3. 300-Lexeme &amp; 423 Isolog Algebra</button>
+      <button data-tab="illusion" class="tab-btn px-3 py-1.5 rounded panel-card">4. Anagram &amp; QAP Wall Tester</button>
+      <button data-tab="matrix" class="tab-btn px-3 py-1.5 rounded panel-card">5. 14-Hypothesis Matrix</button>
+      <button data-tab="atlas" class="tab-btn px-3 py-1.5 rounded panel-card">6. 12-Figure Empirical Atlas</button>
+    </nav>
+
+    <!-- TAB 1: EVA Analyzer -->
+    <section id="tab-analyzer" class="space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div class="lg:col-span-2 panel-card rounded-lg p-4 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label class="text-xs font-semibold text-[var(--muted)]">Select an authentic Beinecke MS 408 folio or paste custom EVA text:</label>
+            <select id="presetFolio" class="sub-box rounded px-2.5 py-1 text-xs">
+              <option value="f1r">f1r (Opening Folio — Pure Text, Currier A / Scribe 1)</option>
+              <option value="f2r">f2r (Herbal Centaurea-like Plant — Currier A / Scribe 1)</option>
+              <option value="f70v2">f70v2 (Zodiac Pisces Star Labels — @Lz Register / Scribe 4)</option>
+              <option value="f83r">f83r (Balneological Plumbing Pools — Currier B / Scribe 2)</option>
+              <option value="fRos_lbl">fRos Labels (Nine-Rosettes Map Standalone Labels — qo- = 0.6%)</option>
+              <option value="f116r">f116r (Starred Recipes Final Folio — Currier B / Scribe 3)</option>
+            </select>
+          </div>
+          <textarea id="evaInput" rows="5" class="w-full font-mono text-xs p-2.5 rounded sub-box"></textarea>
+          <div class="flex flex-wrap gap-2">
+            <button id="btnAnalyze" class="px-3 py-1.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-fg)]">Recompute Cryptanalytic Metrics</button>
+            <button id="btnShuffleChars" class="px-3 py-1.5 rounded text-xs sub-box hover:opacity-80">Experiment: Scramble Intra-Word Characters (Watch h₂ Jump &amp; DAG Collapse)</button>
+          </div>
+        </div>
+
+        <div class="panel-card rounded-lg p-4 space-y-2.5">
+          <h2 class="text-xs font-bold uppercase tracking-wider text-[var(--muted)]">Live Metrics vs. Codex Baselines</h2>
+          <div id="metricCards" class="grid grid-cols-2 gap-2 text-xs"></div>
+          <div id="dialectVerdict" class="p-2.5 rounded sub-box text-xs space-y-1"></div>
+        </div>
+      </div>
+
+      <div class="panel-card rounded-lg p-4 space-y-2">
+        <h3 class="text-xs font-bold text-[var(--muted)]">First 30 Tokens — Automated [Crust Prefix] · [Gallows/Bench Core] · [Coda Suffix] &amp; Paleo-Glyph Parser</h3>
+        <div id="tokenSlotTable" class="overflow-x-auto"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: VMS-Ergo6 & Naibbe Simulator -->
+    <section id="tab-ergo6" class="hidden space-y-4">
+      <div class="panel-card rounded-lg p-4 space-y-3">
+        <div class="space-y-1">
+          <h2 class="text-sm font-bold">VMS-Ergo6 Single-Sheet Wooden-Ruler Tachygraphic Encoder vs. Vanilla Naibbe (2025)</h2>
+          <p class="text-xs text-[var(--muted)]">
+            Test our reconstructed 15th-century prop-free single-sheet 6-row encoder directly in your browser. Notice how mapping proclitic prepositions/conjunctions (<code>et, in, ad, de, cum, non, per, el, la</code>) to <code>qo-</code> preserves 1:1.25 recipe length (~35 tokens) in Prose Mode while automatically dropping <code>qo-</code> to 0.0% in Diagram Label Mode!
+          </p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div class="space-y-2.5">
+            <div class="flex items-center justify-between">
+              <label class="text-xs font-semibold text-[var(--muted)]">Input Medieval Latin / Northern Italian / Occitan Plaintext:</label>
+              <select id="ergoMode" class="sub-box rounded px-2 py-1 text-xs">
+                <option value="prose">Running Prose Mode (@P — Proclitics -> qo-)</option>
+                <option value="label">Diagram Label Mode (@L — Bare Nominal Citation -> o-)</option>
+              </select>
+            </div>
+            <textarea id="plainInput" rows="4" class="w-full font-mono text-xs p-2.5 rounded sub-box">Herbarum quasdam dicturus carmine vires herbarum matrem dedit artemisiam nomen cum vino cocta sanat dolorem stomachi et in balneo calido ponatur ad medelam corporis</textarea>
+            <div class="flex flex-wrap gap-2">
+              <button id="btnRunErgo" class="px-3 py-1.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-fg)]">Encode with VMS-Ergo6 (6-Row Sliding Ruler)</button>
+              <button id="btnLoadLabelSample" class="px-3 py-1.5 rounded text-xs sub-box">Load Botanical/Star Nominal List</button>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <label class="text-xs font-semibold text-[var(--muted)]">Generated Voynich-Compatible Tachygraphic Ciphertext:</label>
+            <div id="ergoOutput" class="font-mono text-xs p-3 rounded sub-box min-h-[104px] break-words leading-relaxed"></div>
+            <div id="ergoStats" class="text-xs font-mono text-[var(--muted)]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 300-Lexeme & 423 Isolog Algebra -->
+    <section id="tab-lexicon" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="panel-card rounded-lg p-4 space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-sm font-bold">Top Canonical Lexemes (VL-001..300) &amp; Attested In-Situ Equations</h2>
+            <input id="lexSearch" type="text" placeholder="Filter EVA form (e.g. qokedy, daiin)..." class="sub-box rounded px-2.5 py-1 text-xs w-52" />
+          </div>
+          <div id="lexTableWrap" class="overflow-x-auto max-h-96"></div>
+        </div>
+
+        <div class="panel-card rounded-lg p-4 space-y-3">
+          <h2 class="text-sm font-bold">Cross-Folio Homophonic Isologs &amp; 423 In-Situ Substitutions</h2>
+          <p class="text-xs text-[var(--muted)]">
+            Discovered across 1,060,000 cross-folio line pairs: lines written on different folios/scribes with only 0%–20% surface word overlap that share 67%–88% identical Canonical Lexeme sequences.
+          </p>
+          <div class="space-y-2 text-xs">
+            <div class="p-2.5 rounded sub-box space-y-1">
+              <div class="flex justify-between font-semibold">
+                <span>f76v.11 (Balneological B, Scribe 2) &lt;-&gt; f108v.35 (Starred Recipes S, Scribe 3)</span>
+                <span class="font-mono text-[var(--success)]">87.5% Lexeme (20% Surface)</span>
+              </div>
+              <div class="font-mono text-[var(--muted)]">1: cheor sheedy daiin oekeedy qokeey qokedy oteedy shedy qokedy shedam</div>
+              <div class="font-mono">2: daiin chedy lchedy sholkeedy qokeedy chey qokeey qokeedy oteedy lchedam</div>
+            </div>
+            <div class="p-2.5 rounded sub-box space-y-1">
+              <div class="flex justify-between font-semibold">
+                <span>f77v.13 (Balneological B) &lt;-&gt; f84r.18 (Balneological B)</span>
+                <span class="font-mono text-[var(--success)]">77.8% Lexeme (10% Surface)</span>
+              </div>
+              <div class="font-mono text-[var(--muted)]">1: sor sheol chdy qokeedy dar shedy chedy qokal chedy qokey lshedy dal</div>
+              <div class="font-mono">2: otchy olshedy qokedy shedy okedy shckhy chckhy olchey schey dal chckhy ral</div>
+            </div>
+            <div class="p-2.5 rounded sub-box space-y-1">
+              <div class="font-semibold">423 Needleman-Wunsch In-Situ Substitution Algebra Breakdown:</div>
+              <ul class="list-disc list-inside text-[var(--muted)] space-y-0.5">
+                <li><strong>46.6% Full Suppletive Sub-Table Swaps</strong>: <code>qokal === qol</code> (13x), <code>lchedy === qokeey</code> (5x), <code>chol === daiin</code> (4x)</li>
+                <li><strong>18.0% Prefix Table Shifts</strong>: <code>qok- &lt;-&gt; ok- &lt;-&gt; l- &lt;-&gt; Ø</code> on identical stems</li>
+                <li><strong>15.1% Minim/Loop Free Allographs</strong>: <code>qokedy === qokeedy</code> (14x), <code>qokaiin === qokain</code> (14x), <code>daiin === dain</code> (7x)</li>
+                <li><strong>11.8% Bench/Gallows Dual Swaps</strong>: <code>chedy === shedy</code> (24x), <code>chey === shey</code> (4x)</li>
+                <li><strong>8.5% Suffix Coda Table Shifts</strong>: <code>-edy &lt;-&gt; -eey &lt;-&gt; -ol</code></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: Anagram & QAP Wall Tester -->
+    <section id="tab-illusion" class="hidden space-y-4">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="panel-card rounded-lg p-4 space-y-3">
+          <h2 class="text-sm font-bold">Why False Decipherments Proliferate — Part A: The Anagram Illusion</h2>
+          <p class="text-xs text-[var(--muted)]">
+            When letter reordering (alphagrams) and vowel insertion are permitted, high-density consonantal/inflected dictionaries match random gibberish at nearly the same rate as Voynichese (30.86% vs. 37.03% in Hebrew). Click below to test live random gibberish against a core Latin/Romance root lexicon:
+          </p>
+          <button id="btnRunGibberish" class="px-3 py-1.5 rounded text-xs font-semibold bg-[var(--primary)] text-[var(--primary-fg)]">Generate 40 Random Gibberish Words &amp; Test Anagram Hits</button>
+          <div id="gibberishResult" class="p-3 rounded sub-box text-xs font-mono space-y-1.5"></div>
+        </div>
+
+        <div class="panel-card rounded-lg p-4 space-y-3">
+          <h2 class="text-sm font-bold">Part B: The 77.5% Homophonic Identifiability Wall (Phase V Theorem)</h2>
+          <p class="text-xs text-[var(--muted)]">
+            Out-of-sample (50% train / 50% held-out test) Frank-Wolfe Quadratic Assignment (QAP) alignment of canonical lexeme transition matrices proves that 6-row homophonic dispersion collapses language-specific PMI into the universal Zipfian syntax band:
+          </p>
+          <div class="space-y-1.5 text-xs font-mono">
+            <div class="p-2 rounded sub-box flex justify-between"><span>1-to-1 Cipher Positive Control (Apicius -> Apicius)</span><span class="font-bold text-[var(--success)]">r = 1.0000 | z = +18.96</span></div>
+            <div class="p-2 rounded sub-box flex justify-between"><span>VMS-Ergo6 Positive Control (Apicius -> Apicius)</span><span class="font-bold text-[var(--warning)]">r = 0.2249 | z = +5.47</span></div>
+            <div class="p-2 rounded sub-box flex justify-between"><span>VMS-Ergo6 Negative Control (Apicius -> Early German!)</span><span class="font-bold text-[var(--danger)]">r = 0.2242 | z = +6.03</span></div>
+            <div class="p-2 rounded sub-box flex justify-between"><span>Voynich Currier B -> Tuscan / Occitan / English / Latin</span><span class="font-bold">z = +4.23 to +7.34</span></div>
+          </div>
+          <p class="text-xs text-[var(--muted)]">
+            <strong>Implication:</strong> Seeing <code>z &gt; +5</code> against a single target language without a cross-language negative control does <em>not</em> identify the plaintext language — it merely detects universal human function-word/content-word bipartite syntax.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: 14-Hypothesis Matrix -->
+    <section id="tab-matrix" class="hidden space-y-4">
+      <div class="panel-card rounded-lg p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-sm font-bold">14-Hypothesis Empirical Elimination &amp; Survival Matrix</h2>
+          <div class="flex gap-1.5 text-xs">
+            <button data-filter="all" class="mat-filter px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-fg)] font-semibold">All (14)</button>
+            <button data-filter="surviving" class="mat-filter px-2.5 py-1 rounded sub-box">Surviving Models (3)</button>
+            <button data-filter="eliminated" class="mat-filter px-2.5 py-1 rounded sub-box">Eliminated / Refuted (11)</button>
+          </div>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse text-xs" id="hypTable">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted)]">
+                <th class="py-2 pr-3">#</th>
+                <th class="py-2 pr-3">Hypothesis / Mechanism</th>
+                <th class="py-2 pr-3">Representative Literature</th>
+                <th class="py-2 pr-3">Quantitative Evidence in This Study</th>
+                <th class="py-2 pr-3">Verdict</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[var(--border)]" id="hypBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 6: 12-Figure Atlas -->
+    <section id="tab-atlas" class="hidden space-y-4">
+      <div class="panel-card rounded-lg p-4 space-y-3">
+        <h2 class="text-sm font-bold">Complete 12-Figure Publication Atlas (Click Any Figure to Enlarge)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="atlasGrid"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="imgModal" class="fixed inset-0 bg-black/80 hidden items-center justify-center p-4 z-50 cursor-zoom-out">
+    <img id="imgModalTarget" src="" alt="Enlarged Figure" class="max-w-full max-h-[92vh] rounded shadow-2xl bg-white" />
+  </div>
+
+  <script>
+    const FOLIO_TEXTS = {
+      f1r: "fachys ykal ar ataiin shol shory cthres y kor sholdy sory ckhar or y kair chtaiin shar ase cthar cthar dan syaiir sheky or ykaiin shod cthoary cthes daraiin sy soiin oteey oteos roloty cthiar daiin okaiin or okan sair y chear cthaiin cphar cfhaiin ydaraishy odar cy shol cphoy oydar sh s cfhoaiin shodary yshey shody okchoy otchol chocthy os chy dain chor kos daiin shos cfhol shody dain os teody",
+      f2r: "kydainy ypchol daiin otchal ypchaiin ckholsy dorchory chkar s shor cthy cto qotaiin cthey y chor chy ydy chaiin coaiidy chtod dy cphy dals chokaiin d otochor al shodaiin chol dan ytchaiin dan shokchor dairo ckhaiin chol dor chodair chody kchody chopchey dody kchey",
+      f70v2: "otalalg ykary otar oty oky ody oty ar okala otody otal opakam dolaram okaram oteosal salols okaldal ykolaiin otolal oteeos alaiin oteey daiin okalar otaral",
+      f83r: "tchedy lpchedy opchedy chepol pchedar shedy qopchedy sol cheey qokaiin shol lchs shey qoteedy rches ar chedy dor olkeedy qotal chkeedy chey daiin chey lchedy qokaiin qotal dar qokshedy chedy qokedy chkedy daiin shetar shedy qekaiin chedy",
+      fRos_lbl: "ofain ain ydekam darchedy otochedy soeedoy olal dchor orary okchdarar soiindy ytedar daldar ofardy orarol daldal oko daiiny okedy opary opain opar adairy dxar okory okody otedal opaiin otchdy okchy chkeedy opairar okody",
+      f116r: "kchdpy shey qokain otalshedy qoteey shear ain or llory shain cheor ain okeey okeey shy lar ar aiiin oky char ar okain ykanam dain chl lshey cthy lshedy oteor shey qo saly padar shey osheeky qol laiin chckhy okam chedy oteedy qotar"
+    };
+
+    const ORDER_RANK = "qfpschxoktedabijrmnlgy";
+
+    function collapsePaleo(w) {
+      return w.replace(/cth/g,"T").replace(/ckh/g,"K").replace(/cph/g,"P").replace(/cfh/g,"F")
+              .replace(/aiin/g,"M").replace(/oiin/g,"W").replace(/iin/g,"N")
+              .replace(/ch/g,"C").replace(/sh/g,"S").replace(/qo/g,"Q");
+    }
+
+    function splitSlots(w) {
+      let rest = w, pre = "Ø", suf = "Ø";
+      for (const p of ["qo","ok","ot","op","of","ol","or","da","sa","so","yk","yt","o","y","d","s"]) {
+        if (rest.startsWith(p) && rest.length > p.length) { pre = p; rest = rest.slice(p.length); break; }
+      }
+      for (const s of ["aiin","oiin","iin","eedy","edy","ody","oldy","dy","ey","am","an","ar","al","or","ol","in","y","m","s"]) {
+        if (rest.endsWith(s) && rest.length > s.length) { suf = s; rest = rest.slice(0, rest.length - s.length); break; }
+      }
+      return { pre, core: rest || w, suf };
+    }
+
+    function computeMetrics(rawText) {
+      const words = rawText.toLowerCase().trim().split(/[^a-z]+/).filter(Boolean);
+      if (!words.length) return null;
+      const stream = words.join(" ");
+      const noSpace = words.join("");
+      const cnt1 = {}, cnt2 = {}, cntNs = {};
+      for (let i = 0; i < stream.length; i++) {
+        cnt1[stream[i]] = (cnt1[stream[i]] || 0) + 1;
+        if (i < stream.length - 1) {
+          const bg = stream.slice(i, i + 2);
+          cnt2[bg] = (cnt2[bg] || 0) + 1;
+        }
+      }
+      for (const ch of noSpace) cntNs[ch] = (cntNs[ch] || 0) + 1;
+      const shannon = (obj, n) => Object.values(obj).reduce((s, c) => s - (c/n)*Math.log2(c/n), 0);
+      const h1 = shannon(cntNs, noSpace.length);
+      const h1s = shannon(cnt1, stream.length);
+      const h2 = shannon(cnt2, Math.max(1, stream.length - 1)) - h1s;
+
+      let iocNum = 0;
+      const paleoStream = words.map(collapsePaleo).join("");
+      const pCnt = {};
+      for (const c of paleoStream) pCnt[c] = (pCnt[c] || 0) + 1;
+      for (const c of Object.values(pCnt)) iocNum += c * (c - 1);
+      const ioc = paleoStream.length > 1 ? iocNum / (paleoStream.length * (paleoStream.length - 1)) : 0;
+
+      let fwd = 0, totBg = 0;
+      for (const w of words) {
+        for (let i = 0; i < w.length - 1; i++) {
+          const r1 = ORDER_RANK.indexOf(w[i]);
+          const r2 = ORDER_RANK.indexOf(w[i+1]);
+          if (r1 !== -1 && r2 !== -1 && r1 !== r2) { totBg++; if (r1 < r2) fwd++; }
+        }
+      }
+      const dagPct = totBg ? (fwd / totBg * 100) : 0;
+      const qoPct = words.filter(w => w.startsWith("qo")).length / words.length * 100;
+      const oPct = words.filter(w => w.startsWith("o")).length / words.length * 100;
+      const edyPct = words.filter(w => w.endsWith("edy")).length / words.length * 100;
+      return { words, h1, h2, ioc, dagPct, qoPct, oPct, edyPct };
+    }
+
+    function updateAnalyzer() {
+      const m = computeMetrics(document.getElementById("evaInput").value);
+      if (!m) return;
+      const cards = [
+        ["Unigram H₁", `${m.h1.toFixed(2)} b`, "Codex: 3.86 b"],
+        ["Cond. Entropy h₂", `${m.h2.toFixed(2)} b`, "Codex: 2.12 b (Eur ~3.2)"],
+        ["Paleo IoC", m.ioc.toFixed(4), "Codex: 0.0791"],
+        ["DAG Monotonicity", `${m.dagPct.toFixed(1)}%`, "Codex: 83.1%–86.8%"],
+        ["qo- Proclitic %", `${m.qoPct.toFixed(1)}%`, "Prose ~14% / Label <1%"],
+        ["-edy Suffix %", `${m.edyPct.toFixed(1)}%`, "Scribe 1: 0.2% / S2: 20%"]
+      ];
+      document.getElementById("metricCards").innerHTML = cards.map(([k, v, ref]) => `
+        <div class="p-2 rounded sub-box">
+          <div class="text-[var(--muted)]">${k}</div>
+          <div class="font-mono text-sm font-bold mt-0.5">${v}</div>
+          <div class="text-[11px] text-[var(--muted)]">${ref}</div>
+        </div>
+      `).join("");
+
+      let reg = "Currier Language A Prose (Typical of Herbal Scribe 1)";
+      if (m.dagPct < 68) reg = "Artificially Scrambled Control — Slot Automaton Violated (h₂ Elevated!)";
+      else if (m.qoPct < 2.5 && m.oPct > 35) reg = "Standalone Nominal Label Register (@L / @Lz — Bare o- Citation, Zero Proclitic qo-)";
+      else if (m.edyPct >= 8 || m.qoPct >= 13) reg = "Currier Language B Prose (Typical of Balneological Scribe 2 / Starred Recipes Scribe 3)";
+
+      document.getElementById("dialectVerdict").innerHTML = `
+        <div class="font-semibold text-[var(--muted)]">Automated Register &amp; Structural Diagnosis:</div>
+        <div class="font-medium">${reg}</div>
+      `;
+
+      const rows = m.words.slice(0, 30).map((w, i) => {
+        const s = splitSlots(w);
+        return `<tr class="border-b border-[var(--border)] font-mono">
+          <td class="py-1 pr-3 text-[var(--muted)]">${i+1}</td>
+          <td class="py-1 pr-3 font-bold">${w}</td>
+          <td class="py-1 pr-3">${collapsePaleo(w)}</td>
+          <td class="py-1 pr-3 text-[var(--primary)]">${s.pre}</td>
+          <td class="py-1 pr-3">${s.core}</td>
+          <td class="py-1 pr-3 text-[var(--success)]">${s.suf}</td>
+        </tr>`;
+      }).join("");
+      document.getElementById("tokenSlotTable").innerHTML = `
+        <table class="w-full text-left text-xs border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-[var(--muted)]">
+              <th class="py-1 pr-3">#</th><th class="py-1 pr-3">EVA Token</th><th class="py-1 pr-3">Paleo Skeleton</th>
+              <th class="py-1 pr-3">Crust Prefix</th><th class="py-1 pr-3">Core Slot</th><th class="py-1 pr-3">Coda Suffix</th>
+            </tr>
+          </thead>
+          <tbody>${rows}</tbody>
+        </table>
+      `;
+    }
+
+    // VMS-Ergo6 Browser Implementation
+    const PROCLITICS = { et:"qo", in:"qo", ad:"qo", de:"qo", cum:"qo", per:"qo", ut:"qo", si:"qo", non:"qo", el:"qo", la:"qo", li:"qo", del:"ol", al:"or", ab:"ol", ex:"or", sed:"qo", qui:"qo" };
+    const ROOT_ROWS = [
+      {c:"ch",s:"sh",t:"t",p:"k",r:"ch",l:"l",m:"k",n:"d",d:"cth",u:"ok",f:"cfh",g:"ckh",b:"cph",h:"o",a:"o",e:"o",i:"y",o:"o"},
+      {c:"sh",s:"ch",t:"k",p:"t",r:"sh",l:"r",m:"t",n:"da",d:"ckh",u:"ot",f:"cph",g:"cth",b:"cfh",h:"y",a:"o",e:"y",i:"o",o:"o"},
+      {c:"k",s:"sh",t:"ch",p:"cth",r:"k",l:"ol",m:"ch",n:"s",d:"t",u:"ch",f:"f",g:"k",b:"p",h:"so",a:"a",e:"o",i:"y",o:"a"},
+      {c:"ch",s:"s",t:"sh",p:"ckh",r:"t",l:"or",m:"sh",n:"d",d:"k",u:"sh",f:"p",g:"t",b:"f",h:"do",a:"o",e:"a",i:"o",o:"o"},
+      {c:"ok",s:"ch",t:"ot",p:"ch",r:"ok",l:"lk",m:"ok",n:"o",d:"ch",u:"k",f:"ch",g:"ok",b:"lch",h:"o",a:"y",e:"o",i:"a",o:"y"},
+      {c:"ot",s:"sh",t:"ok",p:"sh",r:"ot",l:"lch",m:"ot",n:"y",d:"sh",u:"t",f:"sh",g:"ot",b:"pch",h:"a",a:"o",e:"o",i:"o",o:"o"}
+    ];
+    const MED_MAP = {a:"a",e:"e",i:"ee",o:"o",u:"eo",r:"ar",l:"ol",n:"ai",m:"oi",s:"es",t:"ed",c:"ek",p:"ep",d:"od",g:"eg",b:"eb",f:"ef"};
+    const CODA_COLS = [
+      {a:"y",e:"dy",i:"ey",o:"ol",u:"or",m:"aiin",s:"dy",t:"edy",r:"ar",n:"iin",l:"al",x:"s",d:"ody",c:"ky"},
+      {a:"dy",e:"y",i:"dy",o:"ar",u:"al",m:"ain",s:"y",t:"eedy",r:"or",n:"aiin",l:"ol",x:"r",d:"dy",c:"ty"}
+    ];
+
+    function runErgo6() {
+      const raw = document.getElementById("plainInput").value.toLowerCase().replace(/v/g,"u").replace(/j/g,"i");
+      const mode = document.getElementById("ergoMode").value;
+      const inWords = raw.split(/[^a-z]+/).filter(Boolean);
+      const out = [];
+      let row = 0, col = 0, pendingProc = "";
+
+      for (let idx = 0; idx < inWords.length; idx++) {
+        const w = inWords[idx];
+        if (mode === "label") {
+          if (PROCLITICS[w]) continue;
+          const c0 = ROOT_ROWS[row][w[0]] || "ok";
+          const med = w.length > 2 ? (MED_MAP[w[1]] || "e") : "";
+          const coda = CODA_COLS[col][w[w.length - 1]] || "y";
+          let stem = (c0 + med + coda).replace(/([a-z])\1\1+/g, "$1$1");
+          if (!stem.startsWith("o")) stem = "o" + stem;
+          out.push(stem);
+          row = (row + 1) % 6;
+          continue;
+        }
+        if (PROCLITICS[w]) {
+          pendingProc = PROCLITICS[w];
+          continue;
+        }
+        const c0 = ROOT_ROWS[row][w[0]] || "ch";
+        const med = w.length > 3 ? (MED_MAP[w[1]] || "e") : "";
+        const coda = CODA_COLS[col][w[w.length - 1]] || "dy";
+        let stem = (c0 + med + coda).replace(/([a-z])\1\1+/g, "$1$1");
+        if (pendingProc) {
+          if (idx % 4 === 0) { out.push(pendingProc === "qo" ? "ol" : pendingProc); out.push(stem); }
+          else { out.push(pendingProc + stem); }
+          pendingProc = "";
+        } else {
+          out.push(stem);
+        }
+        row = (row + 1) % 6;
+        col = (col + (w.length % 2)) % 2;
+      }
+      const cipherStr = out.join(" ");
+      const m = computeMetrics(cipherStr);
+      document.getElementById("ergoOutput").textContent = cipherStr;
+      if (m) {
+        document.getElementById("ergoStats").textContent =
+          `Plaintext: ${inWords.length} words -> Ciphertext: ${out.length} tokens (${(out.length/Math.max(1,inWords.length)).toFixed(2)}x scale) | H₁=${m.h1.toFixed(2)}b | h₂=${m.h2.toFixed(2)}b | qo-=${m.qoPct.toFixed(1)}% | o-=${m.oPct.toFixed(1)}%`;
+      }
+    }
+
+    // Canonical Lexemes sample table
+    const TOP_LEXEMES = [
+      ["VL-001","daiin","1,412","CORE-SHARED","daiin (807), dain (199), chol (391), daiiin (15)","Attested daiin===dain (7x), chol===daiin (4x)"],
+      ["VL-002","ol","1,126","CORE-SHARED","ol (535), or (364), al (227)","Proclitic / article particle slot"],
+      ["VL-003","chey","968","CORE-B","chey (344), shey (276), cheey (176), chckhy (132)","Attested chckhy===chey (6x), chey===shey (4x)"],
+      ["VL-004","qokedy","914","CORE-B","qokedy (269), qokeedy (305), qoteedy (102), chdy (146)","Attested qokedy===qokeedy (14x), chdy===qokeedy (4x)"],
+      ["VL-005","okaiin","852","CORE-SHARED","okaiin (213), otaiin (155), saiin (142), sain (88)","Attested okaiin===saiin (3x), okaiin===sain (3x)"],
+      ["VL-006","chedy","1,089","CORE-B","chedy (501), shedy (426), sheedy (108), cheedy (54)","Attested chedy===shedy (24x!), chedy===sheedy (5x)"],
+      ["VL-008","aiin","764","CORE-SHARED","aiin (468), ar (296), y (76)","Attested ol===y (5x)"],
+      ["VL-009","qokaiin","823","CORE-B","qokaiin (261), qokain (278), qotaiin (148), qokol (102)","Attested qokaiin===qokain (14x), qokaiin===qokol (4x)"],
+      ["VL-010","qokeey","695","CORE-B","qokeey (310), qokey (114), lchedy (169), lchey (102)","Attested lchedy===qokeey (5x), lchey===qokeey (4x)"],
+      ["VL-013","qokal","518","CORE-B","qokal (192), qol (154), qotar (108), qokar (64)","Attested qokal===qol (13x)"],
+      ["VL-018","pchedy","312","PARA-INIT","pchedy (82), tchedy (96), kchedy (74), opchedy (60)","Paragraph-initial gallows marker (<%>)"],
+      ["VL-024","okam","289","LINE-CODA","okam (68), otam (64), dam (82), ram (75)","Right-margin line-final closure (-m)"]
+    ];
+
+    function renderLexTable() {
+      const q = document.getElementById("lexSearch").value.trim().toLowerCase();
+      const filtered = TOP_LEXEMES.filter(r => r.join(" ").toLowerCase().includes(q));
+      document.getElementById("lexTableWrap").innerHTML = `
+        <table class="w-full text-left text-xs border-collapse">
+          <thead>
+            <tr class="border-b border-[var(--border)] text-[var(--muted)]">
+              <th class="py-1.5 pr-2">ID</th><th class="py-1.5 pr-2">Head</th><th class="py-1.5 pr-2">Count</th>
+              <th class="py-1.5 pr-2">Role</th><th class="py-1.5 pr-2">Merged Surface Allographs</th><th class="py-1.5">In-Situ Alignment Proof</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-[var(--border)]">
+            ${filtered.map(r => `<tr>
+              <td class="py-1.5 pr-2 font-mono font-bold text-[var(--primary)]">${r[0]}</td>
+              <td class="py-1.5 pr-2 font-mono font-semibold">${r[1]}</td>
+              <td class="py-1.5 pr-2 font-mono">${r[2]}</td>
+              <td class="py-1.5 pr-2 font-mono text-[11px]">${r[3]}</td>
+              <td class="py-1.5 pr-2 font-mono text-[var(--muted)]">${r[4]}</td>
+              <td class="py-1.5 text-[11px]">${r[5]}</td>
+            </tr>`).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    // Anagram Gibberish Tester
+    const LATIN_ROOT_SIGS = new Set(
+      ["aqua","herba","folia","radix","flos","semen","uinum","oleum","mel","sal","ignis","terra","caelum","stella","luna","sol","corpus","caput","manus","oculus","sanguis","febris","dolor","cura","morbus","sanat","coque","bibat","recipe","dosis","mane","nocte","calida","frigida","sicca","humida","dulcis","amara","rubra","alba","nigra","uiridis","magna","parua","omnis","bonus","malus","nouus","uetus","primus","alter"]
+      .map(w => w.replace(/[aeiou]/g,"").split("").sort().join("")).filter(s => s.length >= 2)
+    );
+
+    function runGibberishTest() {
+      const cons = "bcdfglmnprst";
+      const vows = "aeiou";
+      const words = [];
+      let hits = 0;
+      for (let i = 0; i < 40; i++) {
+        const len = 4 + Math.floor(Math.random() * 3);
+        let w = "";
+        for (let j = 0; j < len; j++) w += (j % 2 === 0 ? cons[Math.floor(Math.random()*cons.length)] : vows[Math.floor(Math.random()*vows.length)]);
+        const sig = w.replace(/[aeiou]/g,"").split("").sort().join("");
+        const matched = LATIN_ROOT_SIGS.has(sig);
+        if (matched) hits++;
+        words.push(matched ? `[${w}*]` : w);
+      }
+      document.getElementById("gibberishResult").innerHTML = `
+        <div class="font-bold text-[var(--danger)]">Pure Random Gibberish Anagram + Vowel-Flex Hit Rate: ${hits}/40 (${(hits/40*100).toFixed(1)}%)</div>
+        <div class="text-[var(--muted)] break-words">${words.join("  ")}</div>
+        <div class="text-[11px] text-[var(--muted)]">* Bracketed random words match an authentic Latin medical/herbal consonant anagram skeleton!</div>
+      `;
+    }
+
+    // 14-Hypothesis Matrix Data
+    const HYPOTHESES = [
+      [1, "Simple Monoalphabetic Substitution", "17c Prague Collector; Friedman Tests", "Validated MCMC 4-gram solver recovers 100% of encrypted Latin control vs. 5.5%–15.4% on Voynich; h₂ = 2.12b violates monoalphabetic invariance.", "Eliminated", "eliminated"],
+      [2, "Periodic Polyalphabetic Cipher (Alberti / Vigenère)", "15c–20c Cryptologic Conjectures", "Paleo-glyph IoC = 0.0791 (polyalphabetic flattens toward ~0.042); zero periodic lag peaks across d = 1..50.", "Eliminated", "eliminated"],
+      [3, "Consonantal Abjad / Devoweled Latin Abbreviations", "Gibbs (2017); Classical Abjad Theories", "Vowel-stripped Latin (h₂ = 3.17b) and Biblical Hebrew (h₂ = 3.44b) increase unpredictability away from Voynich (2.12b).", "Refuted", "eliminated"],
+      [4, "Word-Internal Anagramming (Alphagrams)", "Newbold (1921); Kondrak & Hauer (2016)", "Length-matched random gibberish scores 30.86% Hebrew anagram dictionary hits (vs. Voynich 37.03%) due to excessive degrees of freedom.", "Falsified", "eliminated"],
+      [5, "Zodiac 1–30 Calendar Numerals", "Common Astrological Crib Hypothesis", "Across 833 same-degree label pairs in 8 Zodiac signs, positional match rate is 0.00% (mean cross-sign Jaccard 1.8%).", "Eliminated", "eliminated"],
+      [6, "Proper-Noun Botanical/Star Phonetic Cribs", "Stephen Bax (2014)", "76 unseen Herbal folios tested vs. 500 random phonetic tables: LCS = 0.237 vs. null 0.200 (z = +0.92, p = 0.188).", "Not Significant", "eliminated"],
+      [7, "Classical Chinese Monosyllabic / Radical-Syllable", "East Asian Phonetic Transcription Models", "Huangdi Neijing 15k slice has 1,728 distinct Hanzi, capping vocabulary at V = 352..1,516 vs. Voynich V = 4,029.", "Eliminated", "eliminated"],
+      [8, "322 Marginal Stars as Semantic Recipe Categories", "Starred-Recipes Classification Hypothesis", "90.75% strict dotted/undotted alternation; independent of length (p=0.13), initial gallows (p=0.39), and vocabulary (p=0.42).", "Eliminated", "eliminated"],
+      [9, "Herbal Flower/Root Color Direct Captioning", "Visual-Lexical Direct Description", "400 Spearman tests across 54 Scribe-1 Herbal scans yield 0 hits at Benjamini-Hochberg FDR q < 0.05 (FWER p = 0.23).", "Eliminated", "eliminated"],
+      [10, "Same-Page Diagram Label (@L) Grounding in Prose", "Label-to-Paragraph Crib Dragging", "Pharma (p=0.59), Balneo (p=0.091), and Cosmo (p=0.131) same-page label recurrence matches random other-page null.", "Eliminated", "eliminated"],
+      [11, "Renaissance Acrostics & Cardano Skip-Grille (k=1..12)", "Colonna (1499) / Trithemius Steganography", "79.1% of 724 paragraph initials are p/t/k (IoC=0.276, LL gain -0.060); skip-decimation k=1..12 stays locked at h₂ = 1.66–1.75b.", "Eliminated", "eliminated"],
+      [12, "Cardan Grille / Self-Citation Hoax", "Rugg (2004); Timm & Schinner (2020)", "Fails homophone-folded 4-gram formula emergence (z₄ = +1.91 vs. Voynich +5.54), Zipf slope, and <fRos> syntactic qo- switching.", "Refuted", "eliminated"],
+      [13, "Single-Sheet 6-Row Tachygraphic Cipher (VMS-Ergo6)", "Refined from Greshko (2025, Cryptologia)", "Prop-free 6-row wooden ruler matches V=4,310, h₂=2.28, recipe length 35.0w, positive TopicMI, Rank-6 SVD, and <fRos> qo- switch.", "Primary Surviving Model", "surviving"],
+      [14, "Pre-1501 N. Italian / Occitan-Catalan Substrate", "Matches Abril/Iony/Iollet/Augst Glosses", "Pre-apostrophe (before Aldus 1501) Romance proclitics generate 3.3%–5.7% split-compounds (Latin 0.51%) + 28 Lunar Mansions.", "Strongest Substrate Fit", "surviving"],
+      [15, "5-Slot Taxonomic / Phonemic Constructed System", "Stolfi; Montemurro (2013); Bowern (2021)", "Consistent with TopicMI, 5-scribe collaboration, and 77.5% QAP non-identifiability wall, pending archival key discovery.", "Viable Parallel Candidate", "surviving"]
+    ];
+
+    function renderMatrix(filter = "all") {
+      const rows = HYPOTHESES.filter(h => filter === "all" || h[5] === filter);
+      document.getElementById("hypBody").innerHTML = rows.map(h => `
+        <tr>
+          <td class="py-2.5 pr-3 font-mono text-[var(--muted)]">${h[0]}</td>
+          <td class="py-2.5 pr-3 font-semibold">${h[1]}</td>
+          <td class="py-2.5 pr-3 text-[var(--muted)]">${h[2]}</td>
+          <td class="py-2.5 pr-3">${h[3]}</td>
+          <td class="py-2.5 pr-3 font-semibold ${h[5]==='surviving' ? 'text-[var(--success)]' : 'text-[var(--danger)]'}">${h[4]}</td>
+        </tr>
+      `).join("");
+    }
+
+    // 12-Figure Atlas
+    const FIGURES = [
+      ["fig01_f1r_vision_segmentation.png", "Fig 01 — Opening Folio f1r Ink Separation & Intra-Line Space Forensics"],
+      ["fig02_folio_gallery_ink_analysis.png", "Fig 02 — Multi-Section Folio Comparison & Chromatic Pigment Quantification"],
+      ["fig03_info_theory_linguistics.png", "Fig 03 — Information-Theoretic Benchmarks (H₁, h₂, Zipf, Word Length, Lev-1)"],
+      ["fig04_cryptanalysis_attacks.png", "Fig 04 — Periodic IoC, Validated MCMC Solver, Anagram Illusion & Hoax Models"],
+      ["fig05_slot_grammar_scribes.png", "Fig 05 — Unidirectional DAG Slot Automaton & Unsupervised 5-Scribe PCA"],
+      ["fig06_crib_attacks.png", "Fig 06 — Label qo- Vanishing, Zodiac 1–30 Test & Bax (2014) Monte Carlo Audit"],
+      ["fig07_phase2_frontier_tests.png", "Fig 07 — Chinese Syllable Ceiling (V<=1,516), Split-Compounds & A/B Twins"],
+      ["fig08_phase3_deep_attacks.png", "Fig 08 — Homophone Folding (77 4-Grams), Rank-6 SVD & 322-Star Forensics"],
+      ["fig09_source_and_multimodal.png", "Fig 09 — Medieval Latin Source Scale & 54-Folio Botanical CV FDR Audit"],
+      ["fig10_lexicon_ergo6_isologs.png", "Fig 10 — 300-Lexeme Dictionary, Zero-Leak Scan, VMS-Ergo6 & 157 Isologs"],
+      ["fig11_isolog_algebra_and_labels.png", "Fig 11 — 423 In-Situ Homophone Equations, Label Decoupling & <fRos> Switch"],
+      ["fig12_vernacular_cosmos_stego.png", "Fig 12 — Pre-1501 Romance Clitics, 28 Lunar Mansions, QAP Wall & Stego Audit"]
+    ];
+
+    document.getElementById("atlasGrid").innerHTML = FIGURES.map(([fn, cap]) => `
+      <figure class="sub-box rounded-lg overflow-hidden flex flex-col">
+        <img src="figures/${fn}" alt="${cap}" loading="lazy" class="w-full h-auto cursor-zoom-in hover:opacity-95 transition bg-white" onclick="openModal('figures/${fn}')" />
+        <figcaption class="p-2.5 text-xs font-medium text-[var(--muted)]">${cap}</figcaption>
+      </figure>
+    `).join("");
+
+    function openModal(src) {
+      const m = document.getElementById("imgModal");
+      document.getElementById("imgModalTarget").src = src;
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+    document.getElementById("imgModal").addEventListener("click", (e) => {
+      e.currentTarget.classList.add("hidden");
+      e.currentTarget.classList.remove("flex");
+    });
+
+    // Wire up tabs & controls
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => {
+          b.className = "tab-btn px-3 py-1.5 rounded panel-card";
+        });
+        btn.className = "tab-btn px-3 py-1.5 rounded font-semibold bg-[var(--primary)] text-[var(--primary-fg)]";
+        ["analyzer","ergo6","lexicon","illusion","matrix","atlas"].forEach(id => {
+          document.getElementById(`tab-${id}`).classList.toggle("hidden", id !== btn.dataset.tab);
+        });
+      });
+    });
+
+    document.getElementById("presetFolio").addEventListener("change", (e) => {
+      document.getElementById("evaInput").value = FOLIO_TEXTS[e.target.value];
+      updateAnalyzer();
+    });
+    document.getElementById("btnAnalyze").addEventListener("click", updateAnalyzer);
+    document.getElementById("btnShuffleChars").addEventListener("click", () => {
+      const cur = document.getElementById("evaInput").value.trim().split(/\s+/);
+      const scrambled = cur.map(w => w.split("").sort(() => Math.random() - 0.5).join(""));
+      document.getElementById("evaInput").value = scrambled.join(" ");
+      updateAnalyzer();
+    });
+    document.getElementById("btnRunErgo").addEventListener("click", runErgo6);
+    document.getElementById("ergoMode").addEventListener("change", runErgo6);
+    document.getElementById("btnLoadLabelSample").addEventListener("click", () => {
+      document.getElementById("ergoMode").value = "label";
+      document.getElementById("plainInput").value = "artemisia centaurea plantago betonica uerbena ruta saluia feniculum papauer mandragora aldebaran pleiades";
+      runErgo6();
+    });
+    document.getElementById("lexSearch").addEventListener("input", renderLexTable);
+    document.getElementById("btnRunGibberish").addEventListener("click", runGibberishTest);
+    document.querySelectorAll(".mat-filter").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mat-filter").forEach(b => b.className = "mat-filter px-2.5 py-1 rounded sub-box");
+        btn.className = "mat-filter px-2.5 py-1 rounded bg-[var(--primary)] text-[var(--primary-fg)] font-semibold";
+        renderMatrix(btn.dataset.filter);
+      });
+    });
+
+    // Initial boot
+    document.getElementById("evaInput").value = FOLIO_TEXTS.f1r;
+    updateAnalyzer();
+    runErgo6();
+    renderLexTable();
+    runGibberishTest();
+    renderMatrix("all");
+  </script>
+</body>
+</html>

@@ -1,0 +1,280 @@
+{
+  "positive_control_1to1_apicius": {
+    "heldout_pmi_correlation": 1.0,
+    "null_mean": 0.0126,
+    "null_sd": 0.0521,
+    "z_score": 18.96,
+    "p_value": 0.0066
+  },
+  "positive_control_ergo6_apicius_vs_apicius": {
+    "heldout_pmi_correlation": 0.2249,
+    "null_mean": -0.0011,
+    "null_sd": 0.0413,
+    "z_score": 5.47,
+    "p_value": 0.0066
+  },
+  "negative_control_ergo6_apicius_vs_german": {
+    "heldout_pmi_correlation": 0.2242,
+    "null_mean": -0.0055,
+    "null_sd": 0.0381,
+    "z_score": 6.03,
+    "p_value": 0.0066
+  },
+  "voynich_currier_a_lexeme_qap": {
+    "Macer Floridus (中世紀草藥拉丁文)": {
+      "heldout_pmi_correlation": -0.0906,
+      "null_mean": -0.0841,
+      "null_sd": 0.0325,
+      "z_score": -0.2,
+      "p_value": 0.5894
+    },
+    "Apicius (羅馬/中世紀食譜拉丁文)": {
+      "heldout_pmi_correlation": 0.1666,
+      "null_mean": 0.0168,
+      "null_sd": 0.0289,
+      "z_score": 5.18,
+      "p_value": 0.0066
+    },
+    "Classical Latin (Virgil 古典拉丁文)": {
+      "heldout_pmi_correlation": -0.0266,
+      "null_mean": -0.1472,
+      "null_sd": 0.0209,
+      "z_score": 5.76,
+      "p_value": 0.0066
+    },
+    "Tuscan Italian (但丁義大利俗語)": {
+      "heldout_pmi_correlation": 0.1924,
+      "null_mean": 0.0134,
+      "null_sd": 0.0277,
+      "z_score": 6.47,
+      "p_value": 0.0066
+    },
+    "Early German (尼伯龍根中古德語)": {
+      "heldout_pmi_correlation": 0.1493,
+      "null_mean": 0.0338,
+      "null_sd": 0.023,
+      "z_score": 5.02,
+      "p_value": 0.0066
+    },
+    "Middle English (喬叟中古英語)": {
+      "heldout_pmi_correlation": 0.1938,
+      "null_mean": -0.0133,
+      "null_sd": 0.0291,
+      "z_score": 7.12,
+      "p_value": 0.0066
+    },
+    "Venetian (北義威尼斯方言)": {
+      "heldout_pmi_correlation": 0.1217,
+      "null_mean": -0.0429,
+      "null_sd": 0.0295,
+      "z_score": 5.58,
+      "p_value": 0.0066
+    },
+    "Occitan-Provencal (南法奧克語)": {
+      "heldout_pmi_correlation": 0.1992,
+      "null_mean": -0.0035,
+      "null_sd": 0.0321,
+      "z_score": 6.31,
+      "p_value": 0.0066
+    },
+    "Catalan (加泰隆尼亞語)": {
+      "heldout_pmi_correlation": 0.0641,
+      "null_mean": -0.0512,
+      "null_sd": 0.0328,
+      "z_score": 3.51,
+      "p_value": 0.0066
+    }
+  },
+  "voynich_currier_b_lexeme_qap": {
+    "Macer Floridus (中世紀草藥拉丁文)": {
+      "heldout_pmi_correlation": -0.1393,
+      "null_mean": -0.1126,
+      "null_sd": 0.0219,
+      "z_score": -1.22,
+      "p_value": 0.8808
+    },
+    "Apicius (羅馬/中世紀食譜拉丁文)": {
+      "heldout_pmi_correlation": 0.084,
+      "null_mean": 0.024,
+      "null_sd": 0.022,
+      "z_score": 2.73,
+      "p_value": 0.0066
+    },
+    "Classical Latin (Virgil 古典拉丁文)": {
+      "heldout_pmi_correlation": -0.1346,
+      "null_mean": -0.2017,
+      "null_sd": 0.0159,
+      "z_score": 4.23,
+      "p_value": 0.0066
+    },
+    "Tuscan Italian (但丁義大利俗語)": {
+      "heldout_pmi_correlation": 0.1461,
+      "null_mean": 0.0196,
+      "null_sd": 0.0172,
+      "z_score": 7.34,
+      "p_value": 0.0066
+    },
+    "Early German (尼伯龍根中古德語)": {
+      "heldout_pmi_correlation": 0.137,
+      "null_mean": 0.0443,
+      "null_sd": 0.0191,
+      "z_score": 4.85,
+      "p_value": 0.0066
+    },
+    "Middle English (喬叟中古英語)": {
+      "heldout_pmi_correlation": 0.1186,
+      "null_mean": -0.0186,
+      "null_sd": 0.0214,
+      "z_score": 6.41,
+      "p_value": 0.0066
+    },
+    "Venetian (北義威尼斯方言)": {
+      "heldout_pmi_correlation": 0.0608,
+      "null_mean": -0.055,
+      "null_sd": 0.0227,
+      "z_score": 5.1,
+      "p_value": 0.0066
+    },
+    "Occitan-Provencal (南法奧克語)": {
+      "heldout_pmi_correlation": 0.1401,
+      "null_mean": -0.0056,
+      "null_sd": 0.0222,
+      "z_score": 6.55,
+      "p_value": 0.0066
+    },
+    "Catalan (加泰隆尼亞語)": {
+      "heldout_pmi_correlation": 0.039,
+      "null_mean": -0.0704,
+      "null_sd": 0.0247,
+      "z_score": 4.43,
+      "p_value": 0.0066
+    }
+  },
+  "renaissance_acrostic_telestic_audit": {
+    "f1r_vertical_acrostic_string": "fssssydosddsyydsycyde",
+    "paragraph_initials (<%>)": {
+      "length": 724,
+      "ioc": 0.2755,
+      "h2_no_space_bits": 1.89,
+      "mcmc_latin_bigram_ll": -4.9316,
+      "shuffled_baseline_ll": -4.8716,
+      "ll_gain_over_shuffled": -0.06,
+      "top_5_glyphs": {
+        "p": 327,
+        "t": 169,
+        "k": 77,
+        "o": 32,
+        "f": 31
+      }
+    },
+    "line_initial_acrostics": {
+      "length": 4065,
+      "ioc": 0.1229,
+      "h2_no_space_bits": 2.79,
+      "mcmc_latin_bigram_ll": -4.7869,
+      "shuffled_baseline_ll": -4.9295,
+      "ll_gain_over_shuffled": 0.1426,
+      "top_5_glyphs": {
+        "d": 629,
+        "s": 610,
+        "y": 605,
+        "o": 551,
+        "q": 516
+      }
+    },
+    "line_final_telestics": {
+      "length": 4065,
+      "ioc": 0.2216,
+      "h2_no_space_bits": 2.424,
+      "mcmc_latin_bigram_ll": -4.9476,
+      "shuffled_baseline_ll": -4.8795,
+      "ll_gain_over_shuffled": -0.0681,
+      "top_5_glyphs": {
+        "y": 1586,
+        "m": 630,
+        "n": 625,
+        "l": 448,
+        "r": 347
+      }
+    }
+  },
+  "cardano_trithemius_skip_decimation": [
+    {
+      "step_k": 1,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.749,
+      "initial_letter_ioc": 0.1301,
+      "initial_letter_h2_bits": 2.746
+    },
+    {
+      "step_k": 2,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.751,
+      "initial_letter_ioc": 0.1306,
+      "initial_letter_h2_bits": 2.749
+    },
+    {
+      "step_k": 3,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.685,
+      "initial_letter_ioc": 0.1368,
+      "initial_letter_h2_bits": 2.707
+    },
+    {
+      "step_k": 4,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.663,
+      "initial_letter_ioc": 0.1384,
+      "initial_letter_h2_bits": 2.694
+    },
+    {
+      "step_k": 5,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.693,
+      "initial_letter_ioc": 0.1372,
+      "initial_letter_h2_bits": 2.708
+    },
+    {
+      "step_k": 6,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.701,
+      "initial_letter_ioc": 0.1406,
+      "initial_letter_h2_bits": 2.693
+    },
+    {
+      "step_k": 7,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.71,
+      "initial_letter_ioc": 0.1411,
+      "initial_letter_h2_bits": 2.695
+    },
+    {
+      "step_k": 8,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.715,
+      "initial_letter_ioc": 0.1347,
+      "initial_letter_h2_bits": 2.731
+    },
+    {
+      "step_k": 9,
+      "sampled_words": 2500,
+      "word_stream_h2_bits": 1.689,
+      "initial_letter_ioc": 0.1387,
+      "initial_letter_h2_bits": 2.715
+    },
+    {
+      "step_k": 10,
+      "sampled_words": 2320,
+      "word_stream_h2_bits": 1.719,
+      "initial_letter_ioc": 0.135,
+      "initial_letter_h2_bits": 2.706
+    },
+    {
+      "step_k": 12,
+      "sampled_words": 1933,
+      "word_stream_h2_bits": 1.708,
+      "initial_letter_ioc": 0.137,
+      "initial_letter_h2_bits": 2.656
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "retokenization": {
+    "original_strict_tokens": 35514,
+    "retokenized_tokens": 32354,
+    "tokens_reduced_pct": 8.9,
+    "Currier_B_within_line_MI_before_bits": 0.2484,
+    "Currier_B_within_line_MI_after_bits": 0.1949,
+    "Currier_B_across_linebreak_MI_after_bits": 0.0716,
+    "top12_rejoined_clitics": [
+      [
+        "chol+daiin->choldaiin",
+        27
+      ],
+      [
+        "or+aiin->oraiin",
+        23
+      ],
+      [
+        "s+aiin->saiin",
+        19
+      ],
+      [
+        "ol+chedy->olchedy",
+        16
+      ],
+      [
+        "ol+shedy->olshedy",
+        16
+      ],
+      [
+        "qol+chedy->qolchedy",
+        14
+      ],
+      [
+        "ar+aiin->araiin",
+        11
+      ],
+      [
+        "ar+al->aral",
+        9
+      ],
+      [
+        "s+or->sor",
+        8
+      ],
+      [
+        "or+ar->orar",
+        8
+      ],
+      [
+        "or+ol->orol",
+        8
+      ],
+      [
+        "qol+shedy->qolshedy",
+        8
+      ]
+    ]
+  },
+  "prefix_suffix_factorization": [
+    {
+      "corpus": "Known 6-Table Cipher: Greshko Naibbe (15k)",
+      "svd_rank_cumulative_r2_pct_k1_to_8": [
+        44.53,
+        64.92,
+        76.06,
+        85.61,
+        92.84,
+        94.57,
+        96.18,
+        97.34
+      ],
+      "rank1_independence_r2_pct": 44.53,
+      "rank6_cumulative_r2_pct": 94.57,
+      "bipartite_6table_in_block_mass_pct": 81.62,
+      "bipartite_6table_modularity_Q": 0.3351,
+      "discovered_6_blocks_preview": {
+        "TableBlock_1": {
+          "prefixes": [
+            "ch",
+            "qok",
+            "sh",
+            "she",
+            "che"
+          ],
+          "suffixes": [
+            "y",
+            "edy",
+            "aiin",
+            "ol",
+            "ar"
+          ]
+        },
+        "TableBlock_2": {
+          "prefixes": [
+            "o"
+          ],
+          "suffixes": [
+            "kaiin",
+            "kal",
+            "keedy"
+          ]
+        },
+        "TableBlock_3": {
+          "prefixes": [
+            "da",
+            "qo"
+          ],
+          "suffixes": [
+            "r",
+            "l",
+            "iin",
+            "m"
+          ]
+        },
+        "TableBlock_4": {
+          "prefixes": [
+            "ai",
+            "a",
+            "qoka"
+          ],
+          "suffixes": [
+            "in"
+          ]
+        },
+        "TableBlock_5": {
+          "prefixes": [
+            "y"
+          ],
+          "suffixes": [
+            "eody",
+            "od",
+            "eor"
+          ]
+        },
+        "TableBlock_6": {
+          "prefixes": [
+            "lche",
+            "l",
+            "ol",
+            "t",
+            "d"
+          ],
+          "suffixes": [
+            "dy",
+            "or",
+            "ain",
+            "eos",
+            "edam"
+          ]
+        }
+      }
+    },
+    {
+      "corpus": "Voynich Currier B (Re-tokenized 15k)",
+      "svd_rank_cumulative_r2_pct_k1_to_8": [
+        51.37,
+        65.11,
+        75.7,
+        83.43,
+        87.99,
+        91.09,
+        93.71,
+        95.41
+      ],
+      "rank1_independence_r2_pct": 51.37,
+      "rank6_cumulative_r2_pct": 91.09,
+      "bipartite_6table_in_block_mass_pct": 92.02,
+      "bipartite_6table_modularity_Q": 0.2486,
+      "discovered_6_blocks_preview": {
+        "TableBlock_1": {
+          "prefixes": [
+            "qok",
+            "ch",
+            "sh",
+            "che",
+            "ot"
+          ],
+          "suffixes": [
+            "y",
+            "edy",
+            "aiin",
+            "dy",
+            "ar"
+          ]
+        },
+        "TableBlock_2": {
+          "prefixes": [
+            "o",
+            "c"
+          ],
+          "suffixes": [
+            "kaiin",
+            "kain",
+            "keedy",
+            "kal",
+            "raiin"
+          ]
+        },
+        "TableBlock_3": {
+          "prefixes": [
+            "a"
+          ],
+          "suffixes": [
+            "iin"
+          ]
+        },
+        "TableBlock_4": {
+          "prefixes": [
+            "da",
+            "qoka",
+            "ota"
+          ],
+          "suffixes": [
+            "in",
+            "r",
+            "n"
+          ]
+        },
+        "TableBlock_5": {
+          "prefixes": [
+            "l",
+            "y"
+          ],
+          "suffixes": [
+            "daiin",
+            "dar",
+            "eey",
+            "kar"
+          ]
+        },
+        "TableBlock_6": {
+          "prefixes": [
+            "qo"
+          ],
+          "suffixes": [
+            "l",
+            "lchedy"
+          ]
+        }
+      }
+    },
+    {
+      "corpus": "Voynich Currier A (Re-tokenized ~10k)",
+      "svd_rank_cumulative_r2_pct_k1_to_8": [
+        56.09,
+        86.46,
+        91.83,
+        95.07,
+        96.67,
+        97.47,
+        98.1,
+        98.56
+      ],
+      "rank1_independence_r2_pct": 56.09,
+      "rank6_cumulative_r2_pct": 97.47,
+      "bipartite_6table_in_block_mass_pct": 75.81,
+      "bipartite_6table_modularity_Q": 0.2895,
+      "discovered_6_blocks_preview": {
+        "TableBlock_1": {
+          "prefixes": [
+            "da",
+            "dai",
+            "oka"
+          ],
+          "suffixes": [
+            "r",
+            "l",
+            "in",
+            "n",
+            "m"
+          ]
+        },
+        "TableBlock_2": {
+          "prefixes": [
+            "ch",
+            "sh",
+            "cth",
+            "qok",
+            "ot"
+          ],
+          "suffixes": [
+            "y",
+            "ol",
+            "or",
+            "o",
+            "ar"
+          ]
+        },
+        "TableBlock_3": {
+          "prefixes": [
+            "c"
+          ],
+          "suffixes": [
+            "holdaiin"
+          ]
+        },
+        "TableBlock_4": {
+          "prefixes": [
+            "o",
+            "cho",
+            "y"
+          ],
+          "suffixes": [
+            "iin",
+            "daiin",
+            "chor",
+            "chy",
+            "chol"
+          ]
+        },
+        "TableBlock_5": {
+          "prefixes": [
+            "s",
+            "ok",
+            "k",
+            "t",
+            "yk"
+          ],
+          "suffixes": [
+            "dy",
+            "ain",
+            "cthy",
+            "os",
+            "ees"
+          ]
+        },
+        "TableBlock_6": {
+          "prefixes": [
+            "d",
+            "qo",
+            "sho"
+          ],
+          "suffixes": [
+            "aiin",
+            "s",
+            "sho",
+            "chey"
+          ]
+        }
+      }
+    },
+    {
+      "corpus": "Natural Inflection: Classical Latin (15k)",
+      "svd_rank_cumulative_r2_pct_k1_to_8": [
+        19.16,
+        32.15,
+        43.15,
+        52.81,
+        62.37,
+        70.02,
+        77.03,
+        82.71
+      ],
+      "rank1_independence_r2_pct": 19.16,
+      "rank6_cumulative_r2_pct": 70.02,
+      "bipartite_6table_in_block_mass_pct": 96.04,
+      "bipartite_6table_modularity_Q": 0.2723,
+      "discovered_6_blocks_preview": {
+        "TableBlock_1": {
+          "prefixes": [
+            "a",
+            "s",
+            "n",
+            "i",
+            "c"
+          ],
+          "suffixes": [
+            "s",
+            "e",
+            "a",
+            "m",
+            "i"
+          ]
+        },
+        "TableBlock_2": {
+          "prefixes": [
+            "p",
+            "m"
+          ],
+          "suffixes": [
+            "er",
+            "ater"
+          ]
+        },
+        "TableBlock_3": {
+          "prefixes": [
+            "au",
+            "es"
+          ],
+          "suffixes": [
+            "t"
+          ]
+        },
+        "TableBlock_4": {
+          "prefixes": [
+            "hae"
+          ],
+          "suffixes": [
+            "c"
+          ]
+        },
+        "TableBlock_5": {
+          "prefixes": [
+            "fer"
+          ],
+          "suffixes": [
+            "or"
+          ]
+        },
+        "TableBlock_6": {
+          "prefixes": [
+            "t",
+            "f"
+          ],
+          "suffixes": [
+            "ibi"
+          ]
+        }
+      }
+    }
+  ]
+}

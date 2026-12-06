@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<files>
+  <file name="TheVoynichManuscript_archive.torrent" source="metadata">
+    <btih>83b1c26a23c07eee60af65a824423bbbe27b1b1e</btih>
+    <mtime>1792176220</mtime>
+    <size>8198</size>
+    <md5>11bdb719df11ad657176bd47a97b5057</md5>
+    <crc32>0ade394a</crc32>
+    <sha1>54276b77e128f1d434af6c6a06300433140b4d56</sha1>
+    <format>Archive BitTorrent</format>
+  </file>
+  <file name="TheVoynichManuscript_files.xml" source="original">
+    <format>Metadata</format>
+    <md5>b132307592ee8afeef297768d89e6ed1</md5>
+    <summation>md5</summation>
+  </file>
+  <file name="TheVoynichManuscript_meta.sqlite" source="original">
+    <mtime>1552441333</mtime>
+    <size>8192</size>
+    <md5>ff5554a62859ef4de32e7dacfef8fbf2</md5>
+    <crc32>628d8a89</crc32>
+    <sha1>c47ab266afe47983980efb6ae14ff3d33a4199e6</sha1>
+    <format>Metadata</format>
+  </file>
+  <file name="TheVoynichManuscript_meta.xml" source="original">
+    <format>Metadata</format>
+    <mtime>1772008595</mtime>
+    <size>1367</size>
+    <md5>2c732fec2354798e293a86c5d7a85423</md5>
+    <crc32>c4f8cc08</crc32>
+    <sha1>11ce012844023aaf95fe9f18e97e9a940bdd1c0b</sha1>
+  </file>
+  <file name="TheVoynichManuscript_reviews.xml" source="original">
+    <mtime>1792176219</mtime>
+    <size>104942</size>
+    <format>Metadata</format>
+    <md5>4ad33793edf733d86ba865b676b4d980</md5>
+    <crc32>25cba7a2</crc32>
+    <sha1>e386a1f9623c86fb700430818151559fadfb0338</sha1>
+  </file>
+  <file name="Voynich_Manuscript.djvu" source="derivative">
+    <format>DjVu</format>
+    <original>Voynich_Manuscript_djvu.xml</original>
+    <md5>832f4851d333d3bb93a0a4b1d85dbb5e</md5>
+    <mtime>1251625985</mtime>
+    <size>5029507</size>
+    <crc32>e80bd8c5</crc32>
+    <sha1>7a0b79caec66ddfe2808226b56610f928bfd539f</sha1>
+  </file>
+  <file name="Voynich_Manuscript.epub" source="derivative">
+    <original>Voynich_Manuscript_abbyy.gz</original>
+    <mtime>1699697031</mtime>
+    <size>11001557</size>
+    <md5>6c962d5104dfa9d9ae01342f22ec6e5d</md5>
+    <crc32>b25c3e0a</crc32>
+    <sha1>39cff1d6fb5d56832f03a1c0e13abaa6873a2c2f</sha1>
+    <format>EPUB</format>
+  </file>
+  <file name="Voynich_Manuscript.gif" source="derivative">
+    <format>Animated GIF</format>
+    <original>Voynich_Manuscript_jp2.zip</original>
+    <md5>f6d7acd7569eb18fc77c0aab93eb0ab2</md5>
+    <mtime>1251623831</mtime>
+    <size>335926</size>
+    <crc32>47965b3e</crc32>
+    <sha1>0a480edde5e63404b659eda0bd200b8533c3f14a</sha1>
+  </file>
+  <file name="Voynich_Manuscript.pdf" source="original">
+    <title>Voynich_Manuscript</title>
+    <format>Image Container PDF</format>
+    <md5>b01c73059e3b2a9fa4b02b0bb88d3e93</md5>
+    <mtime>1205099611</mtime>
+    <size>56222755</size>
+    <crc32>75843740</crc32>
+    <sha1>d7e49385132e16b474374908b2719459ac056f93</sha1>
+  </file>
+  <file name="Voynich_Manuscript_abbyy.gz" source="derivative">
+    <format>Abbyy GZ</format>
+    <original>Voynich_Manuscript_jp2.zip</original>
+    <md5>31aa658a68b948ee62fd3f8bd4546b65</md5>
+    <mtime>1251625678</mtime>
+    <size>116956</size>
+    <crc32>adf82b60</crc32>
+    <sha1>9720725f7d303a9b5d74b7f9007cb9358a8ac3cc</sha1>
+  </file>
+  <file name="Voynich_Manuscript_daisy.zip" source="derivative">
+    <original>Voynich_Manuscript_abbyy.gz</original>
+    <mtime>1700116855</mtime>
+    <size>51534</size>
+    <md5>ca0a971664d9efd56ac091b8de05387d</md5>
+    <crc32>e67a93e0</crc32>
+    <sha1>1b00ae972936f5bd8fa5bcd5a8690a3a4a27e236</sha1>
+    <format>Daisy</format>
+    <filecount>9</filecount>
+  </file>
+  <file name="Voynich_Manuscript_djvu.txt" source="derivative">
+    <format>DjVuTXT</format>
+    <original>Voynich_Manuscript.djvu</original>
+    <md5>6eb16dfa202f80a7ba25423086d5720a</md5>
+    <mtime>1251626412</mtime>
+    <size>7557</size>
+    <crc32>3444ac0d</crc32>
+    <sha1>014130f3f3827ae004b8a9235fc77ccb070d4b93</sha1>
+  </file>
+  <file name="Voynich_Manuscript_djvu.xml" source="derivative">
+    <format>Djvu XML</format>
+    <original>Voynich_Manuscript_abbyy.gz</original>
+    <md5>fa1d34b0410192a7d0bd3e572a8cdb56</md5>
+    <mtime>1251625689</mtime>
+    <size>187031</size>
+    <crc32>377ff07a</crc32>
+    <sha1>dee6b663108984370eb8daaecbbd1d23a5fc3a83</sha1>
+  </file>
+  <file name="Voynich_Manuscript_jp2.zip" source="derivative">
+    <format>Single Page Processed JP2 ZIP</format>
+    <original>Voynich_Manuscript.pdf</original>
+    <md5>0fcd7024d21c64c5ef3a52aa9adf23e3</md5>
+    <mtime>1251623814</mtime>
+    <size>33144428</size>
+    <crc32>92c569a9</crc32>
+    <sha1>f429096b35458e093c61aeed5e0525309dc657c6</sha1>
+    <filecount>209</filecount>
+  </file>
+  <file name="Voynich_Manuscript_scandata.xml" source="derivative">
+    <format>Scandata</format>
+    <original>Voynich_Manuscript_djvu.xml</original>
+    <mtime>1552441329</mtime>
+    <size>62795</size>
+    <md5>64f275d4a8c74472c76c74241db1cc5b</md5>
+    <crc32>1f5fb41e</crc32>
+    <sha1>01eb39c05ca889f935e451805d8a6777085e0520</sha1>
+  </file>
+  <file name="Voynich_Manuscript_text.pdf" source="derivative">
+    <format>Additional Text PDF</format>
+    <original>Voynich_Manuscript_djvu.xml</original>
+    <md5>4801b5eaa5b5d662722e2889799a1046</md5>
+    <mtime>1251626398</mtime>
+    <size>6228087</size>
+    <crc32>18fff5be</crc32>
+    <sha1>6b7543fa3903546dcdb9282f47712ec7e74478c3</sha1>
+  </file>
+  <file name="__ia_thumb.jpg" source="original">
+    <mtime>1770828112</mtime>
+    <size>13276</size>
+    <md5>04d59e522456dc83b6c994381ce5be0e</md5>
+    <crc32>72161f74</crc32>
+    <sha1>0dd8ddcd02a697d398aecf020ac8e04378432aeb</sha1>
+    <format>Item Tile</format>
+    <rotation>0</rotation>
+  </file>
+  <file name="history/files/Voynich_Manuscript_scandata.xml.~1~" source="original">
+    <mtime>1251625986</mtime>
+    <size>62796</size>
+    <md5>c234fb846de6e37c4eddb5707ca03754</md5>
+    <crc32>5d7afe12</crc32>
+    <sha1>f7cef61edee20c2af96550f65d37520e0ee058bd</sha1>
+    <format>Unknown</format>
+    <old_version>true</old_version>
+  </file>
+</files>
